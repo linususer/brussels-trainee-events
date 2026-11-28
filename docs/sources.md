@@ -161,6 +161,34 @@ Scope extended to sources open to all trainees regardless of nationality (no `co
 | EUNIC Brussels (cultural institutes) | J | No public calendar found; announcements on Instagram/LinkedIn/X. **On the watchlist** (monthly reminder) |
 | European Parliament visitor offer | G | Lunchtime tours and visits are recurring offers on visiting.europarl.europa.eu, not dated events |
 
+## Search round 1: international people and career (2026-11-28)
+
+Done with `docs/source-search.md`, order-of-work step 1: trainee associations, traineeship alumni and young-professional networks. Event pages were read directly. robots.txt was checked with `scrapers/robots.ts` via `politeGet` (local fetch, assessment only).
+
+**Key finding: Luma.** Several of these groups publish on [Luma](https://luma.com):
+- Calendar pages are public, with no login needed to view them.
+- robots.txt has rules only for Googlebot, so our user agent is allowed.
+- Each calendar page embeds its upcoming events as structured data (`__NEXT_DATA__` with `start_at` in UTC, plus venue).
+- No iCal link appears in the page source. Whether the "Subscribe" button offers one has not been checked yet.
+
+One shared `lumaAdapter` could therefore cover every Luma calendar (C7 low), like the shared registration portal. The embedded data is internal to Luma, not a documented API (C5 medium). Reachability from GitHub's servers is not tested yet (watchlist probation).
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| **ECTA, European Commission Trainees Association** | international | people, career | [Luma calendar "ECTA Events"](https://luma.com/calendar/cal-nXiEKh722BM3u7L); website [traineescommittee.com](https://www.traineescommittee.com/) shows no events | Luma (structured data) | 3 seen: Pub Quiz Mon 30 Nov 19:00 at James Joyce (€3–4); crochet workshop Sun 29 Nov afternoon (€10–12); "BBT beyond the EU: What comes after?" with the Alumni Committee (career exchange plus drinks, Kamilou, past). All pass G7/G8. Only upcoming events are visible, so no 10-event sample yet | Public, prices for non-T-Card holders too, registration with approval; no login to view | **approved by the maintainer (2026-11-28)**. On watchlist probation (Luma calendar URL) to confirm it is reachable from GitHub's servers, then a Luma adapter. Corrects the earlier note "events via social media only" | 2026-11-28 |
+| **Social Capital** (community for communicators in Brussels) | international | people | [luma.com/socialcapitalbe](https://luma.com/socialcapitalbe) | Luma | 4 upcoming: brunch Sun 6 Dec; after-work apéro Thu 10 Dec 18:00; Christmas dinner Fri 11 Dec 18:30; one in Amsterdam (fails G1). Earlier: networking drinks 30 Apr 18:30, free entry | Public, free entry to drinks events | **out of scope** (maintainer, 2026-11-28): aimed at communication professionals, not trainees | 2026-11-28 |
+| **EU Inside & Out** (LGBTQI+ network for people working in and around the EU institutions) | international | people | [euinsideandout.eu/events](https://euinsideandout.eu/events/), single Luma events | HTML list + Luma events (no Luma calendar) | 2 seen in 2026: launch 25 Mar (talk with an MEP, then networking), Pride closing event Tue 30 Jun 18:00–22:00. Ticket type for "Trainees; Students; Job seekers" | Public, paid tickets | **candidate (low yield)** → manual entries from its public event page, or watchlist | 2026-11-28 |
+| **Global Shapers Brussels Hub** (World Economic Forum youth network) | international | people | [luma.com/globalshapersbrussels](https://luma.com/globalshapersbrussels) | Luma | No upcoming events. Past: "Generation X The Bubble", 15 Apr 18:30, Pestana Schuman, together with "the Bubble", the EU traineeship alumni network | Public | **watchlist (no upcoming events)** | 2026-11-28 |
+| "the Bubble" / AlumNet (EU traineeship alumni) | international | people, career | not located | n/a | Named as co-organiser above. AlumNet appears only on a mirror site | n/a | **not located**: search again in round 1b | 2026-11-28 |
+| Schuman Trainees Committee (Parliament trainees) | international | people, career | not located; events announced on Instagram and in newsletters per trainees' posts | n/a | Runs many events per cohort (trainees report 25+ with 2,000 attendees) | Instagram needs a login | **not located** (no public page found); check whether it also uses Luma | 2026-11-28 |
+| Council trainees | international | people, career | not located | n/a | Study programme and visits are internal | n/a | **not located** | 2026-11-28 |
+| EPSO / EU Careers events | international | career | [eu-careers.europa.eu/en/events](https://eu-careers.europa.eu/en/events) | HTML list | Brussels events are rare (Europe Day stand, 9 May); most are online or at universities elsewhere | Public | **considered, not tracked**: low yield in Brussels; Europe Day goes in as a manual entry | 2026-11-28 |
+| Young Professionals in Digital Policy (YPDP) | international | people | not located (only a 2024 drinks event with ICFG found) | n/a | n/a | n/a | **not located** | 2026-11-28 |
+| Young Transatlantic Network (GMF) | international | people | [gmfus.org](https://www.gmfus.org/young-transatlantic-network-future-leaders) | n/a | Brussels chapter marked inactive | n/a | **out of scope (inactive)** | 2026-11-28 |
+| Weekly international meet-ups (EuroMeet, Brussels Meetup at Quartier Léopold) | international (secondary) | people | meetup.com groups | n/a | Same format every Friday | n/a | **out of scope**: weekly routines fail G3, like Plux | 2026-11-28 |
+
+Next leads: the Luma "Subscribe" option (for an official feed); "the Bubble"/AlumNet; Schuman Trainees Committee channels; co-organisers named above (ICFG, YMCA Europe's young-professional evenings).
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)

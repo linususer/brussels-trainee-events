@@ -21,5 +21,8 @@ export const considered: ConsideredSource[] = [
   { id: 'debelux', organiser: 'AHK debelux (chamber of commerce)', group: 'business', reason: 'Mostly B2B webinars; only its receptions are relevant (enter by hand)', homepage: 'https://debelux.ahk.de/de/veranstaltungen' },
   { id: 'degb', organiser: 'Emmausgemeinde (Protestant parish)', group: 'community', reason: 'Church communities are out of scope', homepage: 'https://www.degb.be/termine' },
   { id: 'st-paulus', organiser: 'St. Paulus (Catholic parish)', group: 'community', reason: 'Church communities are out of scope' },
+  { id: 'social-capital', organiser: 'Social Capital (communicators community)', group: 'network', reason: 'Aimed at communication professionals, not trainees', homepage: 'https://luma.com/socialcapitalbe' },
+  { id: 'epso-events', organiser: 'EPSO / EU Careers events', group: 'eu-institution', reason: 'Few events in Brussels; most are online or at universities elsewhere (Europe Day is entered by hand)', homepage: 'https://eu-careers.europa.eu/en/events' },
+  { id: 'gmf-ytn', organiser: 'Young Transatlantic Network (German Marshall Fund)', group: 'network', reason: 'Brussels chapter inactive', homepage: 'https://www.gmfus.org/young-transatlantic-network-future-leaders' },
   { id: 'idsb', organiser: 'Internationale Deutsche Schule Brüssel', group: 'community', reason: 'Located outside the Brussels region (Wezembeek-Oppem)', homepage: 'https://www.idsb.eu/' },
 ];
