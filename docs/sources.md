@@ -235,6 +235,25 @@ Side effect: Friends of Europe's saved event page calls the Copernicus event "Th
 
 **Out of scope (maintainer, 2026-11-28):** local groups of political parties in Brussels. Party events stay out (G5), which keeps the calendar neutral (P5). Talks by party-affiliated foundations remain in scope.
 
+## Search round 3: international evening culture (2026-11-28)
+
+`docs/source-search.md`, order-of-work step 3: cultural institutes of EU member states (group J, EUNIC Brussels). General venues stay out. All event pages below are reachable, and robots.txt allows them (checked with `scrapers/robots.ts`). None carries schema.org `Event` data.
+
+**Main finding:** the institutes are active (5–12 events a month), and most events are in the evening or at weekends. But a large share targets their own community: events in the national language only, family and children's events, language clubs and courses, and events in other Belgian cities or the Netherlands. G7 and G8 let most of these through (culture), so admitting an institute needs a **source-specific relevance filter**, as with CoR (framework §5.2).
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| **Polish Institute Brussels** | international (PL) | city | [instytutpolski.pl/brussels/en › programme](https://instytutpolski.pl/brussels/en/category/programme-en/) | WordPress; RSS `/category/programme-en/feed/` with the event date, time and venue in the post text ("14 December 2026, 7:00 pm, Venue: …") | ~5 a month: films (Pawlikowski focus, animated shorts), photo exhibition openings, concerts, a conference; some outside Brussels (Leuven, Namur) | Public; English site | **candidate**: RSS plus text dates, like `eudAdapter` | 2026-11-28 |
+| **Istituto Italiano di Cultura Bruxelles** | international (IT) | city | [iicbruxelles.esteri.it › calendario](https://iicbruxelles.esteri.it/it/gli_eventi/calendario/) | List with date (no time); detail pages with a fixed block "Data evento: Il 02 Dicembre 2026, 19:00 / Dove: … / A pagamento: No". RSS has news only | ~7–10 a month: films (Italian with English subtitles, €6.50), concerts (jazz festival, free with booking), exhibition openings, talks; several sold out | Public | **candidate**: HTML adapter on the detail block | 2026-11-28 |
+| **Liszt Institute – Hungarian Cultural Centre** | international (HU) | city | [culture.hu/en/brussels/events](https://culture.hu/en/brussels/events) | Platform for all Hungarian institutes; list shows date, time, venue and an "Add to calendar" button; times on detail pages look one hour off (UTC) | ~12 a month: concerts, films, book presentations, but also family concerts, children's and Hungarian-language workshops | Public | **candidate, needs a filter** (drop children's/family and Hungarian-only formats) | 2026-11-28 |
+| **Czech Centre Brussels** | international (CZ) | city, people | [brussels.czechcentres.gov.cz/en/program](https://brussels.czechcentres.gov.cz/en/program) | List with date (no time); detail heading "Wed 9. 12. 2026, 20:00" plus venue; pagination by JavaScript | ~2–4 Brussels events a month (Christmas concert, film, Café Tchèque meet-up); many entries are in the Netherlands, Luxembourg or Czechia, or online language clubs | Public | **candidate, needs a filter** (Brussels only; no language clubs or courses) | 2026-11-28 |
+| Instituto Cervantes Bruselas | international (ES) | city | [bruselas.cervantes.es](http://bruselas.cervantes.es/es/default.shtm) (the global agenda on cervantes.org has no Brussels filter we can address) | Homepage block "13/10, 18:30 Instituto Cervantes" without a year; Eventbrite registration | ~3–8 a month, all ≥ 18:00: films with directors (Spanish), concerts, colloquia | Public | **considered for later**: no year in the dates (fragile), mostly Spanish-language | 2026-11-28 |
+| Finnish Cultural Institute for the Benelux | international (FI) | city | [finncult.be/programme](https://finncult.be/programme/) | News-style posts, dates only in the text | ~2 public Brussels events per autumn; the rest are professional trips, residencies, articles | Public | **considered, not tracked**: low yield | 2026-11-28 |
+| Romanian Cultural Institute (ICR) Brussels | international (RO) | city | [icr.ro/bruxelles/evenimente](https://www.icr.ro/bruxelles/evenimente) | The "Brussels" list is the whole ICR network; dates unreliable | Only one Brussels item on page 1 | Public | **considered, not tracked**: no Brussels-specific list | 2026-11-28 |
+| EUNIC Brussels Film Festival | international | city | (per-institute pages, e.g. ICR, Polish Institute) | n/a | Annual, late Nov–early Dec, Cinéma Galeries and Vendôme | Public | **manual entry** each year (flagship) | 2026-11-28 |
+
+Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4) are covered elsewhere.
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)
