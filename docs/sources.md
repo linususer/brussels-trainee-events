@@ -256,6 +256,32 @@ Side effect: Friends of Europe's saved event page calls the Copernicus event "Th
 
 Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4) are covered elsewhere.
 
+## Search round 4: Austria, Switzerland and the smaller German-speaking communities (2026-11-28)
+
+`docs/source-search.md`, order-of-work step 4. robots.txt was checked with `scrapers/robots.ts`.
+
+**Result:** no new adapter. These sources fall into four cases:
+- **blocked by robots.txt:** everything on bmeia.gv.at (the Austrian foreign ministry's site, including the Cultural Forum and the Permanent Representation)
+- **mostly daytime professional events:** Swiss research and science briefings, the Europaregion office's conferences
+- **members or alumni only**
+- **one fitting event a year:** these come in as manual entries from their public announcements
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| Österreichisches Kulturforum Brüssel (Austrian Cultural Forum) | AT (secondary: cultural institute) | city | [bmeia.gv.at/kf-bruessel/veranstaltungen](https://www.bmeia.gv.at/kf-bruessel/veranstaltungen) | n/a | not read | **robots.txt on bmeia.gv.at: `User-agent: *` / `Disallow: /`** (only Googlebot allowed) | **considered, not tracked**: blocked by robots.txt; relevant events as manual entries | 2026-11-28 |
+| Ständige Vertretung Österreichs bei der EU / Austrian Embassy | AT | people, career | bmeia.gv.at (same site) | n/a | Visitor service for groups; no public event list found | robots.txt disallows the whole site | **considered, not tracked** | 2026-11-28 |
+| Vertretung der Europaregion Tirol–Südtirol–Trentino | AT, IT (South Tyrol) | city | [europaregion.info/bruessel/veranstaltungen](https://www.europaregion.info/bruessel/veranstaltungen) | TYPO3 list with date, time and venue per event | Archive: summer school, conferences, EURegionsWeek, mostly weekday daytime. One fit: **"Brussels on the Rocks" mountain film festival**, annual (7th edition Tue 1 Dec 2026, 17:30–20:00, Rue de Pascale 47) | Public; robots.txt allows | **considered, not tracked** (C1 ≈ 10 %): the film festival as an annual manual entry | 2026-11-28 |
+| Generationencafé (Austrian Permanent Representation, WKÖ, Commission AT network; reported by the Styria office) | AT | career, people | report on [europa.steiermark.at](https://www.europa.steiermark.at/cms/beitrag/13013649/42352729/) | n/a | 2nd edition 15 April (~160 Austrians working in Brussels, mentoring tables) | Invitations go through Austrian networks; no public announcement found | **manual entry** if announced publicly | 2026-11-28 |
+| Club Alpbach Belgium Brussels | AT (secondary: alumni) | insight, people | [alpbach.org](https://alpbach.org/club-alpbach-belgium-brussels) | Events listed on EU Agenda (blocked) | Fireside chats; "members get unlimited and privileged access" | No public list we may read | **considered, not tracked** | 2026-11-28 |
+| club.da Brussels Chapter (Diplomatische Akademie Wien alumni) | AT (secondary: alumni) | people | [club.da-vienna.ac.at/Brussels](https://club.da-vienna.ac.at/Brussels) | Past-activities list only | Alumni Stammtisch every few months | Alumni only, mailing list | **out of scope** (members only) | 2026-11-28 |
+| Austrian Länder offices (Vienna, Lower and Upper Austria, Styria …) | AT | n/a | none found | n/a | n/a | n/a | **not located** | 2026-11-28 |
+| Mission of Switzerland to the EU | CH | insight | [eda.admin.ch › events](https://www.eda.admin.ch/missions/mission-eu-brussels/en/home/news/events.html) | List, currently "0" events | Past: Swiss Science Briefings (weekday afternoons) | Public; robots.txt allows | **considered, not tracked**: professional briefings | 2026-11-28 |
+| SwissCore (Swiss research and innovation office) | CH | n/a | [swisscore.org/events](https://www.swisscore.org/events/) | The Events Calendar with iCal (`?ical=1`); currently no upcoming events | R&I seminars and briefings | Public | **considered, not tracked**: work formats (G5) | 2026-11-28 |
+| Swiss Embassy in Belgium, Cultural Bulletin | CH | city | [schweiz-belgien.eda.admin.ch](https://www.schweiz-belgien.eda.admin.ch/en/event-calendar) | Bulletin (11 a year) of Swiss-related events at venues across Belgium and Luxembourg | n/a | Newsletter-style list, general venues | **out of scope** | 2026-11-28 |
+| Embassy/Mission of Liechtenstein | LI | n/a | [llv.li › Brussels](https://llv.li/en/national-administration/diplomatic-representations/brussels-b-) | Events page: "No events found" | n/a | n/a | **considered, not tracked** | 2026-11-28 |
+| Permanent Representation of Luxembourg | LU | n/a | [bruxelles-rpue.mae.lu](https://bruxelles-rpue.mae.lu/en/ambassades.html) | n/a | No public events found | n/a | **considered, not tracked** | 2026-11-28 |
+| Vertretung der Deutschsprachigen Gemeinschaft (Ostbelgien) | BE | people | none | n/a | "Ostbelgier-Abend" for East Belgians in Brussels on the Community's day (mid-November), announced via BRF/GrenzEcho | Public announcements | **manual entry** when announced | 2026-11-28 |
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)

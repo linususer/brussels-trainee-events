@@ -24,5 +24,9 @@ export const considered: ConsideredSource[] = [
   { id: 'social-capital', organiser: 'Social Capital (communicators community)', group: 'network', reason: 'Aimed at communication professionals, not trainees', homepage: 'https://luma.com/socialcapitalbe' },
   { id: 'epso-events', organiser: 'EPSO / EU Careers events', group: 'eu-institution', reason: 'Few events in Brussels; most are online or at universities elsewhere (Europe Day is entered by hand)', homepage: 'https://eu-careers.europa.eu/en/events' },
   { id: 'gmf-ytn', organiser: 'Young Transatlantic Network (German Marshall Fund)', group: 'network', reason: 'Brussels chapter inactive', homepage: 'https://www.gmfus.org/young-transatlantic-network-future-leaders' },
+  { id: 'at-kulturforum', organiser: 'Österreichisches Kulturforum Brüssel', group: 'culture', reason: 'robots.txt of bmeia.gv.at disallows automated access; relevant events are entered by hand', homepage: 'https://www.bmeia.gv.at/kf-bruessel/veranstaltungen' },
+  { id: 'euregio-bxl', organiser: 'Vertretung der Europaregion Tirol–Südtirol–Trentino', group: 'state', reason: 'Mostly daytime conferences; its annual mountain film festival is entered by hand', homepage: 'https://www.europaregion.info/bruessel/veranstaltungen' },
+  { id: 'ch-mission-eu', organiser: 'Mission of Switzerland to the EU', group: 'state', reason: 'Mostly professional science briefings during the day', homepage: 'https://www.eda.admin.ch/missions/mission-eu-brussels/en/home/news/events.html' },
+  { id: 'swisscore', organiser: 'SwissCore (Swiss research and innovation office)', group: 'other', reason: 'Research and innovation seminars (work formats)', homepage: 'https://www.swisscore.org/events/' },
   { id: 'idsb', organiser: 'Internationale Deutsche Schule Brüssel', group: 'community', reason: 'Located outside the Brussels region (Wezembeek-Oppem)', homepage: 'https://www.idsb.eu/' },
 ];
