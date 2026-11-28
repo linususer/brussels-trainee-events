@@ -37,8 +37,8 @@
     "checkedAt": "2026-11-28"
   },
   "lv-ni": {
-    "status": 200,
-    "failures": 0,
+    "status": 0,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
@@ -73,21 +73,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 23,
+    "failures": 24,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 12,
+    "failures": 13,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
   },
   "euagenda": {
     "status": 403,
-    "failures": 23,
+    "failures": 24,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
@@ -129,7 +129,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 19,
+    "failures": 20,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
@@ -145,7 +145,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 15,
+    "failures": 16,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"
@@ -153,6 +153,34 @@
   "carnegie-europe": {
     "status": 200,
     "failures": 0,
+    "feeds": [],
+    "futureDates": [],
+    "checkedAt": "2026-11-28"
+  },
+  "jef-bxl": {
+    "status": 200,
+    "failures": 0,
+    "feeds": [],
+    "futureDates": [],
+    "checkedAt": "2026-11-28"
+  },
+  "empower-eu": {
+    "status": 200,
+    "failures": 0,
+    "feeds": [],
+    "futureDates": [],
+    "checkedAt": "2026-11-28"
+  },
+  "bruegel": {
+    "status": 403,
+    "failures": 1,
+    "feeds": [],
+    "futureDates": [],
+    "checkedAt": "2026-11-28"
+  },
+  "epc": {
+    "status": 403,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-11-28"

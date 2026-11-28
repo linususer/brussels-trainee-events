@@ -83,6 +83,1037 @@
     "source": "lv-bw"
   },
   {
+    "id": "eud-bxl:meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
+    "title": "MEET THE MEP mit Damian Boeselager MdEP",
+    "start": "2026-12-09T17:30",
+    "location": "Vertretung des Landes Hessen bei der Europäischen Union, Rue Montoyer 21, 1000 Brüssel",
+    "organiser": "Europa-Union Deutschland, Verband Brüssel",
+    "country": "DE",
+    "url": "https://bruessel.europa-union.de/aktuelles/view/meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
+    "description": "Gemeinsam mit der Parlamentariergruppe der Europa-Union im Europäischen Parlament möchten wir Euch herzlich zur nächsten Veranstaltung unserer Reihe „MEET THE MEP“ einladen.",
+    "categories": [
+      "policy",
+      "career"
+    ],
+    "registration": "required",
+    "source": "eud-bxl"
+  },
+  {
+    "id": "eud-bxl:europa-im-gespraech-der-resilienztest-der-union-diskussion-mit-estlands-staendiger-vertreterin-bei-der-eu-kyllike-sillaste-elling-1",
+    "title": "Europa im Gespräch: Der Resilienztest der Union – Diskussion mit Estlands Ständiger Vertreterin bei der EU, Kyllike Sillaste-Elling",
+    "start": "2026-12-01T18:30",
+    "location": "Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union Rue Montoyer 47, 1000 Brüssel",
+    "organiser": "Europa-Union Deutschland, Verband Brüssel",
+    "country": "DE",
+    "url": "https://bruessel.europa-union.de/aktuelles/view/europa-im-gespraech-der-resilienztest-der-union-diskussion-mit-estlands-staendiger-vertreterin-bei-der-eu-kyllike-sillaste-elling-1",
+    "description": "Die Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union und die Europa-Union Brüssel laden Sie herzlich ein zur Veranstaltung: Europa im Gespräch: Der Resilienztest der Union – Diskussion mit Estlands Ständiger Vertreterin bei der EU, Kyllike Sillaste-Elling …",
+    "categories": [
+      "policy",
+      "networking"
+    ],
+    "registration": "required",
+    "source": "eud-bxl"
+  },
+  {
+    "id": "eud-bxl:meet-the-mep-mit-matthias-ecke-mdep-07092026-1830-lv-sachsen",
+    "title": "MEET THE MEP mit Matthias Ecke MdEP",
+    "start": "2026-09-07T18:30",
+    "location": "Sachsen-Verbindungsbüro, Avenue d’Auderghem 67, Brüssel",
+    "organiser": "Europa-Union Deutschland, Verband Brüssel",
+    "country": "DE",
+    "url": "https://bruessel.europa-union.de/aktuelles/view/meet-the-mep-mit-matthias-ecke-mdep-07092026-1830-lv-sachsen",
+    "description": "MEET THE MEP is back! Direkt nach der Sommerpause laden wir Euch herzlich ein, Matthias Ecke MdEP (SPD/S&D) persönlich zu treffen und mit ihm ins Gespräch zu kommen! Ihr arbeitet im EU-Umfeld, startet gerade ins Berufsleben oder seid als Praktikant*in in Brüssel? Dann seid Ihr …",
+    "categories": [
+      "policy",
+      "career",
+      "networking"
+    ],
+    "registration": "required",
+    "source": "eud-bxl"
+  },
+  {
+    "id": "ecta:evt-QOY1txHB54Xf840@events.lu.ma",
+    "title": "House & Dance Party",
+    "start": "2026-04-18T23:59",
+    "end": "2026-04-19T06:00",
+    "location": "C12, Rue du Marché aux Herbes 116, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/73t1w1cl",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-BmAHANJ0PMyNvlB@events.lu.ma",
+    "title": "JPP Info & Networking Session",
+    "start": "2026-04-23T18:00",
+    "end": "2026-04-23T19:15",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/9kkseqpd",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-LMPk0aQyoAKuLfp@events.lu.ma",
+    "title": "Rollerskating & Karaoke Night",
+    "start": "2026-04-24T20:00",
+    "end": "2026-04-25T00:00",
+    "location": "Rollerland Brussels vzw, Main Hall, Rue Dieudonné Lefèvre 4, 1020 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/jpbr05r0",
+    "categories": [
+      "party",
+      "sport"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-ABAtQBHpkM2vv9e@events.lu.ma",
+    "title": "Nuit Blanche - Old School Vs. New School Party",
+    "start": "2026-04-25T23:00",
+    "end": "2026-04-26T06:00",
+    "location": "BIRDY Brussel, Bd de Waterloo 36/37, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/9g4yjqjh",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-DfKNZkqXsncmdMn@events.lu.ma",
+    "title": "Open Air @ Bois de la Cambre",
+    "start": "2026-05-01T15:30",
+    "end": "2026-05-02T00:00",
+    "location": "Av. de Flore 3, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/9aq5sptm",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-w1lHcqwut7GxbDB@events.lu.ma",
+    "title": "Paint & Brew - 2nd Ed.",
+    "start": "2026-05-02T11:00",
+    "end": "2026-05-02T14:00",
+    "location": "MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brussels, Rue Gray 4A, 1040 Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ulu3jiov",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-b4l6hxw6pZFBgP5@events.lu.ma",
+    "title": "Jacques Delors Society Inauguration",
+    "start": "2026-05-06T18:30",
+    "end": "2026-05-06T20:30",
+    "location": "James Joyce, Rue Archimède 34, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/dsrf7gtl",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-rO2NbzmDClodfJG@events.lu.ma",
+    "title": "Queer History Walk",
+    "start": "2026-05-09T14:00",
+    "end": "2026-05-09T15:30",
+    "location": "Rue de Trèves 1, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/0tcnemb0",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-yqRaXnKFpleePv1@events.lu.ma",
+    "title": "Debate: Extreme right and the extreme left are equal threating to the democratic system",
+    "start": "2026-05-11T18:30",
+    "end": "2026-05-11T20:00",
+    "location": "Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Loi 170, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/7enyq5vx",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-23G4k3IEOO2BX2N@events.lu.ma",
+    "title": "🌈 Pride Picnic & Banner Painting 🏳️‍🌈",
+    "start": "2026-05-14T11:30",
+    "end": "2026-05-14T15:30",
+    "location": "Parc de Bruxelles, 1000 Brussels, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/7a9gcy48",
+    "categories": [
+      "networking",
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-7Tu4VmbAOPjXuNN@events.lu.ma",
+    "title": "BBT Pub Quiz",
+    "start": "2026-05-14T19:00",
+    "end": "2026-05-14T21:00",
+    "location": "James Joyce, Rue Archimède 34, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/kh0h55pq",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-y4IPGhxma50niyl@events.lu.ma",
+    "title": "🌈 Brussels Pride March – Join Us! 🏳️‍🌈🇪🇺",
+    "start": "2026-05-16T14:30",
+    "end": "2026-05-16T17:30",
+    "location": "Rue Ravenstein, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/vhnd6tlt",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-CHcljA5NhNdiYqp@events.lu.ma",
+    "title": "🎤✨ Eurovision Grand Final Watch Party ✨🎤",
+    "start": "2026-05-16T21:00",
+    "end": "2026-05-16T23:30",
+    "location": "The Wild Geese, Av. Livingstone 2/4, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/d67i8ptq",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-9QeNFoLz0wAerNW@events.lu.ma",
+    "title": "Debate x Eurovision Society Collab 🎶",
+    "start": "2026-05-18T18:30",
+    "end": "2026-05-18T19:30",
+    "location": "Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Loi 170, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/57qpq2ob",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-s719NjIK6XVPZGG@events.lu.ma",
+    "title": "💃🍻 Trainee Happy Hour & Salsa Night🍻💃",
+    "start": "2026-05-19T19:00",
+    "end": "2026-05-19T21:00",
+    "location": "Kamea Bar, Cocktails & Lounge, Rue Franklin 3/5, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/oosmqv4n",
+    "categories": [
+      "party",
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-Q5fVk5xEyyfM6gJ@events.lu.ma",
+    "title": "Pub Crawl & Karaoke Night",
+    "start": "2026-05-22T20:30",
+    "end": "2026-05-23T02:30",
+    "location": "Au Bassin, Quai aux Briques 74, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/2q50r0d7",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-YCARLimLhuyJn1C@events.lu.ma",
+    "title": "Crafts Day @ MIR",
+    "start": "2026-05-24T11:00",
+    "end": "2026-05-24T13:00",
+    "location": "MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brussels, Rue Gray 4A, 1040 Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/qzj74y1k",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-Iip5VwXIsIlF84h@events.lu.ma",
+    "title": "European Picnic",
+    "start": "2026-05-25T16:00",
+    "end": "2026-05-25T20:00",
+    "location": "Cambre Woods, Brussels, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/k7g2cqnr",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-J2wN10QEe6EDTmP@events.lu.ma",
+    "title": "Yoga & Wellbeing Session",
+    "start": "2026-05-27T18:30",
+    "end": "2026-05-27T19:30",
+    "location": "Rue Joseph II 70, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/uesladkp",
+    "categories": [
+      "sport"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-QBSeNe76Rb3DtnN@events.lu.ma",
+    "title": "Superstar Party",
+    "start": "2026-05-29T22:30",
+    "end": "2026-05-30T01:00",
+    "location": "Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/lgbelzmb",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-daCd1blnnG2zEI1@events.lu.ma",
+    "title": "Syncycle Session (Trainee Exclusive)🚴",
+    "start": "2026-05-30T14:00",
+    "end": "2026-05-30T15:00",
+    "location": "Syncycle, Rue Lesbroussart 64, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/k8piyy8h",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-DuaFm12obHRKYfn@events.lu.ma",
+    "title": "Yoga & Wellbeing Session, 2nd Ed.",
+    "start": "2026-06-03T18:30",
+    "end": "2026-06-03T19:30",
+    "location": "Rue Joseph II 70, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/yvyspjg4",
+    "categories": [
+      "sport"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-Z6cQ7huBSIPhOAG@events.lu.ma",
+    "title": "Crafts Evening",
+    "start": "2026-06-04T18:30",
+    "end": "2026-06-04T20:30",
+    "location": "Craft Studios, Rue du Viaduc 66, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ay6lbcor",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-JBwgyC4scKB4VtR@events.lu.ma",
+    "title": "Pancakes & Art",
+    "start": "2026-06-06T10:30",
+    "end": "2026-06-06T13:00",
+    "location": "Pop's Pancakes, Rue du Couloir 5, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/vex2q94l",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-WEGpDJcizh0lL1w@events.lu.ma",
+    "title": "Debate Society - Weekly Debate",
+    "start": "2026-06-08T18:30",
+    "end": "2026-06-08T19:30",
+    "location": "Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Loi 170, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/3cqdl8w6",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-IeAhhfv0wi1roZn@events.lu.ma",
+    "title": "Introduction to UN Climate Negotiations and Youth Engagement: Towards COP31",
+    "start": "2026-06-10T18:30",
+    "end": "2026-06-10T19:45",
+    "location": "Av. d'Auderghem 19, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/n2dhdhge",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-eA0BeNGAxZUuCNL@events.lu.ma",
+    "title": "BBT beyond the EU - What comes after?",
+    "start": "2026-06-10T18:30",
+    "end": "2026-06-10T20:00",
+    "location": "Kamilou, Rue Joseph II 36, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/qs8488g1",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-pTwlSTe9LIui2cP@events.lu.ma",
+    "title": "Paint & Brew 3rd Ed.",
+    "start": "2026-06-14T11:00",
+    "end": "2026-06-14T13:00",
+    "location": "MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brussels, Rue Gray 4A, 1040 Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/w8cygklz",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-qPAN0bks7P3NLnS@events.lu.ma",
+    "title": "Free Bulgarian Dance Lesson",
+    "start": "2026-06-16T18:00",
+    "end": "2026-06-16T19:30",
+    "location": "Kamea Bar, Cocktails & Lounge, Rue Franklin 3/5, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/itqa5znc",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-73MdNPRNCAwfup0@events.lu.ma",
+    "title": "Music Festival Party",
+    "start": "2026-06-19T21:00",
+    "end": "2026-06-20T03:00",
+    "location": "Scène Brussels, Rue du Marché aux Poulets 32, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/10q10sev",
+    "categories": [
+      "party",
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-UwJIArqohCh7dHD@events.lu.ma",
+    "title": "Board Game Afternoon",
+    "start": "2026-06-21T15:00",
+    "end": "2026-06-21T18:30",
+    "location": "Chez Cubitus XL - Bar à jeux et Magasin, Blvd Géneral Jacques 253, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/4kpjs9f1",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-yKufNjPf6IBhQN1@events.lu.ma",
+    "title": "Debate x Earth Society: Debate on Climate communication",
+    "start": "2026-06-22T18:30",
+    "end": "2026-06-22T20:00",
+    "location": "Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Loi 170, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/nvsq6v1b",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-VHC2ZgPyQ4DYq1Z@events.lu.ma",
+    "title": "Rethinking inclusion: Voices from the EU's Outermost Regions",
+    "start": "2026-06-23T18:30",
+    "end": "2026-06-23T19:45",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/cg4wkcra",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-nFK5efBRCSwZnw9@events.lu.ma",
+    "title": "Panel Talk with EU Officials: Life After the Concours",
+    "start": "2026-06-26T12:00",
+    "end": "2026-06-26T13:00",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/r4uwzw0g",
+    "categories": [
+      "policy",
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-HOJvkSeoTSvF4jS@events.lu.ma",
+    "title": "Interview Workshop",
+    "start": "2026-06-30T18:30",
+    "end": "2026-06-30T19:30",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/byh0bzlp",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-MHoi1RYEQYR5hmk@events.lu.ma",
+    "title": "Karaoke for your Inner Child",
+    "start": "2026-07-03T20:00",
+    "end": "2026-07-04T00:00",
+    "location": "Red Karaoke, Rue des Pierres 45, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/cl52egay",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-8c5vqb7euRW4SME@events.lu.ma",
+    "title": "Craft and Read Picnic",
+    "start": "2026-07-04T12:00",
+    "end": "2026-07-04T16:00",
+    "location": "Josaphat Park, Avenue Ambassadeur van Vollenhoven, 1030 Schaerbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/kfctpise",
+    "categories": [
+      "networking",
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-JTPtYFeFNKH5osv@events.lu.ma",
+    "title": "Museum & Debate Sunday Megacollab",
+    "start": "2026-07-05T15:45",
+    "end": "2026-07-05T19:00",
+    "location": "House of European History, Rue Belliard 135, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/0my02v6w",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-RT9bXPt3G68zBGT@events.lu.ma",
+    "title": "Visit to the EIB Brussels Office",
+    "start": "2026-07-08T10:00",
+    "end": "2026-07-08T15:00",
+    "location": "Rdpt Robert Schuman 6, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/qgpc0hwc",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-7ZsDwYDeCHLjVwt@events.lu.ma",
+    "title": "Final Debate: EU Traineeships & economic accessibility",
+    "start": "2026-07-13T18:30",
+    "end": "2026-07-13T20:00",
+    "location": "Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Loi 170, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/to2fp199",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-ZHc1llC1ANPp8hX@events.lu.ma",
+    "title": "Meet the DG - Insights from FISMA, DEFIS and JRC",
+    "start": "2026-07-14T18:00",
+    "end": "2026-07-14T20:30",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ax2t4tcx",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-PfDp7FEITQ6jeHs@events.lu.ma",
+    "title": "Meet an MEP: Sabrina Repp (S&D Group)",
+    "start": "2026-07-15T19:00",
+    "end": "2026-07-15T21:00",
+    "location": "Pestana Brussels Schuman, Pl. Jean Rey, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/12hnrn88",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-YnFEaoEPu2rALwK@events.lu.ma",
+    "title": "Cyprus Conflict Awareness Discussion",
+    "start": "2026-07-19T15:00",
+    "end": "2026-07-19T19:00",
+    "location": "Tour & Taxis, Av. du Port 86C, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/v82420qf",
+    "categories": [
+      "policy"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-0hGTDSz1iNE2KXU@events.lu.ma",
+    "title": "Workshop - AI skills for your career",
+    "start": "2026-07-22T12:30",
+    "end": "2026-07-22T13:30",
+    "location": "Rue du Champ de Mars 21, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/83lf2gw1",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-ktn4tAHKaGZa4cd@events.lu.ma",
+    "title": "DiveEARTHity – Climate Vulnerability through an Intersectional Lens",
+    "start": "2026-07-22T18:30",
+    "end": "2026-07-22T20:00",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/c5ls9tiq",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-V7w4TEfvjwQmIFt@events.lu.ma",
+    "title": "Rooftop Party + Afterparty: PRINI x The Couch",
+    "start": "2026-07-23T17:00",
+    "end": "2026-07-24T04:00",
+    "location": "albert, Mont des Arts 28, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/lsekdvp3",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-p0Sy4EDKX01C7wY@events.lu.ma",
+    "title": "Final M26 Plux meetup",
+    "start": "2026-07-30T18:00",
+    "end": "2026-07-31T01:00",
+    "location": "Place du Luxembourg, Pl. du Luxembourg, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/euhbuioq",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-w3e87hHwtoKgdiO@events.lu.ma",
+    "title": "Beer & Frites",
+    "start": "2026-09-29T18:00",
+    "end": "2026-09-29T20:00",
+    "location": "Place Jourdan, Pl. Jourdan, Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/epv7jd42",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-LSisugvQFQDKEvo@events.lu.ma",
+    "title": "1st PLUX Night",
+    "start": "2026-10-01T19:00",
+    "end": "2026-10-02T00:00",
+    "location": "Place du Luxembourg, Pl. du Luxembourg, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/vwba24hs",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-goS7Tq5S5gaVx75@events.lu.ma",
+    "title": "Pub Crawl",
+    "start": "2026-10-02T19:30",
+    "end": "2026-10-02T22:30",
+    "location": "Schuman roundabout, Rdpt Robert Schuman, Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/if9vv3hp",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-zP3X7NDktOAGu7i@events.lu.ma",
+    "title": "Brussels Treasure Hunt",
+    "start": "2026-10-03T14:00",
+    "end": "2026-10-03T17:00",
+    "location": "Parc de Bruxelles, 1000 Brussels, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/18cf8aqw",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-xiE0VbkZpMGBSov@events.lu.ma",
+    "title": "Hike: Sonian Forest",
+    "start": "2026-10-04T12:00",
+    "end": "2026-10-04T15:00",
+    "location": "Hippodrome de Boitsfort, 1180 Uccle, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/szi0x749",
+    "categories": [
+      "sport"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-94mBFI8WXxPh8gM@events.lu.ma",
+    "title": "Meet ECTA Lunch",
+    "start": "2026-10-07T13:00",
+    "end": "2026-10-07T14:00",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/16bgbw2t",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-zJxiDgBPtHxSiuN@events.lu.ma",
+    "title": "Commission Presentation + Visit to Audovisuals Studios and Press Room at the Berlaymont",
+    "start": "2026-10-08T12:30",
+    "end": "2026-10-08T16:00",
+    "location": "Berlaymont, Rue de la Loi 200, 1049 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/cdeaxhjs",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-fWY8YGkNcf7Q8VH@events.lu.ma",
+    "title": "International Dinner",
+    "start": "2026-10-09T18:00",
+    "end": "2026-10-09T20:30",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/6cror8ly",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-G599fGzD4BehcEN@events.lu.ma",
+    "title": "Meet the ECTA Board Candidates",
+    "start": "2026-10-13T18:30",
+    "end": "2026-10-13T21:00",
+    "location": "The Wild Rover Irish Pub & Sports Bar, Rue Joseph II 100, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/4c4r0jhe",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-S6jdSmYqgMmHeHn@events.lu.ma",
+    "title": "Égalité After Work BBQ",
+    "start": "2026-10-15T18:30",
+    "end": "2026-10-15T20:30",
+    "location": "Rue des Grands Carmes 20, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/od7iid3w",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-EaxteKMWH0a2Jvw@events.lu.ma",
+    "title": "Welcome Party",
+    "start": "2026-10-16T22:00",
+    "end": "2026-10-17T03:00",
+    "location": "Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/5l50ah7p",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-GBjR5u02cGliFtA@events.lu.ma",
+    "title": "Speed Friending",
+    "start": "2026-10-18T16:00",
+    "end": "2026-10-18T18:00",
+    "location": "Café des Voyageurs | Speciality Coffee & Business Lunch in Ixelles, Chau. de Wavre 274, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/svzbqz2y",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-P7xAX6qaHnn1psU@events.lu.ma",
+    "title": "Subcommittee Q&A Lunch",
+    "start": "2026-10-22T13:00",
+    "end": "2026-10-22T14:00",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/p4d3qtr3",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-7vlPYyAFX2Z5poI@events.lu.ma",
+    "title": "Crafts & Coffee | Fall Vibes Edition 🍂",
+    "start": "2026-10-25T13:00",
+    "end": "2026-10-25T15:00",
+    "location": "MIR Concept Coffee Store, Rue Gray 4A, 1040 Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ezk2eqju",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-hKa4X2u0XGuoLwb@events.lu.ma",
+    "title": "Halloween Movie Night - Colony Premiere",
+    "start": "2026-10-30T21:00",
+    "end": "2026-10-30T23:30",
+    "location": "Cinema Vendôme, Chau. de Wavre 18, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/udhd9ucw",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-1DAdmKf3miyv1gk@events.lu.ma",
+    "title": "Blue Book Halloween Party 🎃",
+    "start": "2026-10-31T22:00",
+    "end": "2026-11-01T03:00",
+    "location": "Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/a9h7lel5",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-4Rglm4J7aX8lvSM@events.lu.ma",
+    "title": "Ice skating❄️⛸️",
+    "start": "2026-11-07T13:30",
+    "end": "2026-11-07T16:30",
+    "location": "Patinoire Poseidon, Av. des Vaillants 4, 1200 Woluwe-Saint-Lambert, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/n75tr7ds",
+    "categories": [
+      "sport"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-k0oxtOrDkPTUGi5@events.lu.ma",
+    "title": "Formula 1 Watch Party 🏎️",
+    "start": "2026-11-08T17:30",
+    "end": "2026-11-08T21:00",
+    "location": "Bd Anspach 89, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/paflx0nk",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-Ii0fiXCaicLfLNg@events.lu.ma",
+    "title": "🎤 Karaoke Party",
+    "start": "2026-11-13T21:00",
+    "end": "2026-11-14T00:00",
+    "location": "Rue des Pierres 45, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/4m3amd81",
+    "categories": [
+      "party"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-FszUigRzsPXthO8@events.lu.ma",
+    "title": "🎲 Board Games Night",
+    "start": "2026-11-14T17:00",
+    "end": "2026-11-14T20:00",
+    "location": "Le Pantin, Chau. d'Ixelles 355, 1050 Ixelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/j3127rzq",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-NWuWMQp1vhCtcnY@events.lu.ma",
+    "title": "🌍 International Dinner vol. 2",
+    "start": "2026-11-20T18:30",
+    "end": "2026-11-20T20:30",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/fv3zcrdl",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-knfkjWdOYxDWpP4@events.lu.ma",
+    "title": "Cinema Day 🎬 : The Hunger Games",
+    "start": "2026-11-22T16:15",
+    "end": "2026-11-22T20:15",
+    "location": "UGC, De Brouckèreplein 38, 1000 Brussel, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/yk6gka02",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-oYmlwhLMNWNVRJz@events.lu.ma",
+    "title": "KANAL AFTERNOON: Art, Play & Exploration",
+    "start": "2026-11-28T15:00",
+    "end": "2026-11-28T18:00",
+    "location": "KANAL – Centre Pompidou, Brussels",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/1y48e6og",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-ln5UeJLJktZJtI2@events.lu.ma",
+    "title": "CROCHETING WORKSHOP – Coffee, Crafts & Good Company",
+    "start": "2026-11-29T13:00",
+    "end": "2026-11-29T15:00",
+    "location": "MIR Concept Coffee Store, Rue Gray 4A, 1040 Etterbeek, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/1cnhc86o",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-AXlURvfX5zDHOpx@events.lu.ma",
+    "title": "🍻 Pub Quiz",
+    "start": "2026-11-30T19:00",
+    "end": "2026-11-30T22:00",
+    "location": "Rue Archimède 34, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/4du72pso",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
     "id": "hoeh:remembering-past-understanding-present",
     "title": "Remembering the Past, Understanding the Present",
     "start": "2026-12-02T09:00",
@@ -134,6 +1165,7 @@
       "culture"
     ],
     "registration": "unknown",
+    "status": "full",
     "source": "hoeh"
   },
   {
@@ -191,157 +1223,6 @@
     "source": "hoeh"
   },
   {
-    "id": "bruegel:advancing-global-gateway-through-new-models-public-private-cooperation-and-development",
-    "title": "Advancing the Global Gateway through new models for public-private cooperation and development",
-    "start": "2026-11-30T11:30",
-    "end": "2026-11-30T12:30",
-    "location": "Bruegel Events Suite",
-    "organiser": "Bruegel",
-    "url": "https://www.bruegel.org/event/advancing-global-gateway-through-new-models-public-private-cooperation-and-development",
-    "description": "How can Europe’s partnerships abroad build resilience at home?",
-    "labels": [
-      "global governance",
-      "investment",
-      "emerging economies",
-      "capital markets"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "required",
-    "source": "bruegel"
-  },
-  {
-    "id": "bruegel:investing-future-ukraine-and-eu",
-    "title": "Investing in the future of Ukraine and the EU",
-    "start": "2026-12-01T10:30",
-    "end": "2026-12-01T14:20",
-    "location": "Bruegel Events Suite",
-    "organiser": "Bruegel",
-    "url": "https://www.bruegel.org/event/investing-future-ukraine-and-eu",
-    "description": "Joint Bruegel and EBRD event on Ukraine's future",
-    "labels": [
-      "investment",
-      "defence",
-      "security",
-      "European neighbourhood policy",
-      "EU governance"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "required",
-    "source": "bruegel"
-  },
-  {
-    "id": "bruegel:europes-climate-future-risk-resilience-and-path-2040",
-    "title": "Europe's climate future: risk, resilience and the path to 2040",
-    "start": "2026-12-03T13:00",
-    "end": "2026-12-03T16:30",
-    "location": "Bruegel Events Suite",
-    "organiser": "Bruegel",
-    "url": "https://www.bruegel.org/event/europes-climate-future-risk-resilience-and-path-2040",
-    "description": "Final public conference of the PRISMA project",
-    "labels": [
-      "climate change",
-      "decarbonisation",
-      "energy",
-      "technology",
-      "sustainability"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "bruegel"
-  },
-  {
-    "id": "bruegel:bridging-innovation-gaps-preparing-western-balkans-eu-single-market",
-    "title": "Bridging Innovation Gaps: Preparing the Western Balkans for the EU Single Market",
-    "start": "2026-12-08T13:00",
-    "end": "2026-12-08T14:15",
-    "location": "Bruegel Events Suite",
-    "organiser": "Bruegel",
-    "url": "https://www.bruegel.org/event/bridging-innovation-gaps-preparing-western-balkans-eu-single-market",
-    "description": "How can EU accession support the Western Balkans' shift towards more innovation?",
-    "labels": [
-      "innovation",
-      "investment",
-      "EU governance",
-      "technology",
-      "artificial intelligence",
-      "European neighbourhood policy",
-      "EU institutions",
-      "geopolitics"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "bruegel"
-  },
-  {
-    "id": "bruegel:two-generations-one-challenge-getting-ahead-care-wave-europe",
-    "title": "Two generations, one challenge: getting ahead of the care wave in Europe",
-    "start": "2026-12-09T13:00",
-    "end": "2026-12-09T16:10",
-    "location": "Bruegel Events Suite",
-    "organiser": "Bruegel",
-    "url": "https://www.bruegel.org/event/two-generations-one-challenge-getting-ahead-care-wave-europe",
-    "description": "BB-Future final project conference",
-    "labels": [
-      "demography",
-      "welfare policy",
-      "growth",
-      "future of work"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "bruegel"
-  },
-  {
-    "id": "epc:epc-outlook-forum-democracy-under-pressure-navigating-europes-defining-choices-for-2027",
-    "title": "EPC Outlook Forum | Democracy under pressure: Navigating Europe's defining choices for 2027",
-    "start": "2026-12-02T14:00",
-    "end": "2026-12-02T18:30",
-    "organiser": "European Policy Centre (EPC)",
-    "url": "https://www.epc.eu/events/epc-outlook-forum-democracy-under-pressure-navigating-europes-defining-choices-for-2027",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "epc"
-  },
-  {
-    "id": "epc:ukraine-as-a-partner-strengthening-europes-food-security-and-competitiveness-on-the-path-to-eu-membership",
-    "title": "Ukraine as a Partner: Strengthening Europe’s food security and competitiveness on the path to EU membership",
-    "start": "2026-11-24T10:00",
-    "end": "2026-11-24T11:30",
-    "organiser": "European Policy Centre (EPC)",
-    "url": "https://www.epc.eu/events/ukraine-as-a-partner-strengthening-europes-food-security-and-competitiveness-on-the-path-to-eu-membership",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "epc"
-  },
-  {
-    "id": "epc:conditionality-to-safeguards-rethinking-rule-of-law-resilience-before-and-after-eu-accession",
-    "title": "From conditionality to safeguards: Rethinking rule of law resilience before and after EU accession",
-    "start": "2026-12-08T12:30",
-    "end": "2026-12-08T14:30",
-    "organiser": "European Policy Centre (EPC)",
-    "url": "https://www.epc.eu/events/conditionality-to-safeguards-rethinking-rule-of-law-resilience-before-and-after-eu-accession",
-    "description": "RESILIO-ACCESS Final Conference",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "epc"
-  },
-  {
     "id": "friends-of-europe:from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience",
     "title": "From satellites to policy: how Copernicus can support sustainable agriculture, forests and climate resilience",
     "start": "2026-12-01T19:00",
@@ -350,7 +1231,8 @@
     "url": "https://www.friendsofeurope.org/events/from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience",
     "description": "European leaders and stakeholders discuss the future of Earth observation and how Copernicus can support agriculture, forestry and climate action.",
     "categories": [
-      "policy"
+      "policy",
+      "networking"
     ],
     "registration": "unknown",
     "source": "friends-of-europe"
@@ -364,7 +1246,8 @@
     "url": "https://www.friendsofeurope.org/events/ai-choice-without-compromise-privacy-security-and-consumer-control",
     "description": "Europe’s AI assistants raise new questions about privacy, consent and digital competition as policymakers seek a trusted, competitive market.",
     "categories": [
-      "policy"
+      "policy",
+      "networking"
     ],
     "registration": "unknown",
     "source": "friends-of-europe"

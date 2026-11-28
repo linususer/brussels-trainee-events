@@ -1,15 +1,37 @@
 {
-  "fetchedAt": "2026-11-28T18:20:36.582Z",
+  "fetchedAt": "2026-11-28T22:33:32.201Z",
   "sources": 15,
-  "failed": 2,
+  "failed": 0,
   "failures": [
     {
-      "source": "bruegel",
-      "error": "403 Forbidden for https://www.bruegel.org/events"
+      "source": "lv-nrw",
+      "error": "fetch failed",
+      "since": "2026-11-28",
+      "runs": 1
     },
     {
-      "source": "epc",
-      "error": "403 Forbidden for https://www.epc.eu/events/"
+      "source": "lv-rp",
+      "error": "fetch failed",
+      "since": "2026-11-28",
+      "runs": 1
+    },
+    {
+      "source": "lv-mv",
+      "error": "fetch failed",
+      "since": "2026-11-28",
+      "runs": 1
+    },
+    {
+      "source": "lv-st",
+      "error": "fetch failed",
+      "since": "2026-11-28",
+      "runs": 1
+    },
+    {
+      "source": "lv-bw",
+      "error": "fetch failed",
+      "since": "2026-11-28",
+      "runs": 1
     }
   ]
 }
