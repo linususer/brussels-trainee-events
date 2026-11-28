@@ -15,7 +15,7 @@ const watch: WatchEntry[] = [
 const state = { 'lv-bw': { status: 200, failures: 0, feeds: [], futureDates: [], checkedAt: '2026-11-22' } };
 
 describe('buildOverview', () => {
-  const o = buildOverview(adapters, watch, [], state, [{ source: 'boell-eu' }, { source: 'boell-eu' }, { source: 'manual' }]);
+  const o = buildOverview(adapters, watch, [], state, [{ source: 'boell-eu' }, { source: 'boell-eu' }, { source: 'boell-eu', shown: false }, { source: 'manual' }]);
 
   it('counts sources by coverage', () => {
     expect(o.total).toBe(6);
@@ -31,8 +31,8 @@ describe('buildOverview', () => {
       ['lv-th', 'not-located'],
       ['kas', 'blocked'],
     ]);
-    expect(o.rows[0]).toMatchObject({ upcoming: 2, homepage: 'https://eu.boell.org/en/events' });
-    expect(o.rows[1]).toMatchObject({ upcoming: 0 });
+    expect(o.rows[0]).toMatchObject({ upcoming: 2, filtered: 1, homepage: 'https://eu.boell.org/en/events' });
+    expect(o.rows[1]).toMatchObject({ upcoming: 0, filtered: 0 });
     expect(o.rows[3]).toMatchObject({ lastChecked: '2026-11-22', homepage: 'https://bw.example', signup: { label: 'Newsletter' } });
   });
 });

@@ -42,8 +42,10 @@ export interface SourceRow {
   coverage: Coverage;
   homepage?: string;
   note?: string;
-  /** Upcoming events from this source (active sources only). */
+  /** Upcoming events from this source shown on the site (active sources only). */
   upcoming?: number;
+  /** Upcoming events from this source that curation filtered out (active sources only). */
+  filtered?: number;
   /** Last automatic check of a watched page. */
   lastChecked?: string;
   /** Newsletter or invitation sign-up, where one exists. */
@@ -63,10 +65,15 @@ export function buildOverview(
   watchlist: WatchEntry[],
   considered: ConsideredSource[],
   watchState: Record<string, WatchState>,
-  upcomingEvents: Pick<Event, 'source'>[],
+  /** Upcoming events with whether curation shows them (`shown` missing counts as shown). */
+  upcomingEvents: (Pick<Event, 'source'> & { shown?: boolean })[],
 ): Overview {
   const upcoming = new Map<string, number>();
-  for (const e of upcomingEvents) upcoming.set(e.source, (upcoming.get(e.source) ?? 0) + 1);
+  const filtered = new Map<string, number>();
+  for (const e of upcomingEvents) {
+    const counts = e.shown === false ? filtered : upcoming;
+    counts.set(e.source, (counts.get(e.source) ?? 0) + 1);
+  }
 
   const rows: SourceRow[] = [
     ...adapters.map((a) => ({
@@ -76,6 +83,7 @@ export function buildOverview(
       coverage: 'active' as const,
       homepage: a.info.homepage,
       upcoming: upcoming.get(a.id) ?? 0,
+      filtered: filtered.get(a.id) ?? 0,
     })),
     ...watchlist.map((w) => ({
       id: w.id,

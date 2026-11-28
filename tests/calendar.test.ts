@@ -28,16 +28,16 @@ describe('feeds', () => {
     expect(feedForSelection([])).toBe('all');
   });
 
-  it('offers every feed also outside work hours', () => {
+  it('keeps the -afterwork feeds as aliases of their base feeds (existing subscriptions)', () => {
     const mixed = [ev('m', '2026-11-24T10:00', ['policy']), ev('n', '2026-11-24T18:30', ['policy']), ev('w', '2026-11-28T10:00', ['culture'])];
-    expect(eventsForFeed(mixed, 'policy-afterwork').map((e) => e.id)).toEqual(['n']);
-    expect(eventsForFeed(mixed, 'all-afterwork').map((e) => e.id)).toEqual(['n', 'w']);
-    expect(feedForSelection(['culture'], true)).toBe('culture-afterwork');
-    expect(feedForSelection(['social', 'culture', 'policy'], true)).toBe('all-afterwork');
+    // Curation already removed work-hours events, so an alias filters only by group, like its base.
+    expect(eventsForFeed(mixed, 'policy-afterwork')).toEqual(eventsForFeed(mixed, 'policy'));
+    expect(eventsForFeed(mixed, 'all-afterwork')).toEqual(eventsForFeed(mixed, 'all'));
     expect(parseFeed('social-culture-afterwork')).toEqual({ base: 'social-culture', afterWork: true });
-    expect(feedName('culture-afterwork')).toBe('Culture (outside work hours)');
-    expect(feedTitle('all-afterwork')).toBe('Brussels trainee events: Everything (outside work hours)');
-    expect(feedDescription('policy-afterwork')).toContain('Only weekday events from 14:00');
+    expect(feedName('culture-afterwork')).toBe(feedName('culture'));
+    expect(feedTitle('all-afterwork')).toBe('Brussels trainee events');
+    expect(feedDescription('policy-afterwork')).toBe(feedDescription('policy'));
+    expect(feedDescription('policy')).toContain('after work, at lunchtime or at weekends');
   });
 
   it('names feeds and maps event-page filters to feeds', () => {
@@ -102,5 +102,19 @@ describe('ics calendar info', () => {
     expect(ics).toContain('X-WR-CALDESC:Networking evenings\\, receptions');
     expect(ics).toContain('REFRESH-INTERVAL;VALUE=DURATION:PT6H');
     expect(ics).toContain('TRANSP:TRANSPARENT');
+  });
+});
+
+describe('forCalendar', () => {
+  it('starts the entry at the reception and puts note and price first', async () => {
+    const { forCalendar } = await import('../src/lib/published');
+    const e = { ...ev('r', '2026-12-01T15:00', ['policy'], { end: '2026-12-01T20:00', description: 'Panel.', price: 0 }), note: 'Join for the reception at 18:30', receptionStart: '18:30' };
+    expect(forCalendar(e)).toMatchObject({
+      start: '2026-12-01T18:30',
+      end: '2026-12-01T20:00',
+      description: 'Join for the reception at 18:30\n\nPrice: Free\n\nPanel.',
+    });
+    const plain = ev('p', '2026-12-01T19:00', ['culture'], { price: 6.5 });
+    expect(forCalendar(plain)).toMatchObject({ start: '2026-12-01T19:00', description: 'Price: €6.50' });
   });
 });

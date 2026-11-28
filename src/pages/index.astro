@@ -1,12 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
-import { CATEGORIES, REGISTRATION, isAllDay, type Category, type Event } from '../lib/event';
-import { siteEvents } from '../lib/published';
+import { CATEGORIES, REGISTRATION, isAllDay, type Category } from '../lib/event';
+import { forCalendar, priceText, siteEvents, type ShownEvent as Event } from '../lib/published';
 import { buildMonths } from '../lib/calendar';
 import { eventSlug, googleEventLink } from '../lib/subscribe';
 import { feedForCategory } from '../lib/feeds';
 import { lastFetch } from '../lib/load';
-import { AFTER_WORK_FROM, fitsAroundWork } from '../lib/workday';
 
 const events = siteEvents();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -62,7 +61,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
 <Base title="Brussels Trainee Events" description="Free-time events for EU trainees in Brussels in one place." current="events">
   <header>
     <h1>Upcoming events</h1>
-    <p>Networking, receptions, culture and policy talks for trainees in Brussels.</p>
+    <p>Networking, receptions, careers, culture and policy talks for trainees in Brussels, all at times you can make: after work, at lunchtime near the institutions, or at weekends.</p>
     <p class="updated">
       New events are collected <strong>every night</strong> (around 05:15 Brussels time){updated && <>. Last update: <time datetime={fetchedAt}>{updated}</time></>}.
       {' '}<a href={`${base}/sources/`}>Which organisers are covered?</a>
@@ -79,11 +78,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
       <button type="button" data-filter="all" data-label="All" aria-pressed="true">All <span class="n"></span></button>
       {used.map((c) => <button type="button" data-filter={c} data-label={CATEGORIES[c]} aria-pressed="false">{CATEGORIES[c]} <span class="n"></span></button>)}
       {hasUnclassified && <button type="button" data-filter="unclassified" data-label="Unclassified" aria-pressed="false">Unclassified <span class="n"></span></button>}
-      <button type="button" class="afterwork" id="afterwork" aria-pressed="false" title={`Weekdays only from ${AFTER_WORK_FROM}; weekends and all-day events always`}>
-        <span aria-hidden="true">🕑</span> Outside work hours
-      </button>
     </nav>
-    <p class="afterwork-note" id="afterwork-note" hidden>Weekday events from {AFTER_WORK_FROM}, weekend and all-day events at any time.</p>
     <div class="toolbar-right">
       <div class="views" role="group" aria-label="View">
         <button type="button" data-view="list" aria-pressed="true">List</button>
@@ -108,7 +103,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
           <h2>{month}</h2>
           <ul>
             {list.map((e) => (
-              <li class="event" id={`ev-${eventSlug(e.id)}`} data-categories={cats(e)} data-afterwork={String(fitsAroundWork(e))} data-end={(e.end ?? e.start).slice(0, 10)}>
+              <li class="event" id={`ev-${eventSlug(e.id)}`} data-categories={cats(e)} data-end={(e.end ?? e.start).slice(0, 10)}>
                 <div class="when">{when(e)}</div>
                 <div class="what">
                   {e.registration === 'invitation' && <p class="invite">{REGISTRATION.invitation}</p>}
@@ -117,13 +112,15 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
                     {e.categories.map((c) => <span class="tag">{CATEGORIES[c]}</span>)}
                     {e.organiser}
                     {e.location && <> · {e.location}</>}
+                    {e.price !== undefined && <> · {priceText(e.price)}</>}
                   </p>
+                  {e.note && <p class="note"><span aria-hidden="true">🥂</span> {e.note}</p>}
                   {e.description && <p class="desc">{e.description}</p>}
                   {e.url && e.registration === 'required' && <p class="next-step"><a href={e.url} rel="noopener">Register on the organiser's page →</a></p>}
                   {e.url && e.registration === 'invitation' && <p class="next-step"><a href={e.url} rel="noopener">Ask the organiser for an invitation →</a></p>}
                   <div class="add">
                     <span class="add-label">Add this event:</span>
-                    <a class="btn btn-small" href={googleEventLink(e)} target="_blank" rel="noopener" data-add="google">Google Calendar</a>
+                    <a class="btn btn-small" href={googleEventLink(forCalendar(e))} target="_blank" rel="noopener" data-add="google">Google Calendar</a>
                     <a class="btn btn-small" href={icsHref(e)} download data-add="ics">Apple, Outlook &amp; others</a>
                   </div>
                   <p class="status" role="status" aria-live="polite" hidden></p>
@@ -153,7 +150,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
                 )}
                 {day.inMonth &&
                   day.events.map((e) => (
-                    <a class="cal-chip" href={`#day-${day.date}`} data-day={day.date} data-categories={cats(e)} data-afterwork={String(fitsAroundWork(e))} title={`${timeOf(e, day.date)} ${e.title}`}>
+                    <a class="cal-chip" href={`#day-${day.date}`} data-day={day.date} data-categories={cats(e)} title={`${timeOf(e, day.date)} ${e.title}`}>
                       <span class="cal-time">{timeOf(e, day.date)}</span> {e.title}
                     </a>
                   ))}
@@ -165,7 +162,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
               <h3>{longDayFmt.format(asUtc(day.date))}</h3>
               <ul>
                 {day.events.map((e) => (
-                  <li data-categories={cats(e)} data-afterwork={String(fitsAroundWork(e))}>
+                  <li data-categories={cats(e)}>
                     <span class="cal-time">{timeOf(e, day.date)}</span>
                     {e.url ? <a href={e.url} rel="noopener" class="cal-panel-title">{e.title}</a> : <span class="cal-panel-title">{e.title}</span>}
                     <span class="cal-panel-meta">
@@ -173,7 +170,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
                       {e.registration === 'invitation' && <> · {REGISTRATION.invitation}</>}
                     </span>
                     <span class="cal-panel-add">
-                      <a class="btn btn-small" href={googleEventLink(e)} target="_blank" rel="noopener" data-add="google">Google Calendar</a>
+                      <a class="btn btn-small" href={googleEventLink(forCalendar(e))} target="_blank" rel="noopener" data-add="google">Google Calendar</a>
                       <a class="btn btn-small" href={icsHref(e)} download data-add="ics">Apple, Outlook &amp; others</a>
                     </span>
                     <span class="status" role="status" aria-live="polite" hidden></span>
@@ -204,19 +201,16 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
 
     const events = [...document.querySelectorAll<HTMLElement>('.event')];
     const filterButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
-    // "Outside work hours" combines with the category filter; remembered per browser.
-    const afterWorkBtn = document.getElementById('afterwork') as HTMLButtonElement;
-    const afterWorkNote = document.getElementById('afterwork-note')!;
-    let afterWork = false;
+    // The "Outside work hours" toggle was retired with curation v1 (every event now fits around work);
+    // forget a choice an earlier version remembered.
     try {
-      afterWork = localStorage.getItem('bte-afterwork') === '1';
+      localStorage.removeItem('bte-afterwork');
     } catch {
-      // storage unavailable: start with the toggle off
+      // storage unavailable
     }
     const inCategory = (el: HTMLElement, f: string) => f === 'all' || (el.dataset.categories ?? '').split(' ').includes(f);
-    const inFilter = (el: HTMLElement, f: string) => inCategory(el, f) && (!afterWork || el.dataset.afterwork === 'true');
+    const inFilter = inCategory;
 
-    // Counts on the filter buttons follow the work-hours toggle.
     const updateCounts = () => {
       for (const b of filterButtons) {
         const n = events.filter((li) => inFilter(li, b.dataset.filter ?? 'all')).length;
@@ -229,10 +223,10 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
     const calLink = document.getElementById('cal-link') as HTMLAnchorElement;
     const filterFeeds = JSON.parse(calLink.dataset.filterFeeds ?? '{}') as Record<string, string>;
     const updateCalLink = (filter: string, label: string) => {
-      const feed = (filterFeeds[filter] ?? 'all') + (afterWork ? '-afterwork' : '');
+      const feed = filterFeeds[filter] ?? 'all';
       calLink.href = feed === 'all' ? calLink.pathname : `${calLink.pathname}?feed=${feed}`;
       const scope = filter === 'all' || filter === 'unclassified' ? 'all' : label;
-      calLink.setAttribute('aria-label', `Add ${scope} events${afterWork ? ' outside work hours' : ''} to your calendar`);
+      calLink.setAttribute('aria-label', `Add ${scope} events to your calendar`);
     };
 
     // Category filter for list, calendar chips and day panels, with a status line and an empty state.
@@ -241,8 +235,6 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
     const emptyBox = document.getElementById('empty-filter')!;
     const applyFilter = () => {
       updateCounts();
-      afterWorkBtn.setAttribute('aria-pressed', String(afterWork));
-      afterWorkNote.hidden = !afterWork;
       for (const b of filterButtons) b.setAttribute('aria-pressed', String(b.dataset.filter === filter));
       for (const el of document.querySelectorAll<HTMLElement>('.event, .cal-chip, .cal-panel li')) el.hidden = !inFilter(el, filter);
       for (const s of document.querySelectorAll<HTMLElement>('.month-list')) s.hidden = !s.querySelector('.event:not([hidden])');
@@ -255,29 +247,14 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
       const n = events.filter((li) => !li.hidden).length;
       const label = filterButtons.find((b) => b.dataset.filter === filter)?.dataset.label ?? '';
       const what = filter === 'all' ? `${n} upcoming ${n === 1 ? 'event' : 'events'}` : `${n} ${label} ${n === 1 ? 'event' : 'events'}`;
-      showing.textContent = `Showing ${filter === 'all' && !afterWork ? 'all ' : ''}${what}${afterWork ? ' outside work hours' : ''}`;
+      showing.textContent = `Showing ${filter === 'all' ? 'all ' : ''}${what}`;
       emptyBox.hidden = n > 0 || events.length === 0;
-      emptyBox.querySelector('[data-empty-label]')!.textContent = `${filter === 'all' ? '' : label}${afterWork ? ' after-work' : ''}`.trim() || 'upcoming';
+      emptyBox.querySelector('[data-empty-label]')!.textContent = filter === 'all' ? 'upcoming' : label;
       updateCalLink(filter, label);
     };
     for (const b of filterButtons) b.addEventListener('click', () => ((filter = b.dataset.filter ?? 'all'), applyFilter()));
     document.querySelector('[data-filter-reset]')?.addEventListener('click', () => {
       filter = 'all';
-      afterWork = false;
-      try {
-        localStorage.setItem('bte-afterwork', '0');
-      } catch {
-        // ignore
-      }
-      applyFilter();
-    });
-    afterWorkBtn.addEventListener('click', () => {
-      afterWork = !afterWork;
-      try {
-        localStorage.setItem('bte-afterwork', afterWork ? '1' : '0');
-      } catch {
-        // ignore
-      }
       applyFilter();
     });
 
@@ -340,9 +317,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
 
   <style is:global>
     .toolbar-right { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    .filters .afterwork { border-style: dashed; }
-    .filters .afterwork[aria-pressed='true'] { border-style: solid; }
-    .afterwork-note { margin: -12px 0 12px; color: var(--muted); font-size: 0.85rem; }
+    .note { margin: 4px 0; font-weight: 600; }
     .updated { font-size: 0.9rem; }
     .calendar-tip {
       display: flex;

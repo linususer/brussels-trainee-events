@@ -1,5 +1,4 @@
 import type { Category, Event } from './event';
-import { AFTER_WORK_FROM, fitsAroundWork } from './workday';
 
 /**
  * Event groups people choose from when subscribing. Every combination of
@@ -27,23 +26,23 @@ export type GroupId = keyof typeof GROUPS;
 export const groupIds = Object.keys(GROUPS) as GroupId[];
 
 /**
- * `all` (every event, also unclassified) or groups joined by `-` in fixed order,
- * e.g. `social-culture`; with `-afterwork` appended, only events outside work hours.
+ * `all` or groups joined by `-` in fixed order, e.g. `social-culture`. Feeds with
+ * `-afterwork` appended are kept for existing subscriptions: since curation v1 every
+ * feed holds only events outside work hours, so they serve the same events as their base.
  */
 export type FeedId = string;
 
 const AFTERWORK = '-afterwork';
 
-/** Splits a feed id into its group part and the work-hours option. */
+/** Splits a feed id into its group part and whether it is a legacy `-afterwork` alias. */
 export function parseFeed(feed: FeedId): { base: string; afterWork: boolean } {
   return feed.endsWith(AFTERWORK) ? { base: feed.slice(0, -AFTERWORK.length), afterWork: true } : { base: feed, afterWork: false };
 }
 
-/** Feed id for a selection of groups (all or none means `all`), optionally outside work hours only. */
-export function feedForSelection(selected: readonly GroupId[], afterWork = false): FeedId {
+/** Feed id for a selection of groups (all or none means `all`). */
+export function feedForSelection(selected: readonly GroupId[]): FeedId {
   const chosen = groupIds.filter((g) => selected.includes(g));
-  const base = chosen.length === 0 || chosen.length === groupIds.length ? 'all' : chosen.join('-');
-  return afterWork ? base + AFTERWORK : base;
+  return chosen.length === 0 || chosen.length === groupIds.length ? 'all' : chosen.join('-');
 }
 
 export function groupsOfFeed(feed: FeedId): GroupId[] {
@@ -51,36 +50,35 @@ export function groupsOfFeed(feed: FeedId): GroupId[] {
   return base === 'all' ? [...groupIds] : (base.split('-') as GroupId[]);
 }
 
-const baseFeeds: FeedId[] = [
+/** Feeds offered for subscription: `all` plus every non-empty proper subset of groups. */
+export const baseFeeds: FeedId[] = [
   'all',
   ...Array.from({ length: 2 ** groupIds.length - 2 }, (_, i) => groupIds.filter((_, bit) => ((i + 1) >> bit) & 1).join('-')),
 ];
 
-/** All published feeds: `all` plus every non-empty proper subset of groups, each also as `-afterwork`. */
+/** All published feeds: the base feeds plus their `-afterwork` aliases (same URLs as before curation v1). */
 export const feedIds: FeedId[] = [...baseFeeds, ...baseFeeds.map((f) => f + AFTERWORK)];
 
 export function eventsForFeed(events: Event[], feed: FeedId): Event[] {
-  const { base, afterWork } = parseFeed(feed);
-  const timed = afterWork ? events.filter(fitsAroundWork) : events;
-  if (base === 'all') return timed;
+  const { base } = parseFeed(feed);
+  if (base === 'all') return events;
   const cats = groupsOfFeed(feed).flatMap((g) => GROUPS[g].categories as readonly Category[]);
-  return timed.filter((e) => e.categories.some((c) => cats.includes(c)));
+  return events.filter((e) => e.categories.some((c) => cats.includes(c)));
 }
 
 export function feedName(feed: FeedId): string {
-  const { base, afterWork } = parseFeed(feed);
-  const name = base === 'all' ? 'Everything' : groupsOfFeed(feed).map((g) => GROUPS[g].name).join(' + ');
-  return afterWork ? `${name} (outside work hours)` : name;
+  const { base } = parseFeed(feed);
+  return base === 'all' ? 'Everything' : groupsOfFeed(feed).map((g) => GROUPS[g].name).join(' + ');
 }
 
 /** Calendar name shown in calendar apps. */
-export const feedTitle = (feed: FeedId) => (feed === 'all' ? 'Brussels trainee events' : `Brussels trainee events: ${feedName(feed)}`);
+export const feedTitle = (feed: FeedId) => (parseFeed(feed).base === 'all' ? 'Brussels trainee events' : `Brussels trainee events: ${feedName(feed)}`);
 
 export function feedDescription(feed: FeedId): string {
-  const { base, afterWork } = parseFeed(feed);
+  const { base } = parseFeed(feed);
   const text =
-    base === 'all' ? 'All events: networking, culture, policy talks and more.' : groupsOfFeed(feed).map((g) => GROUPS[g].description).join(' ');
-  return afterWork ? `${text} Only weekday events from ${AFTER_WORK_FROM}, plus weekend and all-day events.` : text;
+    base === 'all' ? 'All events: networking, careers, culture, policy talks and more.' : groupsOfFeed(feed).map((g) => GROUPS[g].description).join(' ');
+  return `${text} Only events you can attend after work, at lunchtime or at weekends.`;
 }
 
 /** Which group a category filter on the events page corresponds to (for "subscribe to this"). */

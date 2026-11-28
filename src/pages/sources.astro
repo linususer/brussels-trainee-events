@@ -6,14 +6,13 @@ import { sources } from '../../scrapers/sources';
 import { watchlist } from '../../scrapers/watchlist';
 import { considered } from '../../scrapers/considered';
 import { SOURCE_GROUPS, type SourceGroup } from '../../scrapers/types';
-import { loadEvents } from '../lib/load';
-import { upcoming } from '../lib/merge';
+import { assessedSiteEvents } from '../lib/published';
 import { COVERAGE, buildOverview, type Coverage, type SourceRow } from '../lib/overview';
 
 const statePath = resolve(process.cwd(), 'data/watch-state.json');
 const watchState = existsSync(statePath) ? JSON.parse(readFileSync(statePath, 'utf8')) : {};
-const today = new Date().toISOString().slice(0, 10);
-const overview = buildOverview(sources, watchlist, considered, watchState, upcoming(loadEvents(), today));
+const assessed = assessedSiteEvents().map((a) => ({ source: a.event.source, shown: a.verdict.show }));
+const overview = buildOverview(sources, watchlist, considered, watchState, assessed);
 
 const order = Object.keys(COVERAGE) as Coverage[];
 const pct = (n: number, of: number) => (of ? Math.round((n / of) * 100) : 0);
@@ -114,6 +113,7 @@ const tip = (c: Coverage, rows: SourceRow[], total: number) =>
               <div class="source-meta">
                 {SOURCE_GROUPS[r.group]}
                 {r.upcoming !== undefined && <> · {r.upcoming} upcoming {r.upcoming === 1 ? 'event' : 'events'} on this site</>}
+                {r.filtered ? <>, {r.filtered} more filtered out (during work hours, full, or not a free-time format)</> : null}
               </div>
               <div class="source-actions">
                 {r.signup && (
