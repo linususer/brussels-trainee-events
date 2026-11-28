@@ -13,13 +13,18 @@ const CATEGORY_RULES: [Category, RegExp][] = [
     'policy',
     /podium|panel|diskussion|discussion|debatte|debate|débat|konferenz|conference|conférence|vortrag|lecture|fachgespräch|gespräch|roundtable|runder tisch|symposium|expert workshop|fachworkshop|ambassador series|fireside chat|in conversation with|\bdialogue\b|briefing|hearing|anhörung/i,
   ],
-  ['party', /empfang|reception|réception|sommerfest|summer party|(?<!third[- ])\bparty\b|feier|cocktail|apéro|apero|\bfest\b/i],
-  ['networking', /networking|netzwerk|stammtisch|after-?work|meet-?up|get-together|kennenlern|drinks|quiz/i],
+  ['party', /empfang|reception|réception|sommerfest|summer party|(?<!third[- ])\bparty\b|feier|cocktail|apéro|apero|\bfest\b|pub crawl|karaoke|salsa|dance night/i],
+  [
+    'networking',
+    // Social formats of trainee associations (e.g. ECTA's Luma calendar), whose feeds carry only titles.
+    // "after work" also with a space; \b keeps "after workshops" out.
+    /networking|netzwerk|stammtisch|after[- ]?work\b|meet-?up|get-together|kennenlern|drinks|quiz|\bdinner\b|\bbbq\b|barbecue|speed[- ]friending|board ?games?|games? night|treasure hunt|\bplux\b|picnic|happy hour/i,
+  ],
   [
     'culture',
-    /konzert|concert|ausstellung|exhibition|exposition|vernissage|lesung|book reading|poetry reading|author reading|film|kino|cinema|cinéma|theater|théâtre|musik|music|singen|\bchor\b|choir|carol|chorale|guided tour|lunchtime tour|führung|visite/i,
+    /konzert|concert|ausstellung|exhibition|exposition|vernissage|lesung|book reading|poetry reading|author reading|film|movie|kino|cinema|cinéma|theater|théâtre|musik|music|singen|\bchor\b|choir|carol|chorale|guided tour|lunchtime tour|führung|visite|\bcrafts?\b|crochet|\bpainting\b|paint ?& ?(brew|sip)|history walk|walking tour|dance lesson/i,
   ],
-  ['sport', /\blauf\b|\brun\b|running|fußball|football|yoga|radtour|wanderung|\bhike\b|sportfest|turnier|tournament/i],
+  ['sport', /\blauf\b|\brun\b|running|fußball|football|yoga|radtour|wanderung|\bhike\b|sportfest|turnier|tournament|skating|bowling|bouldering/i],
 ];
 
 // Order matters: "keine Anmeldung erforderlich" must not count as "Anmeldung erforderlich".

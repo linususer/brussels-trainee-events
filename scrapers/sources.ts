@@ -8,6 +8,7 @@ import { bruegelAdapter, ecfrAdapter, linkListAdapter, parseEpcPage, parseFriend
 import { eclAdapter } from './adapters/ecl';
 // import { corAdapter } from './adapters/cor'; // paused, see below
 import { eescAdapter } from './adapters/eesc';
+import { lumaAdapter } from './adapters/luma';
 // import { jsonLdAdapter } from './adapters/jsonld';
 // import { icalAdapter } from './adapters/ical';
 // import { htmlListAdapter } from './adapters/html';
@@ -107,6 +108,14 @@ export const sources: Adapter[] = [
     homepage: 'https://www.ypfp.org/brussels',
     // Feed covers all branches; the adapter keeps events located in Brussels.
     feedUrl: 'https://members.ypfp.org/events/RSS',
+  }),
+  lumaAdapter({
+    id: 'ecta',
+    organiser: 'European Commission Trainees Association (ECTA)',
+    group: 'network',
+    homepage: 'https://luma.com/calendar/cal-nXiEKh722BM3u7L',
+    // Public Luma calendar, read through its iCal feed ("Add iCal Subscription").
+    calendarId: 'cal-nXiEKh722BM3u7L',
   }),
   openEuropaAdapter({
     id: 'hoeh',

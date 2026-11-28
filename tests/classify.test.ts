@@ -21,6 +21,19 @@ describe('classify categories', () => {
     ['Adventsbasar', ['christmas-market']],
     ['Adventssingen', ['culture']],
     ['Chorprobe', []], // "chor" only as a word
+    // Social formats of trainee associations (titles only, e.g. ECTA's Luma feed)
+    ['Pub Crawl', ['party']],
+    ['Égalité After Work BBQ', ['networking']],
+    ['Speed Friending', ['networking']],
+    ['🎲 Board Games Night', ['networking']],
+    ['International Dinner vol. 2', ['networking']],
+    ['Brussels Treasure Hunt', ['networking']],
+    ['1st PLUX Night', ['networking']],
+    ['Trainee Happy Hour & Salsa Night', ['party', 'networking']],
+    ['Halloween Movie Night', ['culture']],
+    ['Paint & Brew - 2nd Ed.', ['culture']],
+    ['CROCHETING WORKSHOP – Coffee, Crafts & Good Company', ['culture']],
+    ['Ice skating', ['sport']],
   ])('%s → %j', (title, expected) => {
     expect(classify({ title }).categories).toEqual(expected);
   });
@@ -46,6 +59,9 @@ describe('classify categories', () => {
     expect(classify({ title: 'Third-party cookies and third party data' }).categories).toEqual([]);
     expect(classify({ title: 'Christmas party' }).categories).toEqual(['party']);
     expect(classify({ title: 'Book reading and Chor concert' }).categories).toEqual(['culture']);
+    expect(classify({ title: 'Findings presented after workshops in the regions' }).categories).toEqual([]);
+    expect(classify({ title: 'Aircraft emissions and the ETS' }).categories).toEqual([]);
+    expect(classify({ title: 'Plenary on the Pluxemburg file' }).categories).toEqual([]);
   });
 });
 

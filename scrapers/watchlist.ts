@@ -47,9 +47,6 @@ export const watchlist: WatchEntry[] = [
   { id: 'euagenda', group: 'aggregator', organiser: 'EU Agenda (aggregator)', status: 'blocked', reviewed: '2026-11-21', url: 'https://euagenda.eu/', note: 'Cloudflare; check terms/API' },
 
   // EU-wide: young professional & trainee networks, culture
-  // Probation (2026-11-28): public Luma calendar found; watched for a few nights to confirm it is
-  // reachable from GitHub's servers before a Luma adapter is written (docs/sources.md, round 1).
-  { id: 'ecta', group: 'network', organiser: 'European Commission Trainees Association (ECTA)', status: 'no-calendar', reviewed: '2026-11-28', url: 'https://luma.com/calendar/cal-nXiEKh722BM3u7L', note: 'public event calendar on Luma; adapter planned' },
   { id: 'eunic-bxl', group: 'culture', organiser: 'EUNIC Brussels (cultural institutes of EU member states)', status: 'not-located', reviewed: '2026-11-22', note: 'no public calendar found; announcements on Instagram/LinkedIn/X' },
 
   { id: 'ceps', group: 'think-tank', organiser: 'Centre for European Policy Studies (CEPS)', status: 'blocked', reviewed: '2026-11-22', url: 'https://www.ceps.eu/ceps-events/', note: 'Cloudflare challenge on event pages; events are free and open to the public' },

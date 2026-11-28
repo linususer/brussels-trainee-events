@@ -1,0 +1,1180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Luma//ECTA Events//EN
+X-WR-CALNAME:ECTA Events
+X-WR-CALDESC:Luma Calendar
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART:20260418T215900Z
+DTEND:20260419T040000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-QOY1txHB54Xf840@events.lu.ma
+SUMMARY:House & Dance Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/73t1w1cl\n\nAd
+ dress:\nC12\nBruxelles, Bruxelles\nBelgium\n\nHosted by ECTA
+LOCATION:C12, Rue du Marché aux Herbes 116, 1000 Bruxelles, Belgium
+GEO:50.846232400000005;4.355618
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260419T083000Z
+DTEND:20260419T172000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-vBxyGZ8bA1RjuMO@events.lu.ma
+SUMMARY:Hike to Hallerbos
+DESCRIPTION:Get up-to-date information at: https://luma.com/7a25ba4j\n\nAd
+ dress:\nHallerbos\nBelgium\n\nHosted by ECTA
+LOCATION:Hallerbos, Belgium
+GEO:50.707063299999994;4.2900991
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260423T160000Z
+DTEND:20260423T171500Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-BmAHANJ0PMyNvlB@events.lu.ma
+SUMMARY:JPP Info & Networking Session
+DESCRIPTION:Get up-to-date information at: https://luma.com/9kkseqpd\n\nAd
+ dress:\nRue de la Loi 107\nThe talk will be on Floor 0, Rooms 035-040.\nBr
+ uxelles, Bruxelles\nBelgium\n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260424T180000Z
+DTEND:20260424T220000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-LMPk0aQyoAKuLfp@events.lu.ma
+SUMMARY:Rollerskating & Karaoke Night
+DESCRIPTION:Get up-to-date information at: https://luma.com/jpbr05r0\n\nAd
+ dress:\nRollerland Brussels vzw\nBruxelles, Bruxelles\nBelgium\n\nHosted b
+ y ECTA
+LOCATION:Rollerland Brussels vzw, Main Hall, Rue Dieudonné Lefèvre 4, 10
+ 20 Bruxelles, Belgium
+GEO:50.8709862;4.3485477999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260425T210000Z
+DTEND:20260426T040000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-ABAtQBHpkM2vv9e@events.lu.ma
+SUMMARY:Nuit Blanche - Old School Vs. New School Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/9g4yjqjh\n\nAd
+ dress:\nBIRDY Brussel\nBruxelles, Bruxelles\nBelgium\n\nHosted by ECTA
+LOCATION:BIRDY Brussel, Bd de Waterloo 36/37, 1000 Bruxelles, Belgium
+GEO:50.8373658;4.357819
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260501T133000Z
+DTEND:20260501T220000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-DfKNZkqXsncmdMn@events.lu.ma
+SUMMARY:Open Air @ Bois de la Cambre
+DESCRIPTION:Get up-to-date information at: https://luma.com/9aq5sptm\n\nAd
+ dress:\nAv. de Flore 3\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Av. de Flore 3, 1000 Bruxelles, Belgium
+GEO:50.8093487;4.3778586
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260502T090000Z
+DTEND:20260502T120000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-w1lHcqwut7GxbDB@events.lu.ma
+SUMMARY:Paint & Brew - 2nd Ed.
+DESCRIPTION:Get up-to-date information at: https://luma.com/ulu3jiov\n\nAd
+ dress:\nMIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brusse
+ ls\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Bruss
+ els, Rue Gray 4A, 1040 Etterbeek, Belgium
+GEO:50.8361637;4.3811471
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260506T153000Z
+DTEND:20260506T163000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-HUONLL8in0biWe5@events.lu.ma
+SUMMARY:Sparking Change Beyond Brussels: A Journey from Policy to Building
+  an Environmental NGO
+DESCRIPTION:Get up-to-date information at: https://luma.com/rinx2j1c\n\nHo
+ sted by ECTA
+LOCATION:https://luma.com/event/evt-HUONLL8in0biWe5
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260506T163000Z
+DTEND:20260506T183000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-b4l6hxw6pZFBgP5@events.lu.ma
+SUMMARY:Jacques Delors Society Inauguration
+DESCRIPTION:Get up-to-date information at: https://luma.com/dsrf7gtl\n\nAd
+ dress:\nJames Joyce\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:James Joyce, Rue Archimède 34, 1000 Bruxelles, Belgium
+GEO:50.8449879;4.3835571
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260509T120000Z
+DTEND:20260509T133000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-rO2NbzmDClodfJG@events.lu.ma
+SUMMARY:Queer History Walk
+DESCRIPTION:Get up-to-date information at: https://luma.com/0tcnemb0\n\nAd
+ dress:\nRue de Trèves 1\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue de Trèves 1, 1050 Ixelles, Belgium
+GEO:50.837947899999996;4.3738345
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260511T163000Z
+DTEND:20260511T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-yqRaXnKFpleePv1@events.lu.ma
+SUMMARY:Debate: Extreme right and the extreme left are equal threating to 
+ the democratic system
+DESCRIPTION:Get up-to-date information at: https://luma.com/7enyq5vx\n\nAd
+ dress:\nCommission européenne Bâtiment Charlemagne (CHAR)\nBruxelles, Be
+ lgium\n\nHosted by ECTA
+LOCATION:Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Lo
+ i 170, 1040 Bruxelles, Belgium
+GEO:50.843648099999996;4.3800694
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260514T093000Z
+DTEND:20260514T133000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-23G4k3IEOO2BX2N@events.lu.ma
+SUMMARY:🌈 Pride Picnic & Banner Painting 🏳️‍🌈
+DESCRIPTION:Get up-to-date information at: https://luma.com/7a9gcy48\n\nAd
+ dress:\nParc de Bruxelles\nBrussels, Belgium\n\nHosted by ECTA
+LOCATION:Parc de Bruxelles, 1000 Brussels, Belgium
+GEO:50.8441724;4.3635553
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260514T170000Z
+DTEND:20260514T190000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-7Tu4VmbAOPjXuNN@events.lu.ma
+SUMMARY:BBT Pub Quiz
+DESCRIPTION:Get up-to-date information at: https://luma.com/kh0h55pq\n\nAd
+ dress:\nJames Joyce\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:James Joyce, Rue Archimède 34, 1000 Bruxelles, Belgium
+GEO:50.8449879;4.3835571
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260516T123000Z
+DTEND:20260516T153000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-y4IPGhxma50niyl@events.lu.ma
+SUMMARY:🌈 Brussels Pride March – Join Us! 🏳️‍🌈🇪🇺
+DESCRIPTION:Get up-to-date information at: https://luma.com/vhnd6tlt\n\nAd
+ dress:\nRue Ravenstein\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue Ravenstein, 1000 Bruxelles, Belgium
+GEO:50.8442538;4.3592524
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260516T190000Z
+DTEND:20260516T213000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-CHcljA5NhNdiYqp@events.lu.ma
+SUMMARY:🎤✨ Eurovision Grand Final Watch Party ✨🎤
+DESCRIPTION:Get up-to-date information at: https://luma.com/d67i8ptq\n\nAd
+ dress:\nThe Wild Geese\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:The Wild Geese, Av. Livingstone 2/4, 1000 Bruxelles, Belgium
+GEO:50.8448615;4.3773276999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260518T163000Z
+DTEND:20260518T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-9QeNFoLz0wAerNW@events.lu.ma
+SUMMARY:Debate x Eurovision Society Collab 🎶
+DESCRIPTION:Get up-to-date information at: https://luma.com/57qpq2ob\n\nAd
+ dress:\nCommission européenne Bâtiment Charlemagne (CHAR)\nBruxelles, Be
+ lgium\n\nHosted by ECTA
+LOCATION:Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Lo
+ i 170, 1040 Bruxelles, Belgium
+GEO:50.843648099999996;4.3800694
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260519T170000Z
+DTEND:20260519T190000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-s719NjIK6XVPZGG@events.lu.ma
+SUMMARY:💃🍻 Trainee Happy Hour & Salsa Night🍻💃
+DESCRIPTION:Get up-to-date information at: https://luma.com/oosmqv4n\n\nAd
+ dress:\nKamea Bar, Cocktails & Lounge\nBruxelles, Belgium\n\nHosted by ECT
+ A
+LOCATION:Kamea Bar, Cocktails & Lounge, Rue Franklin 3/5, 1000 Bruxelles, 
+ Belgium
+GEO:50.8442259;4.3843631
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260522T183000Z
+DTEND:20260523T003000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-Q5fVk5xEyyfM6gJ@events.lu.ma
+SUMMARY:Pub Crawl & Karaoke Night
+DESCRIPTION:Get up-to-date information at: https://luma.com/2q50r0d7\n\nAd
+ dress:\nAu Bassin\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Au Bassin, Quai aux Briques 74, 1000 Bruxelles, Belgium
+GEO:50.8529692;4.3468960999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260524T090000Z
+DTEND:20260524T110000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-YCARLimLhuyJn1C@events.lu.ma
+SUMMARY:Crafts Day @ MIR
+DESCRIPTION:Get up-to-date information at: https://luma.com/qzj74y1k\n\nAd
+ dress:\nMIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brusse
+ ls\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Bruss
+ els, Rue Gray 4A, 1040 Etterbeek, Belgium
+GEO:50.8361637;4.3811471
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260525T140000Z
+DTEND:20260525T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-Iip5VwXIsIlF84h@events.lu.ma
+SUMMARY:European Picnic
+DESCRIPTION:Get up-to-date information at: https://luma.com/k7g2cqnr\n\nAd
+ dress:\nCambre Woods\nBrussels, Belgium\n\nHosted by ECTA
+LOCATION:Cambre Woods, Brussels, Belgium
+GEO:50.800812799999996;4.3828024
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260527T163000Z
+DTEND:20260527T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-J2wN10QEe6EDTmP@events.lu.ma
+SUMMARY:Yoga & Wellbeing Session
+DESCRIPTION:Get up-to-date information at: https://luma.com/uesladkp\n\nAd
+ dress:\nRue Joseph II 70\nEAC Wellbeing Room\nBruxelles, Belgium\n\nHosted
+  by ECTA
+LOCATION:Rue Joseph II 70, 1000 Bruxelles, Belgium
+GEO:50.8457145;4.3747704
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260529T203000Z
+DTEND:20260529T230000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-QBSeNe76Rb3DtnN@events.lu.ma
+SUMMARY:Superstar Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/lgbelzmb\n\nAd
+ dress:\nCafé Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium
+GEO:50.839570099999996;4.3729645999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260530T120000Z
+DTEND:20260530T130000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-daCd1blnnG2zEI1@events.lu.ma
+SUMMARY:Syncycle Session (Trainee Exclusive)🚴
+DESCRIPTION:Get up-to-date information at: https://luma.com/k8piyy8h\n\nAd
+ dress:\nSyncycle\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Syncycle, Rue Lesbroussart 64, 1050 Ixelles, Belgium
+GEO:50.827545699999995;4.367848899999999
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260603T163000Z
+DTEND:20260603T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-DuaFm12obHRKYfn@events.lu.ma
+SUMMARY:Yoga & Wellbeing Session, 2nd Ed.
+DESCRIPTION:Get up-to-date information at: https://luma.com/yvyspjg4\n\nAd
+ dress:\nRue Joseph II 70\nThe session will take place in EAC Wellbeing Roo
+ m — J-70 / -1 / 066\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue Joseph II 70, 1000 Bruxelles, Belgium
+GEO:50.8457145;4.3747704
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260604T163000Z
+DTEND:20260604T183000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-Z6cQ7huBSIPhOAG@events.lu.ma
+SUMMARY:Crafts Evening
+DESCRIPTION:Get up-to-date information at: https://luma.com/ay6lbcor\n\nAd
+ dress:\nCraft Studios\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Craft Studios, Rue du Viaduc 66, 1050 Ixelles, Belgium
+GEO:50.8334032;4.3699828
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260606T083000Z
+DTEND:20260606T110000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-JBwgyC4scKB4VtR@events.lu.ma
+SUMMARY:Pancakes & Art
+DESCRIPTION:Get up-to-date information at: https://luma.com/vex2q94l\n\nAd
+ dress:\nPop's Pancakes\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Pop's Pancakes, Rue du Couloir 5, 1050 Ixelles, Belgium
+GEO:50.8298232;4.370862
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260608T163000Z
+DTEND:20260608T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-WEGpDJcizh0lL1w@events.lu.ma
+SUMMARY:Debate Society - Weekly Debate
+DESCRIPTION:Get up-to-date information at: https://luma.com/3cqdl8w6\n\nAd
+ dress:\nCommission européenne Bâtiment Charlemagne (CHAR)\nBruxelles, Be
+ lgium\n\nHosted by ECTA
+LOCATION:Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Lo
+ i 170, 1040 Bruxelles, Belgium
+GEO:50.843648099999996;4.3800694
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260610T163000Z
+DTEND:20260610T174500Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-IeAhhfv0wi1roZn@events.lu.ma
+SUMMARY:Introduction to UN Climate Negotiations and Youth Engagement: Towa
+ rds COP31
+DESCRIPTION:Get up-to-date information at: https://luma.com/n2dhdhge\n\nAd
+ dress:\nAv. d'Auderghem 19\nBuilding: BREY2 (DG CLIMA)\nRoom 402 (ground f
+ loor)\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Av. d'Auderghem 19, 1040 Bruxelles, Belgium
+GEO:50.840808599999995;4.384608000000001
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260610T163000Z
+DTEND:20260610T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-eA0BeNGAxZUuCNL@events.lu.ma
+SUMMARY:BBT beyond the EU - What comes after?
+DESCRIPTION:Get up-to-date information at: https://luma.com/qs8488g1\n\nAd
+ dress:\nKamilou\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Kamilou, Rue Joseph II 36, 1000 Bruxelles, Belgium
+GEO:50.8459596;4.3721216
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260614T090000Z
+DTEND:20260614T110000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-pTwlSTe9LIui2cP@events.lu.ma
+SUMMARY:Paint & Brew 3rd Ed.
+DESCRIPTION:Get up-to-date information at: https://luma.com/w8cygklz\n\nAd
+ dress:\nMIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Brusse
+ ls\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:MIR Concept Coffee Store ️ Place Jourdan (Etterbeek) 1040 Bruss
+ els, Rue Gray 4A, 1040 Etterbeek, Belgium
+GEO:50.8361637;4.3811471
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260616T160000Z
+DTEND:20260616T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-qPAN0bks7P3NLnS@events.lu.ma
+SUMMARY:Free Bulgarian Dance Lesson
+DESCRIPTION:Get up-to-date information at: https://luma.com/itqa5znc\n\nAd
+ dress:\nKamea Bar, Cocktails & Lounge\nBruxelles, Belgium\n\nHosted by ECT
+ A
+LOCATION:Kamea Bar, Cocktails & Lounge, Rue Franklin 3/5, 1000 Bruxelles, 
+ Belgium
+GEO:50.8442259;4.3843631
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260616T163000Z
+DTEND:20260616T174500Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-ZFWhaTssN81LnGh@events.lu.ma
+SUMMARY:Webinar: Let's Talk Accessibility
+DESCRIPTION:Get up-to-date information at: https://luma.com/2fg6kths\n\nAd
+ dress:\nCheck event page for more details.\n\nHosted by ECTA
+LOCATION:https://luma.com/event/evt-ZFWhaTssN81LnGh
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260619T190000Z
+DTEND:20260620T010000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-73MdNPRNCAwfup0@events.lu.ma
+SUMMARY:Music Festival Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/10q10sev\n\nAd
+ dress:\nScène Brussels\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Scène Brussels, Rue du Marché aux Poulets 32, 1000 Bruxelles, B
+ elgium
+GEO:50.8487022;4.3510903
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260621T130000Z
+DTEND:20260621T163000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-UwJIArqohCh7dHD@events.lu.ma
+SUMMARY:Board Game Afternoon
+DESCRIPTION:Get up-to-date information at: https://luma.com/4kpjs9f1\n\nAd
+ dress:\nChez Cubitus XL - Bar à jeux et Magasin\nIxelles, Belgium\n\nHost
+ ed by ECTA
+LOCATION:Chez Cubitus XL - Bar à jeux et Magasin, Blvd Géneral Jacques 2
+ 53, 1050 Ixelles, Belgium
+GEO:50.821691699999995;4.388321299999999
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260622T163000Z
+DTEND:20260622T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-yKufNjPf6IBhQN1@events.lu.ma
+SUMMARY:Debate x Earth Society: Debate on Climate communication
+DESCRIPTION:Get up-to-date information at: https://luma.com/nvsq6v1b\n\nAd
+ dress:\nCommission européenne Bâtiment Charlemagne (CHAR)\nBruxelles, Be
+ lgium\n\nHosted by ECTA
+LOCATION:Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Lo
+ i 170, 1040 Bruxelles, Belgium
+GEO:50.843648099999996;4.3800694
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260623T163000Z
+DTEND:20260623T174500Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-VHC2ZgPyQ4DYq1Z@events.lu.ma
+SUMMARY:Rethinking inclusion: Voices from the EU's Outermost Regions
+DESCRIPTION:Get up-to-date information at: https://luma.com/cg4wkcra\n\nAd
+ dress:\nRue de la Loi 107\nFloor 0, Room 035-040\nBruxelles, Belgium\n\nHo
+ sted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260624T150000Z
+DTEND:20260624T160000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-WyfA9eTlgdJlCSn@events.lu.ma
+SUMMARY:OECD x ECTA Outreach Event
+DESCRIPTION:Get up-to-date information at: https://luma.com/susknvwe\n\nHo
+ sted by ECTA
+LOCATION:https://luma.com/event/evt-WyfA9eTlgdJlCSn
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260626T100000Z
+DTEND:20260626T110000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-nFK5efBRCSwZnw9@events.lu.ma
+SUMMARY:Panel Talk with EU Officials: Life After the Concours
+DESCRIPTION:Get up-to-date information at: https://luma.com/r4uwzw0g\n\nAd
+ dress:\nRue de la Loi 107\nGround Floor, Room 032-035\nBruxelles, Belgium
+ \n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260627T100000Z
+DTEND:20260627T193000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-dAubioLcPUZBQy8@events.lu.ma
+SUMMARY:Dinant Day Trip
+DESCRIPTION:Get up-to-date information at: https://luma.com/zp4ii1dg\n\nAd
+ dress:\nDinant\nDinant, Belgium\n\nHosted by ECTA
+LOCATION:Dinant, Belgium
+GEO:50.262709699999995;4.9106023
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260630T163000Z
+DTEND:20260630T173000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-HOJvkSeoTSvF4jS@events.lu.ma
+SUMMARY:Interview Workshop
+DESCRIPTION:Get up-to-date information at: https://luma.com/byh0bzlp\n\nAd
+ dress:\nRue de la Loi 107\nMeeting Room 040\nBruxelles, Belgium\n\nHosted 
+ by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260703T180000Z
+DTEND:20260703T220000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-MHoi1RYEQYR5hmk@events.lu.ma
+SUMMARY:Karaoke for your Inner Child
+DESCRIPTION:Get up-to-date information at: https://luma.com/cl52egay\n\nAd
+ dress:\nRed Karaoke\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Red Karaoke, Rue des Pierres 45, 1000 Bruxelles, Belgium
+GEO:50.846915499999994;4.3507565
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260704T100000Z
+DTEND:20260704T140000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-8c5vqb7euRW4SME@events.lu.ma
+SUMMARY:Craft and Read Picnic
+DESCRIPTION:Get up-to-date information at: https://luma.com/kfctpise\n\nAd
+ dress:\nJosaphat Park\nSchaerbeek, Belgium\n\nHosted by ECTA
+LOCATION:Josaphat Park, Avenue Ambassadeur van Vollenhoven, 1030 Schaerbee
+ k, Belgium
+GEO:50.8639863;4.383962299999999
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260705T134500Z
+DTEND:20260705T170000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-JTPtYFeFNKH5osv@events.lu.ma
+SUMMARY:Museum & Debate Sunday Megacollab
+DESCRIPTION:Get up-to-date information at: https://luma.com/0my02v6w\n\nAd
+ dress:\nHouse of European History\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:House of European History, Rue Belliard 135, 1040 Bruxelles, Belg
+ ium
+GEO:50.839963399999995;4.378553600000001
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260707T110000Z
+DTEND:20260707T120000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-drTU3CbSo2sWEJR@events.lu.ma
+SUMMARY:European Central Bank Info Session
+DESCRIPTION:Get up-to-date information at: https://luma.com/syfw7wcy\n\nHo
+ sted by ECTA
+LOCATION:https://luma.com/event/evt-drTU3CbSo2sWEJR
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260708T080000Z
+DTEND:20260708T130000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-RT9bXPt3G68zBGT@events.lu.ma
+SUMMARY:Visit to the EIB Brussels Office
+DESCRIPTION:Get up-to-date information at: https://luma.com/qgpc0hwc\n\nAd
+ dress:\nRdpt Robert Schuman 6\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rdpt Robert Schuman 6, 1040 Bruxelles, Belgium
+GEO:50.8419009;4.3838207
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260713T163000Z
+DTEND:20260713T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-7ZsDwYDeCHLjVwt@events.lu.ma
+SUMMARY:Final Debate: EU Traineeships & economic accessibility
+DESCRIPTION:Get up-to-date information at: https://luma.com/to2fp199\n\nAd
+ dress:\nCommission européenne Bâtiment Charlemagne (CHAR)\nBruxelles, Be
+ lgium\n\nHosted by ECTA
+LOCATION:Commission européenne Bâtiment Charlemagne (CHAR), Rue de la Lo
+ i 170, 1040 Bruxelles, Belgium
+GEO:50.843648099999996;4.3800694
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260714T160000Z
+DTEND:20260714T183000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-ZHc1llC1ANPp8hX@events.lu.ma
+SUMMARY:Meet the DG - Insights from FISMA, DEFIS and JRC
+DESCRIPTION:Get up-to-date information at: https://luma.com/ax2t4tcx\n\nAd
+ dress:\nRue de la Loi 107\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260715T170000Z
+DTEND:20260715T190000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-PfDp7FEITQ6jeHs@events.lu.ma
+SUMMARY:Meet an MEP: Sabrina Repp (S&D Group)
+DESCRIPTION:Get up-to-date information at: https://luma.com/12hnrn88\n\nAd
+ dress:\nPestana Brussels Schuman\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Pestana Brussels Schuman, Pl. Jean Rey, 1040 Bruxelles, Belgium
+GEO:50.8405298;4.3809867
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260719T130000Z
+DTEND:20260719T170000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-YnFEaoEPu2rALwK@events.lu.ma
+SUMMARY:Cyprus Conflict Awareness Discussion
+DESCRIPTION:Get up-to-date information at: https://luma.com/v82420qf\n\nAd
+ dress:\nTour & Taxis\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Tour & Taxis, Av. du Port 86C, 1000 Bruxelles, Belgium
+GEO:50.865260799999994;4.3486687
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260722T103000Z
+DTEND:20260722T113000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-0hGTDSz1iNE2KXU@events.lu.ma
+SUMMARY:Workshop - AI skills for your career
+DESCRIPTION:Get up-to-date information at: https://luma.com/83lf2gw1\n\nAd
+ dress:\nRue du Champ de Mars 21\nPolicy Lab, 4th Floor\nIxelles, Belgium\n
+ \nHosted by ECTA
+LOCATION:Rue du Champ de Mars 21, 1050 Ixelles, Belgium
+GEO:50.8386487;4.3652425
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260722T163000Z
+DTEND:20260722T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-ktn4tAHKaGZa4cd@events.lu.ma
+SUMMARY:DiveEARTHity – Climate Vulnerability through an Intersectional L
+ ens
+DESCRIPTION:Get up-to-date information at: https://luma.com/c5ls9tiq\n\nAd
+ dress:\nRue de la Loi 107\nConference room on the ground floor\nBruxelles,
+  Belgium\n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260723T150000Z
+DTEND:20260724T020000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-V7w4TEfvjwQmIFt@events.lu.ma
+SUMMARY:Rooftop Party + Afterparty: PRINI x The Couch
+DESCRIPTION:Get up-to-date information at: https://luma.com/lsekdvp3\n\nAd
+ dress:\nalbert\n🎵 17:00–23:00 — Albert Rooftop (Party)\n🌙 23:00
+ –04:00 — Plein Publiek (Afterparty)\nBruxelles, Belgium\n\nHosted by E
+ CTA
+LOCATION:albert, Mont des Arts 28, 1000 Bruxelles, Belgium
+GEO:50.843376;4.3560992
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260730T160000Z
+DTEND:20260730T230000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-p0Sy4EDKX01C7wY@events.lu.ma
+SUMMARY:Final M26 Plux meetup
+DESCRIPTION:Get up-to-date information at: https://luma.com/euhbuioq\n\nAd
+ dress:\nPlace du Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Place du Luxembourg, Pl. du Luxembourg, 1050 Ixelles, Belgium
+GEO:50.8389895;4.372725
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260911T143000Z
+DTEND:20260911T153000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-swRYECWNjp6KidC@events.lu.ma
+SUMMARY:Test Event
+DESCRIPTION:Get up-to-date information at: https://luma.com/50ekby10\n\nAd
+ dress:\nPlace du Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Place du Luxembourg, Pl. du Luxembourg, 1050 Ixelles, Belgium
+GEO:50.8389895;4.372725
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260929T160000Z
+DTEND:20260929T180000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-w3e87hHwtoKgdiO@events.lu.ma
+SUMMARY:Beer & Frites
+DESCRIPTION:Get up-to-date information at: https://luma.com/epv7jd42\n\nAd
+ dress:\nPlace Jourdan\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:Place Jourdan, Pl. Jourdan, Etterbeek, Belgium
+GEO:50.837614;4.380934
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261001T170000Z
+DTEND:20261001T220000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-LSisugvQFQDKEvo@events.lu.ma
+SUMMARY:1st PLUX Night
+DESCRIPTION:Get up-to-date information at: https://luma.com/vwba24hs\n\nAd
+ dress:\nPlace du Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Place du Luxembourg, Pl. du Luxembourg, 1050 Ixelles, Belgium
+GEO:50.8389895;4.372725
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261002T173000Z
+DTEND:20261002T203000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-goS7Tq5S5gaVx75@events.lu.ma
+SUMMARY:Pub Crawl
+DESCRIPTION:Get up-to-date information at: https://luma.com/if9vv3hp\n\nAd
+ dress:\nSchuman roundabout\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Schuman roundabout, Rdpt Robert Schuman, Bruxelles, Belgium
+GEO:50.8425687;4.3835369
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261003T120000Z
+DTEND:20261003T150000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-zP3X7NDktOAGu7i@events.lu.ma
+SUMMARY:Brussels Treasure Hunt
+DESCRIPTION:Get up-to-date information at: https://luma.com/18cf8aqw\n\nAd
+ dress:\nParc de Bruxelles\nWarandepark Fontein ⛲\nBrussels, Belgium\n\nH
+ osted by ECTA
+LOCATION:Parc de Bruxelles, 1000 Brussels, Belgium
+GEO:50.845700637556355;4.364220703576027
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261004T100000Z
+DTEND:20261004T130000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-xiE0VbkZpMGBSov@events.lu.ma
+SUMMARY:Hike: Sonian Forest
+DESCRIPTION:Get up-to-date information at: https://luma.com/szi0x749\n\nAd
+ dress:\nHippodrome de Boitsfort\nClose to the golf areas\nUccle, Belgium\n
+ \nHosted by ECTA
+LOCATION:Hippodrome de Boitsfort, 1180 Uccle, Belgium
+GEO:50.7962511;4.3966940999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261005T073000Z
+DTEND:20261005T090000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-H7AJHCoo59Ayqjt@events.lu.ma
+SUMMARY:ECTA Presentation
+DESCRIPTION:Get up-to-date information at: https://luma.com/2kk0cx9m\n\nHo
+ sted by ECTA
+LOCATION:https://luma.com/event/evt-H7AJHCoo59Ayqjt
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261007T110000Z
+DTEND:20261007T120000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-94mBFI8WXxPh8gM@events.lu.ma
+SUMMARY:Meet ECTA Lunch
+DESCRIPTION:Get up-to-date information at: https://luma.com/16bgbw2t\n\nAd
+ dress:\nRue de la Loi 107\nMeet us in the Cafeteria on the 22nd floor!\nBr
+ uxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261008T103000Z
+DTEND:20261008T140000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-zJxiDgBPtHxSiuN@events.lu.ma
+SUMMARY:Commission Presentation + Visit to Audovisuals Studios and Press R
+ oom at the Berlaymont
+DESCRIPTION:Get up-to-date information at: https://luma.com/cdeaxhjs\n\nAd
+ dress:\nBerlaymont\nMeeting point: in front of Berlaymont Building (next t
+ o the yellow wall).\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Berlaymont, Rue de la Loi 200, 1049 Bruxelles, Belgium
+GEO:50.8435894;4.3823954
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261009T160000Z
+DTEND:20261009T183000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-fWY8YGkNcf7Q8VH@events.lu.ma
+SUMMARY:International Dinner
+DESCRIPTION:Get up-to-date information at: https://luma.com/6cror8ly\n\nAd
+ dress:\nRue de la Loi 107\nMeet us in the Cafeteria on the 22nd floor!\nBr
+ uxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261013T163000Z
+DTEND:20261013T190000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-G599fGzD4BehcEN@events.lu.ma
+SUMMARY:Meet the ECTA Board Candidates
+DESCRIPTION:Get up-to-date information at: https://luma.com/4c4r0jhe\n\nAd
+ dress:\nThe Wild Rover Irish Pub & Sports Bar\nBruxelles, Belgium\n\nHoste
+ d by ECTA
+LOCATION:The Wild Rover Irish Pub & Sports Bar, Rue Joseph II 100, 1000 Br
+ uxelles, Belgium
+GEO:50.8448755;4.377047
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261015T163000Z
+DTEND:20261015T183000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-S6jdSmYqgMmHeHn@events.lu.ma
+SUMMARY:Égalité After Work BBQ
+DESCRIPTION:Get up-to-date information at: https://luma.com/od7iid3w\n\nAd
+ dress:\nRue des Grands Carmes 20\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue des Grands Carmes 20, 1000 Bruxelles, Belgium
+GEO:50.845218499999994;4.3495064999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261016T200000Z
+DTEND:20261017T010000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-EaxteKMWH0a2Jvw@events.lu.ma
+SUMMARY:Welcome Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/5l50ah7p\n\nAd
+ dress:\nCafé Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium
+GEO:50.839570099999996;4.3729645999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261018T140000Z
+DTEND:20261018T160000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-GBjR5u02cGliFtA@events.lu.ma
+SUMMARY:Speed Friending
+DESCRIPTION:Get up-to-date information at: https://luma.com/svzbqz2y\n\nAd
+ dress:\nCafé des Voyageurs | Speciality Coffee & Business Lunch in Ixelle
+ s\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Café des Voyageurs | Speciality Coffee & Business Lunch in Ixell
+ es, Chau. de Wavre 274, 1050 Ixelles, Belgium
+GEO:50.8358712;4.3770519
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261022T110000Z
+DTEND:20261022T120000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-P7xAX6qaHnn1psU@events.lu.ma
+SUMMARY:Subcommittee Q&A Lunch
+DESCRIPTION:Get up-to-date information at: https://luma.com/p4d3qtr3\n\nAd
+ dress:\nRue de la Loi 107\n22nd floor, VIP Room\nBruxelles, Belgium\n\nHos
+ ted by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510699999996;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261025T120000Z
+DTEND:20261025T140000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-7vlPYyAFX2Z5poI@events.lu.ma
+SUMMARY:Crafts & Coffee | Fall Vibes Edition 🍂
+DESCRIPTION:Get up-to-date information at: https://luma.com/ezk2eqju\n\nAd
+ dress:\nMIR Concept Coffee Store\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:MIR Concept Coffee Store, Rue Gray 4A, 1040 Etterbeek, Belgium
+GEO:50.8361637;4.3811471
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261030T200000Z
+DTEND:20261030T223000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-hKa4X2u0XGuoLwb@events.lu.ma
+SUMMARY:Halloween Movie Night - Colony Premiere
+DESCRIPTION:Get up-to-date information at: https://luma.com/udhd9ucw\n\nAd
+ dress:\nCinema Vendôme\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Cinema Vendôme, Chau. de Wavre 18, 1050 Ixelles, Belgium
+GEO:50.837458;4.362909999999999
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261031T210000Z
+DTEND:20261101T020000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-1DAdmKf3miyv1gk@events.lu.ma
+SUMMARY:Blue Book Halloween Party 🎃
+DESCRIPTION:Get up-to-date information at: https://luma.com/a9h7lel5\n\nAd
+ dress:\nCafé Luxembourg\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Café Luxembourg, Pl. du Luxembourg 10, 1050 Ixelles, Belgium
+GEO:50.839570099999996;4.3729645999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261107T123000Z
+DTEND:20261107T153000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-4Rglm4J7aX8lvSM@events.lu.ma
+SUMMARY:Ice skating❄️⛸️
+DESCRIPTION:Get up-to-date information at: https://luma.com/n75tr7ds\n\nAd
+ dress:\nPatinoire Poseidon\nWoluwe-Saint-Lambert, Belgium\n\nHosted by ECT
+ A
+LOCATION:Patinoire Poseidon, Av. des Vaillants 4, 1200 Woluwe-Saint-Lamber
+ t, Belgium
+GEO:50.8429636;4.4284123
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261108T163000Z
+DTEND:20261108T200000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-k0oxtOrDkPTUGi5@events.lu.ma
+SUMMARY:Formula 1 Watch Party 🏎️
+DESCRIPTION:Get up-to-date information at: https://luma.com/paflx0nk\n\nAd
+ dress:\nBd Anspach 89\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Bd Anspach 89, 1000 Bruxelles, Belgium
+GEO:50.847685;4.3486408
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261113T200000Z
+DTEND:20261113T230000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-Ii0fiXCaicLfLNg@events.lu.ma
+SUMMARY:🎤 Karaoke Party
+DESCRIPTION:Get up-to-date information at: https://luma.com/4m3amd81\n\nAd
+ dress:\nRue des Pierres 45\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue des Pierres 45, 1000 Bruxelles, Belgium
+GEO:50.846917;4.3507877
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261114T160000Z
+DTEND:20261114T190000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-FszUigRzsPXthO8@events.lu.ma
+SUMMARY:🎲 Board Games Night
+DESCRIPTION:Get up-to-date information at: https://luma.com/j3127rzq\n\nAd
+ dress:\nLe Pantin\nIxelles, Belgium\n\nHosted by ECTA
+LOCATION:Le Pantin, Chau. d'Ixelles 355, 1050 Ixelles, Belgium
+GEO:50.82809830000001;4.3710508
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261120T173000Z
+DTEND:20261120T193000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-NWuWMQp1vhCtcnY@events.lu.ma
+SUMMARY:🌍 International Dinner vol. 2
+DESCRIPTION:Get up-to-date information at: https://luma.com/fv3zcrdl\n\nAd
+ dress:\nRue de la Loi 107\n22nd floor, canteen\nBruxelles, Belgium\n\nHost
+ ed by ECTA
+LOCATION:Rue de la Loi 107, 1040 Bruxelles, Belgium
+GEO:50.843510599999995;4.3779384
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261122T151500Z
+DTEND:20261122T191500Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-knfkjWdOYxDWpP4@events.lu.ma
+SUMMARY:Cinema Day 🎬 : The Hunger Games
+DESCRIPTION:Get up-to-date information at: https://luma.com/yk6gka02\n\nAd
+ dress:\nUGC\nBrussel, Belgium\n\nHosted by ECTA
+LOCATION:UGC, De Brouckèreplein 38, 1000 Brussel, Belgium
+GEO:50.8518404;4.3525126
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261128T140000Z
+DTEND:20261128T170000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-oYmlwhLMNWNVRJz@events.lu.ma
+SUMMARY:KANAL AFTERNOON: Art, Play & Exploration
+DESCRIPTION:Get up-to-date information at: https://luma.com/1y48e6og\n\nAd
+ dress:\nKANAL – Centre Pompidou, Brussels\n\nHosted by ECTA
+LOCATION:KANAL – Centre Pompidou, Brussels
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261129T120000Z
+DTEND:20261129T140000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-ln5UeJLJktZJtI2@events.lu.ma
+SUMMARY:CROCHETING WORKSHOP – Coffee, Crafts & Good Company
+DESCRIPTION:Get up-to-date information at: https://luma.com/1cnhc86o\n\nAd
+ dress:\nMIR Concept Coffee Store\nEtterbeek, Belgium\n\nHosted by ECTA
+LOCATION:MIR Concept Coffee Store, Rue Gray 4A, 1040 Etterbeek, Belgium
+GEO:50.8361637;4.3811471
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261130T180000Z
+DTEND:20261130T210000Z
+DTSTAMP:20261128T213245Z
+ORGANIZER;CN="ECTA":MAILTO:calendar-invite@lu.ma
+UID:evt-AXlURvfX5zDHOpx@events.lu.ma
+SUMMARY:🍻 Pub Quiz
+DESCRIPTION:Get up-to-date information at: https://luma.com/4du72pso\n\nAd
+ dress:\nRue Archimède 34\nBruxelles, Belgium\n\nHosted by ECTA
+LOCATION:Rue Archimède 34, 1000 Bruxelles, Belgium
+GEO:50.844991;4.3836341999999995
+SEQUENCE:218064765
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

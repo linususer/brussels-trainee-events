@@ -112,7 +112,8 @@ describe('EPC, Friends of Europe (event pages as text)', () => {
       get: async (url) => (url === LIST ? fixture('linklist.html') : url.includes('webinar') ? fixture('fofe-online.html') : fixture('fofe-event.html')),
     });
     expect(events).toEqual([
-      expect.objectContaining({ id: 'fofe:from-satellites-to-policy-how-copernicus', start: '2026-12-01T19:00', registration: 'invitation', categories: [] }),
+      // "This policymakers’ dinner …": a dinner is a social format (networking).
+      expect.objectContaining({ id: 'fofe:from-satellites-to-policy-how-copernicus', start: '2026-12-01T19:00', registration: 'invitation', categories: ['networking'] }),
     ]);
   });
 });
