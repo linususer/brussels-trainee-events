@@ -33,7 +33,7 @@ Two parts, searched with equal weight.
 | University and school alumni *(secondary, see below)* | Brussels chapters of universities and colleges with many EU alumni |
 | Open international gatherings *(secondary, see below)* | Public meet-up groups, language exchanges, quiz nights and socials aimed at internationals or the EU crowd. Only with a public event list that needs no login (step 3) |
 
-**Secondary groups** (alumni chapters, open international gatherings) count only for events that are **very interesting to EU-institution trainees**: EU-affairs networking, careers in or around the institutions, events aimed at trainees or young professionals in the EU field. A general alumni dinner or a city-wide language exchange is not enough. So for these groups:
+**Secondary groups** (alumni chapters, open international gatherings, and **cultural institutes of member states**, decided 2026-11-28) count only for events that are **very interesting to EU-institution trainees**: EU-affairs networking, careers in or around the institutions, events aimed at trainees or young professionals in the EU field. For cultural institutes: events tied to the EU (EU Presidency cultural programme, Europe Day, the EUNIC Brussels Film Festival), events with a reception or networking part, and events explicitly for the international or EU crowd (in English or multilingual). A general alumni dinner, a city-wide language exchange, or an institute's regular programme for its own community (national-language talks, family and children's events, language clubs and courses) is not enough. So for these groups:
 - **Single events** come in as manual entries (public announcement only).
 - **An adapter** only with a source-specific relevance filter that keeps just such events (like the CoR rule), and only if the sample shows they are regular.
 - In the sample (step 3.5), count only events that meet this bar.
@@ -98,7 +98,7 @@ Candidates the maintainer approves first go on the **watchlist** for a few night
 
 1. People and career, international and English-language: trainee associations, traineeship alumni, young-professional networks. The secondary groups come later (step 5).
 2. People and career, Germany.
-3. Evening culture, international (e.g. cultural institutes' English-language events).
+3. Evening culture, international: cultural institutes, held to the secondary bar above (done 2026-11-28: relevant events as manual entries, no adapters).
 4. All needs, Austria; then Switzerland; then the smaller German-speaking communities.
 5. Secondary international groups (alumni chapters, open international gatherings), held to the stricter bar above.
 6. Co-organisers and venues collected in step 3.7.
