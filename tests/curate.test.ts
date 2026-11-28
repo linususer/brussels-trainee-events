@@ -135,7 +135,7 @@ describe('G8 added value', () => {
 
 describe('other gates', () => {
   const evening = { start: '2026-12-01T19:00' };
-  it.each([
+  it.each<[string, Partial<EventInput>]>([
     ['G1', { location: 'Online' }],
     ['G2', { description: 'This event is fully booked.' }],
     ['G2', { status: 'full' as const }],
