@@ -65,6 +65,11 @@ export interface OpenEuropaConfig extends SourceDefaults {
   listUrl: string;
 }
 
+/** The House of European History marks full events with a fixed suffix in the teaser: "… (fully booked)". */
+export function oeStatus(summary: string | undefined): 'full' | undefined {
+  return /\((fully booked|complet|volzet|ausgebucht)\)\s*$/i.test(summary ?? '') ? 'full' : undefined;
+}
+
 export function openEuropaAdapter(cfg: OpenEuropaConfig): Adapter {
   return {
     id: cfg.id,
@@ -92,6 +97,7 @@ export function openEuropaAdapter(cfg: OpenEuropaConfig): Adapter {
           description: item.summary ? summarize(item.summary) : detail.overview ? summarize(detail.overview) : undefined,
           labels: labels.length ? labels : undefined,
           ...classify({ title: item.title, description: text, labels }),
+          status: oeStatus(item.summary),
           source: cfg.id,
         });
       }

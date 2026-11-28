@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseEventFeed, parseWildApricotEvent, to24h, wildApricotAdapter } from '../scrapers/adapters/ypfp';
-import { openEuropaAdapter, parseOeDetail, parseOeList } from '../scrapers/adapters/openeuropa';
+import { oeStatus, openEuropaAdapter, parseOeDetail, parseOeList } from '../scrapers/adapters/openeuropa';
 import { parseDateTimeRange as parseOeDates } from '../scrapers/dates';
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
@@ -88,5 +88,13 @@ describe('OpenEuropa event lists (House of European History)', () => {
       expect.objectContaining({ id: 'hoeh:evening-david-van-reybrouck', start: '2026-11-26T19:00', end: '2026-11-26T21:00', categories: ['culture'], labels: ['Talks'] }),
       expect.objectContaining({ id: 'hoeh:lunchtime-tour-festive', start: '2026-12-15', location: 'Brussels, Belgium', categories: ['culture'] }),
     ]);
+  });
+});
+
+describe('House of European History status', () => {
+  it('reads the fixed "(fully booked)" suffix of the teaser', () => {
+    expect(oeStatus('A free 90-minute introduction to the museum in French. (fully booked)')).toBe('full');
+    expect(oeStatus('Fully booked last year, so register early.')).toBeUndefined();
+    expect(oeStatus(undefined)).toBeUndefined();
   });
 });

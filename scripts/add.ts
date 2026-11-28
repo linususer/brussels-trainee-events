@@ -11,6 +11,8 @@ import { CATEGORIES, REGISTRATION, makeId, type Category, type EventInput } from
 import { classify } from '../src/lib/classify';
 import { inBrussels } from '../src/lib/location';
 import { appendManualEvent, resolveEnd } from '../src/lib/manual';
+import { EventSchema } from '../src/lib/event';
+import { curate, dropReason } from '../src/lib/curate';
 import { parseDate } from '../scrapers/adapters/html';
 
 const FILE = resolve(import.meta.dirname, '../data/manual-events.yaml');
@@ -73,7 +75,8 @@ const registration = (await askRequired(
   (v) => (v in REGISTRATION ? v : undefined),
   suggestion.registration,
 )) as EventInput['registration'];
-const country = (await ask('Country of the organiser (ISO code)', 'DE')).toUpperCase();
+const country = (await ask('Community the organiser addresses (ISO code, e.g. DE; empty if open to all)')).toUpperCase();
+const priceInput = await askRequired('Price in EUR (0 = free; empty if not stated)', (v) => (v === '' ? ' ' : /^\d+([.,]\d{1,2})?$/.test(v) ? v : undefined)).then((v) => v.trim());
 
 const entry: EventInput = {
   id: makeId('manual', start, title),
@@ -86,8 +89,26 @@ const entry: EventInput = {
   description: description || undefined,
   categories,
   registration,
-  country,
+  country: country || undefined,
+  price: priceInput ? Number(priceInput.replace(',', '.')) : undefined,
 };
+
+// Same gates as for scraped events: say why an entry would be dropped and offer the fixes.
+let verdict = curate(EventSchema.parse(entry));
+if (!verdict.show && verdict.gates.find((g) => !g.pass)?.id === 'G7') {
+  console.log(`  ⚠ ${dropReason(EventSchema.parse(entry), verdict)}`);
+  const reception = await ask('  Does it end with a reception? Its start time (HH:mm), or empty');
+  if (/^\d{2}:\d{2}$/.test(reception)) {
+    entry.receptionStart = reception;
+    verdict = curate(EventSchema.parse(entry));
+  }
+}
+if (!verdict.show) {
+  console.log(`  ⚠ Would not be shown: ${dropReason(EventSchema.parse(entry), verdict)}`);
+  if ((await ask('  Keep it anyway (show: true)? y/N', 'N')).toLowerCase().startsWith('y')) entry.show = true;
+} else if (verdict.note) {
+  console.log(`  ℹ ${verdict.note}`);
+}
 
 try {
   writeFileSync(FILE, appendManualEvent(readFileSync(FILE, 'utf8'), entry));

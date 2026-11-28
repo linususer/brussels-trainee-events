@@ -136,6 +136,7 @@ function g8(e: Event, text: string): GateResult {
   const other = e.categories.filter((c) => c !== 'policy');
   if (other.length) return { id: 'G8', pass: true, evidence: other.join(', ') };
   if (!e.categories.length) return { id: 'G8', pass: false, reason: 'unclassified: no added value detected' };
+  if (e.receptionStart) return { id: 'G8', pass: true, evidence: `policy talk with a reception at ${e.receptionStart}` };
   const social = firstMatch(SOCIAL_PART, text);
   if (social) return { id: 'G8', pass: true, evidence: `policy talk with a social part: "${social}"` };
   const young = firstMatch(YOUNG_AUDIENCE, text);
