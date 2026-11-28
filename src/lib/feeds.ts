@@ -8,8 +8,8 @@ import { AFTER_WORK_FROM, fitsAroundWork } from './workday';
 export const GROUPS = {
   social: {
     name: 'Networking & social',
-    description: 'Networking evenings, receptions, Christmas markets and sport.',
-    categories: ['networking', 'party', 'christmas-market', 'sport'],
+    description: 'Networking evenings, receptions, career events, Christmas markets and sport.',
+    categories: ['networking', 'career', 'party', 'christmas-market', 'sport'],
   },
   culture: {
     name: 'Culture',

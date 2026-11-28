@@ -2,6 +2,7 @@ import { z } from 'zod';
 
 export const CATEGORIES = {
   networking: 'Networking',
+  career: 'Career',
   policy: 'Policy talk',
   culture: 'Culture',
   'christmas-market': 'Christmas market',

@@ -34,6 +34,16 @@ describe('classify categories', () => {
     ['Paint & Brew - 2nd Ed.', ['culture']],
     ['CROCHETING WORKSHOP – Coffee, Crafts & Good Company', ['culture']],
     ['Ice skating', ['sport']],
+    // Careers in and around the institutions
+    ['Meet the DG - Insights from FISMA, DEFIS and JRC', ['career']],
+    ['Meet an MEP: Sabrina Repp (S&D Group)', ['career']],
+    ['Interview Workshop', ['career']],
+    ['Workshop - AI skills for your career', ['career']],
+    ['Panel Talk with EU Officials: Life After the Concours', ['policy', 'career']],
+    ['EU Trainees Job Fair', ['career']],
+    ['Karriereabend für junge Europäer', ['career']],
+    ['Jobs and growth: the next MFF', []], // "jobs" alone is policy talk, not careers
+    ['Information session on the call for proposals', []],
   ])('%s → %j', (title, expected) => {
     expect(classify({ title }).categories).toEqual(expected);
   });

@@ -13,6 +13,12 @@ const CATEGORY_RULES: [Category, RegExp][] = [
     'policy',
     /podium|panel|diskussion|discussion|debatte|debate|débat|konferenz|conference|conférence|vortrag|lecture|fachgespräch|gespräch|roundtable|runder tisch|symposium|expert workshop|fachworkshop|ambassador series|fireside chat|in conversation with|\bdialogue\b|briefing|hearing|anhörung/i,
   ],
+  [
+    'career',
+    // Careers in and around the institutions. Generic "job(s)" and "info session" are left out:
+    // "jobs and growth" is policy, and info sessions are often about funding calls.
+    /\bcareers?\b|karriere|carrière|job ?fairs?|jobs fair|jobmesse|\balumni\b|\bepso\b|concours|mentoring|interview (workshop|training|skills)|\bcv (workshop|check|clinic)|meet (the|an?) (dg|mep|ambassador|commissioner|director)/i,
+  ],
   ['party', /empfang|reception|réception|sommerfest|summer party|(?<!third[- ])\bparty\b|feier|cocktail|apéro|apero|\bfest\b|pub crawl|karaoke|salsa|dance night/i],
   [
     'networking',

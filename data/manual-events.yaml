@@ -8,7 +8,7 @@
 #   end:          optional, same format
 #   organiser:    required
 #   categories:   list, describe the event itself (not the organiser):
-#                 [networking, policy, culture, christmas-market, party, sport, other]
+#                 [networking, career, policy, culture, christmas-market, party, sport, other]
 #   location:     optional
 #   url:          optional, link to details or registration
 #   registration: required | invitation (guest list: get invited first) | not-required | unknown (default)
