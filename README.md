@@ -67,7 +67,7 @@ Subscriptions update automatically; the feeds are rebuilt every night by the nig
 
 ## Sources page
 
-`/sources/` shows every organiser that was considered: a bar of coverage (read automatically, no public calendar, event page not found, blocks automated access), the same split per kind of organiser, and a list with links for checking each uncovered source by hand. It is built from `scrapers/sources.ts` (active connectors, with `group` and `homepage`), `scrapers/watchlist.ts` (inactive, with `group`) and `scrapers/considered.ts` (researched but not tracked), so it always matches the configuration.
+`/sources/` shows every organiser that was considered: a bar of coverage (read automatically, public events but not readable automatically, no public calendar, event page not found, blocks automated access), the same split per kind of organiser, and a list with links for checking each uncovered source by hand. It is built from `scrapers/sources.ts` (active connectors, with `group` and `homepage`), `scrapers/watchlist.ts` (inactive, with `group`) and `scrapers/considered.ts` (researched but not tracked), so it always matches the configuration.
 
 ## Watchlist: sources without automation
 
@@ -76,7 +76,7 @@ Sources we could not automate (no calendar, blocked, or not located yet) are lis
 - 👀 a page now links a **feed** (RSS/Atom/iCal/webcal) → consider an adapter
 - 👀 a page now mentions **upcoming dates** → it may have started listing events
 - 👀 a blocked site **became reachable**, or a page failed **twice in a row** (moved?)
-- ⏰ a blocked or not-located source was **last reviewed more than 30 days ago** → look by hand, then update its `reviewed` date
+- ⏰ a not-readable, blocked or not-located source was **last reviewed more than 30 days ago** → look by hand, then update its `reviewed` date
 
 When a watched source gets an adapter, move it from `watchlist.ts` to `sources.ts`.
 

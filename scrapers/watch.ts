@@ -110,12 +110,17 @@ export function compareWatch(entry: WatchEntry, prev: WatchState | undefined, ne
   return findings;
 }
 
-/** Reminder for entries that need a manual look (blocked or not located) every 30 days. */
+/** Reminder for entries that need a manual look (not readable, blocked or not located) every 30 days. */
 export function reviewReminder(entry: WatchEntry, today: string): string | undefined {
   if (entry.status === 'no-calendar') return undefined;
   const age = (Date.parse(today) - Date.parse(entry.reviewed)) / 864e5;
   if (age <= 30) return undefined;
-  const what = entry.status === 'blocked' ? 'check terms/contact or browse by hand' : 'search for its Brussels event page';
+  const what =
+    entry.status === 'blocked'
+      ? 'check terms/contact or browse by hand'
+      : entry.status === 'not-readable'
+        ? 'open its events page and add relevant events by hand'
+        : 'search for its Brussels event page';
   return `${entry.id}: last reviewed ${entry.reviewed} (${Math.floor(age)} days ago): ${what}, then update \`reviewed\``;
 }
 

@@ -101,7 +101,7 @@ const tip = (c: Coverage, rows: SourceRow[], total: number) =>
     const rows = overview.rows.filter((r) => r.coverage === c);
     if (rows.length === 0) return null;
     return (
-      <details class="status-section" id={`sec-${c}`} open={c === 'no-calendar' || c === 'blocked'}>
+      <details class="status-section" id={`sec-${c}`} open={c === 'not-readable' || c === 'no-calendar' || c === 'blocked'}>
         <summary>
           <span class={`badge seg-${c}`} aria-hidden="true">{COVERAGE[c].icon}</span>
           <span class="sec-label">{COVERAGE[c].label}</span> <span class="count">({rows.length})</span>
@@ -195,6 +195,7 @@ const tip = (c: Coverage, rows: SourceRow[], total: number) =>
     .seg:focus-visible { outline: 2px solid var(--fg); }
     .seg-label { font-weight: 700; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
     .seg-active { background: var(--status-good); color: #fff; }
+    .seg-not-readable { background: var(--status-info); color: #fff; }
     .seg-no-calendar { background: var(--status-warning); color: #0b0b0b; }
     .seg-not-located { background: var(--status-neutral); color: #fff; }
     .seg-blocked { background: var(--status-critical); color: #fff; }

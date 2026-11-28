@@ -11,6 +11,11 @@ export const COVERAGE = {
     icon: '✓',
     advice: 'Their events appear on this site by themselves. Nothing to do.',
   },
+  'not-readable': {
+    label: 'Public events, not readable automatically',
+    icon: '↗',
+    advice: "They publish their events online, but in a form this site can't read by itself (for example a list built by script). Open their events page now and then.",
+  },
   'no-calendar': {
     label: 'Invitations or newsletter only',
     icon: '✉',

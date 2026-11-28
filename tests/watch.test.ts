@@ -90,5 +90,6 @@ describe('reviewReminder', () => {
     expect(reviewReminder(old, today)).toMatch(/lv-x: last reviewed 2026-10-01 \(51 days ago\)/);
     expect(reviewReminder({ ...old, reviewed: '2026-11-01' }, today)).toBeUndefined();
     expect(reviewReminder({ ...old, status: 'no-calendar' }, today)).toBeUndefined();
+    expect(reviewReminder({ ...old, status: 'not-readable' }, today)).toMatch(/add relevant events by hand/);
   });
 });

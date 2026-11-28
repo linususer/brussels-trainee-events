@@ -3,16 +3,18 @@
  * `npm run fetch` (see watch.ts) in case they start publishing upcoming
  * events or a feed. Details and reasoning: docs/sources.md.
  *
+ * - `not-readable`: public upcoming events, but no list we may read automatically
+ *   (e.g. Eventbrite organiser pages built by script; the API needs a token)
  * - `no-calendar`: page reachable, but no list of upcoming events
  * - `blocked`: site refuses automated requests; we only check if that changes
  * - `not-located`: no Brussels event page found yet; search again by hand
  *
- * `reviewed` is the date of the last manual look. Blocked and not-located
+ * `reviewed` is the date of the last manual look. Not-readable, blocked and not-located
  * entries are flagged once it is older than 30 days: update it after reviewing.
  */
 import type { SourceGroup } from './types';
 
-export type WatchStatus = 'no-calendar' | 'blocked' | 'not-located';
+export type WatchStatus = 'not-readable' | 'no-calendar' | 'blocked' | 'not-located';
 
 export interface WatchEntry {
   id: string;
@@ -49,8 +51,8 @@ export const watchlist: WatchEntry[] = [
   // EU-wide: young professional & trainee networks, culture
   // Eventbrite organiser pages load their event list by JavaScript and the Eventbrite API needs a token,
   // so there is no list we may read; single events go in as manual entries (docs/sources.md, round 2).
-  { id: 'jef-bxl', group: 'network', organiser: 'JEF Brussels (Young European Federalists)', status: 'no-calendar', reviewed: '2026-11-28', url: 'https://www.eventbrite.be/o/young-european-federalists-jef-brussels-105973430411', note: 'events on Eventbrite (panels with networking drinks); list not machine-readable' },
-  { id: 'empower-eu', group: 'network', organiser: 'EMPOWER-EU (network for EU-affairs professionals from ethnic minorities)', status: 'no-calendar', reviewed: '2026-11-28', url: 'https://www.eventbrite.de/o/empower-eu-95444496203', note: 'events on Eventbrite; list not machine-readable' },
+  { id: 'jef-bxl', group: 'network', organiser: 'JEF Brussels (Young European Federalists)', status: 'not-readable', reviewed: '2026-11-28', url: 'https://www.eventbrite.be/o/young-european-federalists-jef-brussels-105973430411', note: 'events on Eventbrite (panels with networking drinks); list built by script' },
+  { id: 'empower-eu', group: 'network', organiser: 'EMPOWER-EU (network for EU-affairs professionals from ethnic minorities)', status: 'not-readable', reviewed: '2026-11-28', url: 'https://www.eventbrite.de/o/empower-eu-95444496203', note: 'events on Eventbrite; list built by script' },
   { id: 'eunic-bxl', group: 'culture', organiser: 'EUNIC Brussels (cultural institutes of EU member states)', status: 'not-located', reviewed: '2026-11-22', note: 'no public calendar found; announcements on Instagram/LinkedIn/X' },
 
   { id: 'ceps', group: 'think-tank', organiser: 'Centre for European Policy Studies (CEPS)', status: 'blocked', reviewed: '2026-11-22', url: 'https://www.ceps.eu/ceps-events/', note: 'Cloudflare challenge on event pages; events are free and open to the public' },
