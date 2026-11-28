@@ -212,6 +212,29 @@ Side effect: Friends of Europe's saved event page calls the Copernicus event "Th
 | YMCA Europe | international | n/a | [ymcaeurope.com](https://www.ymcaeurope.com/) | The Events Calendar (iCal) | Mostly its own youth-work events; attends others' young-professional evenings | Public | **out of scope**: its own events are not aimed at trainees | 2026-11-28 |
 
 
+## Search round 2: German people and career (2026-11-28)
+
+`docs/source-search.md`, order-of-work step 2. Searches were in German and English. Event pages were read directly, and robots.txt was checked with `scrapers/robots.ts`.
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| **Europa-Union Deutschland, Verband Brüssel (EUD Brüssel)** | DE | career, people, insight | [bruessel.europa-union.de/aktuelles](https://bruessel.europa-union.de/aktuelles) (eud-bruessel.eu is a frame around it) | TYPO3 news list + article pages. Dates only in the text ("Dienstag, 01.12.2026, 18:30 Uhr"). RSS `/rss/all` has empty links and mixes in national EUD news. No iCal | ~14 events since 2023, all evenings (17:30–18:30) at state representations: "Meet the MEP" series, receptions, discussions with a get-together. Aimed at "Praktikant*innen" and young professionals. Upcoming: Europa im Gespräch with Estonia's Permanent Representative (Tue 1 Dec 18:30, LV NRW, registration closed 27 Nov); Meet the MEP with Damian Boeselager (Wed 9 Dec 17:30, LV Hessen, register by 7 Dec). C1 ≈ 90 %, C2 ≈ 0.7 a month | Public details, registration by form, no membership needed; robots.txt allows `/aktuelles` and `/rss/all` | **candidate (strong)**. Needs a custom adapter (dates parsed from German prose, C7 high), or manual entries given the low yield. Some events are also listed on the NRW portal: watch for duplicates | 2026-11-28 |
+| JEF Brussels (Young European Federalists, Brussels section) | international | people, insight | [Eventbrite organiser page](https://www.eventbrite.be/o/young-european-federalists-jef-brussels-105973430411) | Eventbrite. Event pages carry schema.org `Event` JSON-LD, but the organiser page loads its list by JavaScript (nothing in the HTML), and the Eventbrite API needs a token | Panels followed by networking drinks, free, roughly every two months (31 Mar, 12 May, 1 Sep, 30 Sep 2026) | Public; robots.txt allows; no list readable without the API | **watchlist**: no readable list. Single events can come in as manual entries | 2026-11-28 |
+| EMPOWER-EU (network for EU-affairs professionals from ethnic minorities) | international | people, career | [Eventbrite organiser page](https://www.eventbrite.de/o/empower-eu-95444496203) | Eventbrite (same limits as JEF Brussels) | No upcoming events; past ones not readable | Public | **watchlist** | 2026-11-28 |
+| Alumni der Studienstiftung, Regionalgruppe Belgien | DE (secondary: alumni) | people | [alumni-studienstiftung.org/veranstaltungen](https://www.alumni-studienstiftung.org/veranstaltungen) | One nationwide calendar with per-event iCal; no Belgium filter | Stammtisch and lunches in Brussels about every 1–2 months | Details in the members' forum (login); for alumni members (€60/year) | **out of scope**: members only | 2026-11-28 |
+| Auswärtiges Amt, "Karriere in Europa" | DE | career | [auswaertiges-amt.de › Karriere in Europa](https://www.auswaertiges-amt.de/de/karriere/io/karriere-in-europa/praktika) | Newsletter and LinkedIn | Network meetings via the Permanent Representation for concours laureates are not public; the IO careers fair is online | Newsletter subscription needed | **out of scope**: newsletter only | 2026-11-28 |
+| Goethe-Institut, Europanetzwerk Deutsch | DE | people, culture | [goethe.de › Europanetzwerk Deutsch](https://www.goethe.de/ins/be/de/m/spr/eng/end.html) | n/a | Receptions and readings for participants of its German courses for EU staff | goethe.de blocks automated clients (403, see Goethe-Institut above) | **out of scope**: for course participants; site blocked | 2026-11-28 |
+| Europäische Bewegung Deutschland, "Brüssel-Alumni" Stammtisch | DE | people | [netzwerk-ebd.de](https://netzwerk-ebd.de/aktuelles/events/bruessel-alumni-stammtisch-special-mit-politico/) | n/a | Held in Berlin | n/a | **out of scope**: not in Brussels (G1) | 2026-11-28 |
+| German trainees' Stammtisch via an MEP office (Chez Bernard, Place Jourdan) | DE | people | archived MEP page | n/a | Page marked as old content | n/a | **out of scope**: no current trace | 2026-11-28 |
+| Thursday evenings at Place du Luxembourg ("Plux") | international | people | none | n/a | Weekly | n/a | **out of scope**: weekly routine (G3) | 2026-11-28 |
+
+**Leads for the Austria round** (step 4):
+- Diplomatische Akademie Wien alumni (club.da): "Alumni Stammtisch in Brussels", 23rd edition on 1 Oct 2026 ([club.da-vienna.ac.at](https://club.da-vienna.ac.at/Events/More-Information/Id/4314/23rd-Alumni-Stammtisch-in-Brussels)).
+- Steiermark office in Brussels: "Generationencafé in Brüssel: Austausch über Karriere und Europa" ([europa.steiermark.at](https://www.europa.steiermark.at/cms/beitrag/13013649/7481930/)).
+- Club Alpbach Belgium (from round 1b).
+
+**Not searched, needs a decision:** local groups of German political parties in Brussels (e.g. regular get-togethers). Their social events would pass G8, but party events touch G5 ("party campaign events" are out) and P5 (fair to all political families).
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)
