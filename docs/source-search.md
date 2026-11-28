@@ -100,7 +100,7 @@ Candidates the maintainer approves first go on the **watchlist** for a few night
 2. People and career, Germany.
 3. Evening culture, international: cultural institutes, held to the secondary bar above (done 2026-11-28: relevant events as manual entries, no adapters).
 4. All needs, Austria; then Switzerland; then the smaller German-speaking communities.
-5. Secondary international groups (alumni chapters, open international gatherings), held to the stricter bar above.
+5. Secondary international groups (alumni chapters, open international gatherings), held to the stricter bar above. (Done 2026-11-28: alumni chapters run events for their own alumni, so they are out of scope; open gatherings are weekly routines or one-offs, so they come in as manual entries.)
 6. Co-organisers and venues collected in step 3.7.
 
 Re-run the search for a community when its sources go quiet (no shown events for a month) or once per cohort (February/March and September/October), when new groups and new trainees arrive.

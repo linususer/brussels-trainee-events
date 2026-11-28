@@ -282,6 +282,24 @@ Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4)
 | Permanent Representation of Luxembourg | LU | n/a | [bruxelles-rpue.mae.lu](https://bruxelles-rpue.mae.lu/en/ambassades.html) | n/a | No public events found | n/a | **considered, not tracked** | 2026-11-28 |
 | Vertretung der Deutschsprachigen Gemeinschaft (Ostbelgien) | BE | people | none | n/a | "Ostbelgier-Abend" for East Belgians in Brussels on the Community's day (mid-November), announced via BRF/GrenzEcho | Public announcements | **manual entry** when announced | 2026-11-28 |
 
+## Search round 5: secondary groups (2026-11-28)
+
+`docs/source-search.md`, order-of-work step 5: alumni chapters and open international gatherings, held to the secondary bar. Only events clearly relevant to EU-institution trainees count.
+
+**Result:** nothing to automate. Alumni chapters run their events for their own alumni, through members' platforms or alumni invitation lists. The open gatherings are either weekly routines (G3) or one-off evenings. Single relevant events can come in as manual entries, ideally through the trainee suggestion form.
+
+| Organiser | Community | Need | Event page | Sample | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|
+| College of Europe Alumni Association (seat in Brussels) | international (secondary: alumni) | career, people | [coleurope.eu › alumni association](https://www.coleurope.eu/about-college/college-network/college-europe-alumni-association); events on collegeofeurope.hivebrite.com | Networking evenings, mentoring, skills workshops, career newsletter | Event details on a members' platform (login) | **out of scope**: login | 2026-11-28 |
+| LSE Alumni Association Belgium | international (secondary: alumni) | career, people | LinkedIn; LSE alumni pages | "Welcome to the City" drinks (27 Oct 2026, Grand Central Bar), student–alumni evenings | For LSE alumni | **out of scope**: alumni only | 2026-11-28 |
+| Sciences Po Alumni Belgium | international (secondary: alumni) | career, people | [sciencespo-alumni.fr › Belgique](https://sciencespo-alumni.fr/group/belgique/189) | Joint events with LSE, Bocconi and College of Europe alumni | Invitations to registered alumni | **out of scope**: alumni only | 2026-11-28 |
+| Hertie School Brussels Alumni Chapter | DE (secondary: alumni) | career, people | [hertie-school.org › events](https://www.hertie-school.org/en/events/event-detail/event/brussels-alumni-students-networking-event-1) | Once a year: speed networking, panel and reception (16 Apr 2026, Goethe-Institut) | For Hertie students and alumni | **out of scope**: alumni and students only | 2026-11-28 |
+| EUI Alumni Chapter Brussels, Uni Graz Chapter Brussels, Leiden, Luiss, Bristol (university career trips) | international, AT (secondary: alumni) | career | university pages | A few events a year, often with students visiting Brussels | For their own alumni or students | **out of scope** | 2026-11-28 |
+| EuroMeet / Brussels Meetup (Quartier Léopold, Fridays) | international (secondary: open gathering) | people | Eventbrite, meetup.com | Every Friday | n/a | **out of scope**: weekly routine (G3) | 2026-11-28 |
+| Transformative Vision Europe networking drinks | international (secondary: open gathering) | people | Eventbrite | Quarterly, free, at Kamilou; theme inclusion and disability justice | Public | **manual entries** if relevant to trainees | 2026-11-28 |
+| "A.fterwork Intelligence Drink Brussels" | international (secondary: open gathering) | people | Eventbrite | First edition 24 Nov 2026 (small-group talk on AI, people from around the EU institutions) | Public | **manual entries** if it becomes a series | 2026-11-28 |
+| Summit networking nights (e.g. BC4EU Summit) | international | people | Luma | Tied to a summit, for its participants | Participants only | **out of scope** | 2026-11-28 |
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)
