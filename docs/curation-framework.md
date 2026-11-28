@@ -2,7 +2,7 @@
 
 This file sets out the principles and criteria for deciding **which sources to track** and **which events to show**. Read it before adding, pausing or dropping a source, before changing `classify.ts`, `workday.ts`, `location.ts` or the feeds, and whenever an event is a borderline case.
 
-Status: **v1 agreed with the maintainer** (2026-11-28), see "Decisions (v1)" below. v1 implements the gates (§3.1). Scores, tiers, cohort timing and the attention budget (§3.2–§4) are kept as the design for later, not implemented. The numbers marked *(calibrate)* in those sections are still starting values.
+Status: **v1 agreed with the maintainer and implemented** (2026-11-28, `src/lib/curate.ts`), see "Decisions (v1)" below. v1 implements the gates (§3.1). Scores, tiers, cohort timing and the attention budget (§3.2–§4) are kept as the design for later, not implemented. The numbers marked *(calibrate)* in those sections are still starting values.
 
 ## Decisions (v1, 2026-11-28)
 
@@ -95,9 +95,8 @@ The current data inverts this order (21 of 28 events are policy talks only). Tha
 | **G4 Still happening** | Not ended, cancelled or postponed | "cancelled", "postponed", "new date tbc" | `upcoming()`, EESC adapter |
 | **G5 In scope** | Free-time social, cultural, career or public-debate event | Religious services, B2B sales or matchmaking, webinars, party campaign events. Talks hosted by party-affiliated foundations *are* in scope (public debates) | church decision in `docs/sources.md` |
 | **G6 Checkable** | Link to the organiser page plus a start date | No link, or a date that can't be parsed | `EventSchema` |
-| **G7 Free time** (v1) | Weekend; weekday start at 17:00 or later; lunchtime or reception exception; weekday all-day open-access format (see "Decisions (v1)") | Weekday start before 17:00 outside the exceptions; weekday all-day conference; lunchtime slot with unknown end or venue | `fitsAroundWork()` (14:00, filter only) |
-
-| **G8 Added value** (v1) | The event offers at least one of the needs in §1: **people** (networking, reception, party, quiz, meet-up), **network and career** (category `career`: careers, job fairs, alumni, EPSO, concours, interview training, "meet the DG/an MEP …"), **the city** (culture, Christmas market, sport) or **insight**: a public talk or debate, but only with a **social part** (reception, drinks, networking, dinner, Q&A or audience discussion mentioned) or a **young-professional audience** (the event's own text addresses young professionals, trainees, stagiaires or students, or names a young-professionals network) | Nothing detected (unclassified); work formats only: hearing, consultation, stakeholder dialogue, technical or expert workshop, info day on funding calls, project kick-off | categories from `classify.ts` |
+| **G7 Free time** (v1) | Weekend; weekday start at 17:00 or later; lunchtime or reception exception; weekday all-day open-access format (see "Decisions (v1)") | Weekday start before 17:00 outside the exceptions; weekday all-day conference; lunchtime slot with unknown end or venue | `curate.ts` (v1) |
+| **G8 Added value** (v1) | The event offers at least one of the needs in §1: **people** (networking, reception, party, quiz, meet-up), **network and career** (category `career`: careers, job fairs, alumni, EPSO, concours, interview training, "meet the DG/an MEP …"), **the city** (culture, Christmas market, sport) or **insight**: a public talk or debate, but only with a **social part** (reception, drinks, networking, dinner, Q&A or audience discussion mentioned) or a **young-professional audience** (the event's own text addresses young professionals, trainees, stagiaires or students, or names a young-professionals network) | Nothing detected (unclassified); work formats only: hearing, consultation, stakeholder dialogue, technical or expert workshop, info day on funding calls, project kick-off | `curate.ts` (v1), categories from `classify.ts` |
 
 For v1, G7 replaces score S1: time is a yes/no decision, not a weight. G8 is the event-level form of the scope rule in §5.0. An unclassified event fails G8, but it always appears in the nightly report, so a gap in the classification rules shows up instead of silently hiding an event. A manual entry with categories, or `show: true`, fixes it.
 
@@ -270,7 +269,12 @@ Of the 26 upcoming events on 2026-11-28, **5 are shown**: NRW film, HoEH Food St
 1. ~~**Scope:** German-first?~~ **Decided (2026-11-28):** the initial setup has two equal parts: **international, English-language** networking and gatherings open to all trainees (no country code), and **German-speaking** communities (Germany, Austria, Switzerland, Liechtenstein, Luxembourg, the German-speaking Community of Belgium, South Tyrol). Other communities come after that, assessed with §5. How to search: `docs/source-search.md`.
 2. ~~**Holidays?**~~ **Decided (2026-11-28):** no holiday list (see "Decisions (v1)", G7).
 3. **G8 work formats:** is the list in §3.1 (hearing, consultation, stakeholder dialogue, technical or expert workshop, info day, project kick-off) right? A European Council debriefing at a state representation is kept as insight.
-4. **Deferred until §3.2/§4 are revisited:** budget numbers (2 overlapping / 3 per day / 12 per week) and the cost ceiling.
+4. **Found during implementation (2026-11-28):**
+   - **Verdicts depend on how much text a source gives.** Friends of Europe's Copernicus evening is dropped in §7 because the stored teaser has no social part, but its full event page (which the adapter reads) calls it "a policymakers' dinner", so in production it is labelled networking and shown. The §7 verdict is kept as the reference for the teaser; confirm that a dinner should count as the social part.
+   - **The test set keeps stored labels.** Adapters classify from the full page, `scraped.json` keeps a teaser; re-classifying the teaser alone loses labels (RLP's "Die GAP nach 2027", Van Reybrouck). The test keeps the stored categories and adds what today's rules find.
+   - **A manual `receptionStart` counts as the social part** of a policy talk (G8), like a reception named in the text.
+   - **Invitation-only events are not dropped by G2**: publicly listed events with a guest list stay and are flagged "Get an invitation first" (project scope rule); G2 drops only full, closed and internal events.
+5. **Deferred until §3.2/§4 are revisited:** budget numbers (2 overlapping / 3 per day / 12 per week) and the cost ceiling.
 
 ---
 

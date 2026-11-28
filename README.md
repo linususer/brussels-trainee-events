@@ -32,7 +32,7 @@ npm run build      # static site in dist/
 ## Deployment (GitHub Pages)
 
 - `.github/workflows/deploy.yml` tests, builds and publishes the site on every push to `main` (and when called by the nightly run).
-- `.github/workflows/nightly.yml` runs **every night at 04:17 UTC** (fallback run at 10:17 UTC): tests, `npm run fetch` (all sources plus the watchlist), commits changed `data/` as `github-actions[bot]`, then deploys. A failing source keeps its previous events. The run page shows a summary table of all sources and the watchlist findings. Start it by hand under **Actions → Nightly fetch → Run workflow**.
+- `.github/workflows/nightly.yml` runs **every night at 04:17 UTC** (fallback run at 10:17 UTC): tests, `npm run fetch` (all sources plus the watchlist), commits changed `data/` as `github-actions[bot]`, then deploys. A source that fails once is retried next run; from the second failed run in a row it counts as failing, and it keeps its previous events for at most 14 days (`scrapers/failures.ts`). The run page shows a summary table of all sources, the curation report (below) and the watchlist findings. Start it by hand under **Actions → Nightly fetch → Run workflow**.
 - Because the bot commits to `main` every night, run `git pull` before working locally. Manual runs of `npm run fetch` are still possible but no longer needed.
 - `data/last-fetch.json` records when the last fetch ran and which sources failed with which error (readable without CI logs).
 - GitHub may start scheduled runs late (or drop them, hence the fallback run), and disables schedules in repositories without activity for 60 days (the nightly commits count as activity).
@@ -57,9 +57,9 @@ If a source fails during `npm run fetch`, its previously scraped events are kept
 ## Calendar subscriptions and views
 
 - **Add to calendar page** (`/subscribe/`): step 1 ticks what to see (Networking & social, Culture, Policy talks); step 2 offers one large button for the device's usual calendar (Apple on iPhone/iPad/Mac, Google otherwise) and the other apps (Outlook personal/work, Thunderbird, copy link) directly below. Every click shows what to do next. `?feed=culture` preselects.
-- **Feeds** (`/calendar/<feed>.ics`, `src/lib/feeds.ts`): `all` plus every combination of the three groups (`social`, `culture`, `policy`, `social-culture`, `social-policy`, `culture-policy`), so any selection is one subscription. Each feed also exists with `-afterwork` (e.g. `culture-afterwork.ics`): only events outside work hours, as with the website filter; 14 feeds in total. `/events.ics` stays as an alias of `all`. Feeds carry a name, description and a 6-hour refresh hint; events are marked as free time.
+- **Feeds** (`/calendar/<feed>.ics`, `src/lib/feeds.ts`): `all` plus every combination of the three groups (`social`, `culture`, `policy`, `social-culture`, `social-policy`, `culture-policy`), so any selection is one subscription. Each feed also exists with `-afterwork` (e.g. `culture-afterwork.ics`): these addresses come from the retired work-hours filter and now serve the same events as their base feed, so existing subscriptions keep working; 14 feeds in total. `/events.ics` stays as an alias of `all`. Feeds carry a name, description and a 6-hour refresh hint; events are marked as free time.
 - **Events page**: the tip at the top ("add these events to your calendar") opens the Add-to-calendar page with the current filter preselected (one consistent subscription flow); filters show counts, a status line and an empty state; events show "Register on the organiser's page" / "Ask the organiser for an invitation" and two add buttons (Google, and `.ics` for Apple/Outlook/others) with a confirmation.
-- **Outside work hours** filter: hides weekday events starting before 14:00 (`AFTER_WORK_FROM` in `src/lib/workday.ts`); weekend and all-day events always stay. Combines with the category filters and is remembered per browser. The calendar tip link and the Add-to-calendar page carry it over to the `-afterwork` feeds.
+- **Only events you can attend**: the site and every feed show only events that pass the curation gates (next section), so there is no separate work-hours filter any more. Events kept for their reception say so ("Join for the reception at 18:30"), and their calendar entry starts at the reception.
 - **Month view**: list/month toggle (remembered per browser); clicking a day or an event chip opens that day's panel in place.
 - **Sources page**: plain-language statuses, clickable bar segments and legend, sections that need action are open, sign-up buttons per organiser.
 
@@ -80,6 +80,16 @@ Sources we could not automate (no calendar, blocked, or not located yet) are lis
 
 When a watched source gets an adapter, move it from `watchlist.ts` to `sources.ts`.
 
+## Curation: which events are shown
+
+Rules: [`docs/curation-framework.md`](docs/curation-framework.md); code: `src/lib/curate.ts`. Every event, scraped or manual, goes through eight gates, and each verdict is recorded with its reason:
+
+- **G1–G6**: in Brussels, open to trainees (not full, closed or internal), a dated event rather than a routine, not cancelled, a free-time format (no webinars, B2B, services), with a link.
+- **G7 free time**: weekday events start at 17:00 or later. Exceptions: a lunchtime slot entirely within 12:00–14:00, at most 60 minutes, in the EU quarter; an earlier event whose reception runs until 18:30 or later. Weekday all-day events only for exhibitions, markets and festivals. Weekends always.
+- **G8 added value**: people, career or city formats; a policy talk only with a social part (reception, drinks, Q&A …) or a young-professional audience. Unclassified events fail and are listed in the nightly report.
+
+Manual entries can override a verdict with `show: true` or `hide: "<reason>"`, and set `receptionStart`, `price` or (adapters) `status: full | cancelled`. The nightly run writes `data/curation.json` (verdict and first failed gate per upcoming event; the git diff shows what changed) and a curation report: new drops, unclassified events, fit rate per source, and warnings when a source's drop share jumps, its times turn all-day or 00:00, or fewer than 3 events are shown in the next 14 days. Scores, tiers and a per-feed attention budget are designed (framework §3.2–§4) but deferred until the report shows days with more than 3 or weeks with more than 12 events.
+
 ## Event format
 
 See the comment at the top of `data/manual-events.yaml`. Times are Brussels wall-clock time: `2026-12-05T18:00` (timed) or `2026-12-05` (all day). Categories: `networking`, `career`, `policy`, `culture`, `christmas-market`, `party`, `sport`, `other`. An event can have several (a panel followed by a reception is `policy` and `party`).
@@ -91,6 +101,8 @@ Scope: **public events in Brussels**. Events that are listed publicly but have a
 ## Decisions
 
 - **Committee of the Regions connector is paused** (2026-11-22): `scrapers/adapters/cor.ts` is implemented and tested but not in `scrapers/sources.ts`. Details and how to enable it: `docs/sources.md` → "Paused connectors".
+
+- **Curation v1** (2026-11-28): gates only, as above; the work-hours filter is retired; Bruegel and EPC are paused (403 from GitHub's servers). Rules and the decisions behind them: `docs/curation-framework.md` ("Decisions (v1)").
 
 - **Classification is rule-based** (`src/lib/classify.ts`). An LLM classifier (Claude API) as a primary labeller, with rules as fallback and cached results, was considered on 2026-11-21 and **deferred**: with only a handful of events, sources are the bottleneck. Revisit when wording gaps keep showing up in the disagreement or unclassified lists.
 

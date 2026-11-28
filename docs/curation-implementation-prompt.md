@@ -1,5 +1,7 @@
 # Brief: implement curation v1
 
+**Status: implemented on 2026-11-28** (commits "Curation v1, task 1–6"). Kept as the record of what v1 covers; findings from the implementation are in framework §8.
+
 Use this file as the prompt for a Claude Code session in this repository ("Implement docs/curation-implementation-prompt.md").
 
 ## Goal
