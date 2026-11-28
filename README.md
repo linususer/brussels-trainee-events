@@ -85,7 +85,7 @@ See the comment at the top of `data/manual-events.yaml`. Times are Brussels wall
 
 **Labels describe the event, not the organiser.** Scraped events are classified from their own title, description and the source's own tags (`src/lib/classify.ts`), never from the type of source. If nothing matches, the event stays *unclassified*; label it by adding a manual entry with the same id. Invitation-only and registration hints ("nur auf Einladung", "registration required", ...) are detected the same way.
 
-Scope: **public events in Brussels**. Events that are listed publicly but have a guest list get `registration: invitation` and are flagged "Get an invitation first". Each event can carry a `country` code for the community it addresses; v1 covers German (`DE`) sources, others will follow.
+Scope: **public events in Brussels**. Events that are listed publicly but have a guest list get `registration: invitation` and are flagged "Get an invitation first". Each event can carry a `country` code for the community it addresses; events without a code are open to all. The initial setup covers international, English-language sources and German-speaking communities (`DE`, `AT`, `CH`, `LI`, `LU`, `BE`, `IT` for South Tyrol; only `DE` has sources so far). Other communities will follow.
 
 ## Decisions
 

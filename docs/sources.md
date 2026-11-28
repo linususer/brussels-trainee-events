@@ -1,6 +1,6 @@
 # Source research
 
-Scope: **public events in Brussels**, German sources first (`country: DE`).
+Scope: **public events in Brussels**, international English-language sources open to all trainees (no country code) and German-speaking sources (`country: DE`, `AT`, `CH`, `LI`, `LU`, `BE`, `IT`). How to search: `docs/source-search.md`.
 Status as of **2026-11-21**. Each row says how far it was checked:
 
 - **checked**: event page fetched and read

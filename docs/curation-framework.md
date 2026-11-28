@@ -211,7 +211,7 @@ Apply the source rules to **organisers**, not to individual events. Then apply �
 Look at the active sources as a set, not one by one:
 
 - **Political foundations:** automated today are Böll (Greens) and Rosa-Luxemburg (Left). KAS is blocked, FES has an empty list, Naumann has no Brussels list, Hanns-Seidel is not located. Until that evens out, look for their *public* event announcements (manual entries), and keep the gap visible on the sources page.
-- **Nationality:** state representations are German only (`country: DE`). That is a phase of the project, not a principle. Equivalent sources for other member states should be assessed by the same rules.
+- **Nationality:** the initial setup covers international, English-language sources (no code) and German-speaking communities (`DE`, `AT`, `CH`, `LI`, `LU`, `BE`, `IT` for South Tyrol). Today only `DE` has sources. That is a phase of the project, not a principle. Equivalent sources for other member states should be assessed by the same rules.
 - **Category mix:** if after-work social or culture stays below about a third of shown events for a month, source search for those categories gets priority over more think tanks.
 
 ---
@@ -267,7 +267,7 @@ Of the 26 upcoming events on 2026-11-28, **5 are shown**: NRW film, HoEH Food St
 
 ## 8. Open questions for the maintainer
 
-1. ~~**Scope:** German-first?~~ **Decided (2026-11-28):** German sources only for the initial setup (plus the EU-wide sources already in). Extending to other nationalities comes after that, assessed with §5.
+1. ~~**Scope:** German-first?~~ **Decided (2026-11-28):** the initial setup has two equal parts: **international, English-language** networking and gatherings open to all trainees (no country code), and **German-speaking** communities (Germany, Austria, Switzerland, Liechtenstein, Luxembourg, the German-speaking Community of Belgium, South Tyrol). Other communities come after that, assessed with §5. How to search: `docs/source-search.md`.
 2. ~~**Holidays?**~~ **Decided (2026-11-28):** no holiday list (see "Decisions (v1)", G7).
 3. **G8 work formats:** is the list in §3.1 (hearing, consultation, stakeholder dialogue, technical or expert workshop, info day, project kick-off) right? A European Council debriefing at a state representation is kept as insight.
 4. **Deferred until §3.2/§4 are revisited:** budget numbers (2 overlapping / 3 per day / 12 per week) and the cost ceiling.
