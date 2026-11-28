@@ -27,4 +27,13 @@
 #   country: DE
 #   description: Shows how an entry looks on the site and in the calendar feed.
 
-[]
+- id: manual:2026-12-01:brussels-on-the-rocks
+  title: "Brussels on the Rocks: Brussels Mountain Film Festival (7th edition)"
+  start: 2026-12-01T17:30
+  end: 2026-12-01T20:00
+  organiser: Vertretung der Europaregion Tirol-Südtirol-Trentino (Autonome Provinz Bozen, with the FAO Mountain Partnership Secretariat)
+  categories: [culture, policy]
+  location: Vertretung der Europaregion Tirol-Südtirol-Trentino, Rue de Pascale 47, 1040 Brussels
+  url: https://www.europaregion.info/bruessel/veranstaltungen/veranstaltung/brussels-on-the-rocks-brussels-mountain-film-festival-7-ausgabe/
+  registration: required
+  description: Annual film evening on mountain regions. This edition screens "Heart Dressed in Kyrgyzstan" (FAO initiative Fashion for Fragile Ecosystems), followed by a discussion with the audience. Register via the link on the event page.
