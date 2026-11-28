@@ -60,7 +60,7 @@ Commit locally after each task with a clear message. Run `npm test` before each 
   - Contents: the unique events from the git history of `data/scraped.json` (`git log -- data/scraped.json`, every version, deduplicated by id), without `degb` (removed church source).
   - `tests/curate.test.ts` asserts **every verdict and gate in framework §7**, plus the remaining events in the fixture with their verdict as a snapshot. A rule change that flips a verdict must make a test fail.
   - Add unit tests for: the 17:00 boundary (16:59 / 17:00); the lunchtime window (12:00–13:00 in, 13:00–14:00 in, 13:00–14:15 out, 11:30–12:30 out, end unknown out, venue unknown out); the reception exception; weekday all-day exhibition vs conference; G8 (unclassified, work format, career words, policy-only with and without a social part or young-professional audience); manual `show` / `hide`.
-- The YPFP Ambassador Series event is stored unclassified in the history. The test fixture must be re-classified with the current `classify()` rules, not taken over as stored.
+- The YPFP Ambassador Series event is stored unclassified in the history. Adapters classify from the full event page while `scraped.json` keeps a teaser, so the test keeps the stored categories and adds what the current `classify()` rules find in the stored text (re-classifying from the teaser alone loses labels, e.g. RLP's "Die GAP nach 2027").
 
 ### 2. Schema, manual overrides and adapter signals
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { inBrussels } from '../src/lib/location';
+import { inBrussels, inEuQuarter } from '../src/lib/location';
 
 describe('inBrussels', () => {
   it.each([
@@ -20,5 +20,20 @@ describe('inBrussels', () => {
     ['Haus der Europäischen Geschichte', 'unknown'],
   ])('%s → %s', (location, expected) => {
     expect(inBrussels(location)).toBe(expected);
+  });
+});
+
+describe('inEuQuarter', () => {
+  it.each([
+    ['House of European History, 135 Rue Belliard/straat, 1000 Brussels', 'yes'],
+    ['Rue de la Loi 107, 1040 Bruxelles, Belgium', 'yes'],
+    ['Rue Archimède 34, 1000 Bruxelles', 'yes'],
+    ['Place du Luxembourg 10, 1050 Ixelles', 'yes'],
+    ['Bruegel Events Suite', 'no'], // venue known, but not identifiable as EU quarter
+    ['Grand-Place, 1000 Bruxelles', 'no'],
+    ['', 'unknown'],
+    [undefined, 'unknown'],
+  ])('%s → %s', (location, expected) => {
+    expect(inEuQuarter(location)).toBe(expected);
   });
 });

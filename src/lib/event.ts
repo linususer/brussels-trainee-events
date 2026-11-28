@@ -47,6 +47,16 @@ export const EventSchema = z.object({
   description: z.string().optional(),
   /** Where the entry came from: `manual` or an adapter id. */
   source: z.string().default('manual'),
+  /** Set by adapters where the site states it in a structured way; wins over text patterns. */
+  status: z.enum(['full', 'cancelled']).optional(),
+  /** Manual override: show the event whatever the gates say. */
+  show: z.boolean().optional(),
+  /** Manual override: hide the event, with the reason. */
+  hide: z.string().min(1).optional(),
+  /** Ticket price in EUR (0 = free). Shown only; no gate uses it. */
+  price: z.number().min(0).optional(),
+  /** Start of the reception (`HH:mm`) when the event starts during work hours. */
+  receptionStart: z.string().regex(/^\d{2}:\d{2}$/, 'expected HH:mm').optional(),
 });
 
 export type Event = z.infer<typeof EventSchema>;

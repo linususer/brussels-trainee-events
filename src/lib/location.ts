@@ -49,3 +49,31 @@ export function inBrussels(location: string | undefined): BrusselsMatch {
   if (ELSEWHERE.test(text) || ONLINE.test(text)) return 'no';
   return 'unknown';
 }
+
+/**
+ * Streets, squares and landmarks of the EU quarter, plus the postcodes of the institutions
+ * (1040 Etterbeek, 1047 Parliament, 1048 Council, 1049 Commission). Used for the lunchtime
+ * exception: a trainee can only fit an event into the lunch break if it is close to work.
+ * 1000 is left out on purpose: it covers the whole city centre.
+ */
+const EU_QUARTER = new RegExp(
+  [
+    'rue de la loi', 'wetstraat', 'rue belliard', 'belliardstraat', 'rue wiertz', 'wiertzstraat',
+    'rue montoyer', 'montoyerstraat', 'place du luxembourg', 'luxemburgplein', 'rue du luxembourg',
+    'luxemburgstraat', 'schuman', 'berlaymont', 'avenue palmerston', 'palmerstonlaan',
+    "rue d['’]arlon", 'aarlenstraat', 'rue de trèves', 'trierstraat', 'avenue de cortenbergh',
+    'kortenberglaan', 'rue froissart', 'froissartstraat', 'parc léopold', 'leopoldpark',
+    'square de meeûs', 'de meeûssquare', 'rue de pascale', 'rue joseph ii', 'jozef ii-straat',
+    'rue archimède', 'archimedesstraat', 'rue de la science', 'wetenschapsstraat',
+    'house of european history', 'haus der europäischen geschichte', 'parlamentarium',
+  ].join('|'),
+  'i',
+);
+const EU_POSTCODE = /\b(1040|1047|1048|1049)\b/;
+
+/** Whether a venue is in the EU quarter; `unknown` when no venue is given. */
+export function inEuQuarter(location: string | undefined): BrusselsMatch {
+  const text = (location ?? '').replace(/\s+/g, ' ').trim();
+  if (PLACEHOLDER.test(text)) return 'unknown';
+  return EU_QUARTER.test(text) || EU_POSTCODE.test(text) ? 'yes' : 'no';
+}
