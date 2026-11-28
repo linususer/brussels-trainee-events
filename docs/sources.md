@@ -169,9 +169,9 @@ Done with `docs/source-search.md`, order-of-work step 1: trainee associations, t
 - Calendar pages are public, with no login needed to view them.
 - robots.txt has rules only for Googlebot, so our user agent is allowed.
 - Each calendar page embeds its upcoming events as structured data (`__NEXT_DATA__` with `start_at` in UTC, plus venue).
-- No iCal link appears in the page source. Whether the "Subscribe" button offers one has not been checked yet.
+- **Official iCal feed (found in round 1b):** the calendar's "Add iCal Subscription" button links to `https://api.luma.com/ics/get?entity=calendar&id=<calendar id>`. robots.txt on api.luma.com disallows only `/insights/`. The feed holds upcoming **and past** events (ECTA: 25 since 1 Oct), with UTC times, end times and venues. `DESCRIPTION` holds only a link (62 characters), so classification has to work from titles.
 
-One shared `lumaAdapter` could therefore cover every Luma calendar (C7 low), like the shared registration portal. The embedded data is internal to Luma, not a documented API (C5 medium). Reachability from GitHub's servers is not tested yet (watchlist probation).
+So the existing `icalAdapter` covers any Luma calendar as it is (C5 high, C7 very low). Reachability from GitHub's servers is not tested yet.
 
 | Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
 |---|---|---|---|---|---|---|---|---|
@@ -187,7 +187,28 @@ One shared `lumaAdapter` could therefore cover every Luma calendar (C7 low), lik
 | Young Transatlantic Network (GMF) | international | people | [gmfus.org](https://www.gmfus.org/young-transatlantic-network-future-leaders) | n/a | Brussels chapter marked inactive | n/a | **out of scope (inactive)** | 2026-11-28 |
 | Weekly international meet-ups (EuroMeet, Brussels Meetup at Quartier Léopold) | international (secondary) | people | meetup.com groups | n/a | Same format every Friday | n/a | **out of scope**: weekly routines fail G3, like Plux | 2026-11-28 |
 
-Next leads: the Luma "Subscribe" option (for an official feed); "the Bubble"/AlumNet; Schuman Trainees Committee channels; co-organisers named above (ICFG, YMCA Europe's young-professional evenings).
+### Round 1b (2026-11-28)
+
+**ECTA sample from the iCal feed** (25 events, 1 Oct–30 Nov 2026):
+- **G7:** 23 pass. ECTA Presentation (Mon 09:30) and Commission Presentation + Visit (Thu 12:30–16:00) fail.
+- **Internal formats** (G2): 3 more look internal: Meet ECTA Lunch, Meet the ECTA Board Candidates, Subcommittee Q&A Lunch.
+- **C1 about 80 % (20/25), C2 about 10 a month.** Clearly above the entry bar.
+- The events are almost all people and city formats: welcome party, pub crawl, international dinners, speed friending, hike, ice skating, karaoke, board games, cinema, pub quiz.
+- Flagship events named on ECTA's site: EU Trainees Job Fair, Euroball.
+
+**Classification gap found:** `classify()` labels only 7 of 18 distinct ECTA titles. Unclassified: PLUX Night, Pub Crawl, Treasure Hunt, International Dinner, "After Work BBQ" (the pattern expects "afterwork"/"after-work"), Speed Friending, Crafts & Coffee, Movie Night, Ice skating, Board Games Night, KANAL Afternoon (art). Because the feed has no descriptions, G8 would drop these. `classify.ts` needs social-format keywords (pub crawl, dinner, speed friending, after work, BBQ, movie night, board games, ice skating, treasure hunt, crafts) before ECTA goes live with G8.
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| "the Bubble" / AlumNet (traineeship alumni) | international | people, career | not located | n/a | ECTA has an Alumni Coordinator and runs alumni meet-ups on its own Luma calendar, so alumni events may already come through ECTA | n/a | **not located** (no own channel confirmed) | 2026-11-28 |
+| Schuman Trainees Committee (Parliament) | international | people, career | not located | n/a | Internal elected body; events per subcommittee | No public page, Instagram needs a login | **not located**: ask Parliament trainees via the suggestion form | 2026-11-28 |
+| European Movement Ireland: Irish trainees networking | IE | people | [europeanmovement.ie](https://www.europeanmovement.ie/) | n/a | Twice a year (May, November) | Public | **later**: a national community outside the initial scope | 2026-11-28 |
+| Club Alpbach Belgium (European Forum Alpbach alumni) | AT | people, insight | Google Form for a fireside chat found | n/a | n/a | n/a | **lead for the Austria round** | 2026-11-28 |
+| CEPS Young Thinkers | international | people, insight | [youngthinkers.ceps.eu](https://youngthinkers.ceps.eu/) | n/a | n/a | CEPS main site is blocked (Cloudflare); this subdomain not checked | **lead**: check in a later round | 2026-11-28 |
+| Microsoft Brussels young-leader evenings ("Two Truths and a Take" with LinkedIn, "Tech Young Leaders" at the College of Europe) | international | career, people | event pages per edition | n/a | A few a year, panel plus networking | Public | **manual entries** for single editions | 2026-11-28 |
+| ICFG (International Center for Future Generations) | international | people | [cfg.eu](https://cfg.eu/) | n/a | Only one young-professional drinks event (2024) found | Public | **considered, not tracked**: no current young-professional events | 2026-11-28 |
+| YMCA Europe | international | n/a | [ymcaeurope.com](https://www.ymcaeurope.com/) | The Events Calendar (iCal) | Mostly its own youth-work events; attends others' young-professional evenings | Public | **out of scope**: its own events are not aimed at trainees | 2026-11-28 |
+
 
 ## Paused connectors
 
