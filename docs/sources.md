@@ -300,6 +300,18 @@ Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4)
 | "A.fterwork Intelligence Drink Brussels" | international (secondary: open gathering) | people | Eventbrite | First edition 24 Nov 2026 (small-group talk on AI, people from around the EU institutions) | Public | **manual entries** if it becomes a series | 2026-11-28 |
 | Summit networking nights (e.g. BC4EU Summit) | international | people | Luma | Tied to a summit, for its participants | Participants only | **out of scope** | 2026-11-28 |
 
+## Search round 6: co-organisers and venues (2026-11-28)
+
+`docs/source-search.md`, order-of-work step 6: organisers and venues named in events found so far. robots.txt allows every page below (checked with `scrapers/robots.ts`).
+
+| Organiser | Community | Need | Event page | Format | Sample (C1 / C2) | Rules check | Status | Checked |
+|---|---|---|---|---|---|---|---|---|
+| **Microsoft "Tech Young Leaders"** (European Government Affairs office) | international | career, people | [microsoft.com › Tech Young Leaders](https://www.microsoft.com/en-eu/european-policy/events/tech-young-leaders/default.aspx) | Series page with one page per event; no structured data | 2–4 a year, all evenings: "Two Truths and a Take" with LinkedIn (Thu 7 May, 18:45, panel, LinkedIn profile session, networking reception), transatlantic relations (Wed 24 Jun 2026, 18:15–21:00, AI Innovation Hub), women's careers in AI (6 Nov 2025). Aimed at young professionals in Brussels | Public, registration per event | **manual entries** for each edition (low yield, very relevant); possibly the watchlist | 2026-11-28 |
+| **European Parliament concert series** (Visit European Parliament) | international | city | [Citizens' Garden concerts](https://visiting.europarl.europa.eu/en/events/brussels/citizens-garden-concerts), [Tuesday concerts](https://visiting.europarl.europa.eu/en/brussels/info-hub/european-parliament-tuesday-concerts), Piano Festival | One page per series with dates and a daily time slot | Seasonal series in the EU quarter, free: garden concerts Mon–Thu 13:00–13:30 (e.g. 1–25 Sep 2025, up to 100 people), Tuesday concerts at the Info Hub (Jan–Mar 2026, lunchtime), Piano Festival (2–25 Jun 2026, weekdays 13:00). Passes the lunchtime exception | Public, free | **manual entries, one per series** (not one per concert). Unlike the lunchtime tours in `considered.ts`, these are seasonal series (G3 passes) | 2026-11-28 |
+| Union of European Federalists (UEF) | international | insight | [federalists.eu/events](https://federalists.eu/events) | WordPress list of all UEF events across Europe | Federal committees, congresses, national sections; Brussels panels are run with JEF Brussels (already on the watchlist) | Public | **considered, not tracked**: mostly internal or outside Brussels | 2026-11-28 |
+| StamEuropa (Rue d'Arlon 104) | venue | people | none found | n/a | City-backed meeting space in the EU quarter; JEF Brussels held a debate there | n/a | **not located** (no event calendar); a general venue anyway | 2026-11-28 |
+| ELNET, MEP offices, Volt ULB | n/a | n/a | n/a | n/a | Named as co-organisers | n/a | **not pursued**: an advocacy organisation with invitation-style events; individual MEP offices; a party-affiliated student group (party groups are out of scope) | 2026-11-28 |
+
 ## Paused connectors
 
 ### Committee of the Regions (`cor`)
