@@ -4,7 +4,8 @@ import { rosaluxAdapter } from './adapters/rosalux';
 import { eventManagerAdapter } from './adapters/eventmanager';
 import { wildApricotAdapter } from './adapters/ypfp';
 import { openEuropaAdapter } from './adapters/openeuropa';
-import { bruegelAdapter, ecfrAdapter, linkListAdapter, parseEpcPage, parseFriendsOfEuropePage } from './adapters/thinktanks';
+import { ecfrAdapter, linkListAdapter, parseFriendsOfEuropePage } from './adapters/thinktanks';
+// import { bruegelAdapter, parseEpcPage } from './adapters/thinktanks'; // paused, see below
 import { eclAdapter } from './adapters/ecl';
 // import { corAdapter } from './adapters/cor'; // paused, see below
 import { eescAdapter } from './adapters/eesc';
@@ -134,13 +135,18 @@ export const sources: Adapter[] = [
     homepage: 'https://historia.europa.eu/en/exhibitions-events/events',
     listUrl: 'https://historia.europa.eu/en/exhibitions-events/events',
   }),
-  bruegelAdapter({
-    id: 'bruegel',
-    organiser: 'Bruegel',
-    group: 'think-tank',
-    homepage: 'https://www.bruegel.org/events',
-    listUrl: 'https://www.bruegel.org/events',
-  }),
+  // Bruegel and EPC: connectors built and tested (scrapers/adapters/thinktanks.ts, tests/thinktanks.test.ts),
+  // paused on 2026-11-28 because both answer 403 to GitHub's servers (every run since 2026-11-23) and
+  // almost all their events are during work hours. They are on the watchlist as blocked, which reports
+  // when they become reachable. To enable them, uncomment these blocks and the import above, then
+  // remove their entries from scrapers/watchlist.ts.
+  // bruegelAdapter({
+  //   id: 'bruegel',
+  //   organiser: 'Bruegel',
+  //   group: 'think-tank',
+  //   homepage: 'https://www.bruegel.org/events',
+  //   listUrl: 'https://www.bruegel.org/events',
+  // }),
   ecfrAdapter({
     id: 'ecfr',
     organiser: 'European Council on Foreign Relations (ECFR)',
@@ -149,17 +155,17 @@ export const sources: Adapter[] = [
     // Many events are online or in other capitals; only Brussels ones are kept.
     listUrl: 'https://ecfr.eu/events/',
   }),
-  linkListAdapter(
-    {
-      id: 'epc',
-      organiser: 'European Policy Centre (EPC)',
-      group: 'think-tank',
-      homepage: 'https://www.epc.eu/events/',
-      listUrl: 'https://www.epc.eu/events/',
-      linkPattern: /^https:\/\/www\.epc\.eu\/events\/[a-z0-9-]{12,}$/,
-    },
-    parseEpcPage,
-  ),
+  // linkListAdapter(
+  //   {
+  //     id: 'epc',
+  //     organiser: 'European Policy Centre (EPC)',
+  //     group: 'think-tank',
+  //     homepage: 'https://www.epc.eu/events/',
+  //     listUrl: 'https://www.epc.eu/events/',
+  //     linkPattern: /^https:\/\/www\.epc\.eu\/events\/[a-z0-9-]{12,}$/,
+  //   },
+  //   parseEpcPage,
+  // ),
   linkListAdapter(
     {
       id: 'friends-of-europe',

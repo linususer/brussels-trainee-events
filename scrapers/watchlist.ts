@@ -55,6 +55,9 @@ export const watchlist: WatchEntry[] = [
   { id: 'empower-eu', group: 'network', organiser: 'EMPOWER-EU (network for EU-affairs professionals from ethnic minorities)', status: 'not-readable', reviewed: '2026-11-28', url: 'https://www.eventbrite.de/o/empower-eu-95444496203', note: 'events on Eventbrite; list built by script' },
   { id: 'eunic-bxl', group: 'culture', organiser: 'EUNIC Brussels (cultural institutes of EU member states)', status: 'not-located', reviewed: '2026-11-22', note: 'no public calendar found; announcements on Instagram/LinkedIn/X' },
 
+  // Paused connectors (2026-11-28): 403 from GitHub's servers; see the comment in scrapers/sources.ts.
+  { id: 'bruegel', group: 'think-tank', organiser: 'Bruegel', status: 'blocked', reviewed: '2026-11-28', url: 'https://www.bruegel.org/events', note: "403 from GitHub's servers since 2026-11-23; connector built and paused" },
+  { id: 'epc', group: 'think-tank', organiser: 'European Policy Centre (EPC)', status: 'blocked', reviewed: '2026-11-28', url: 'https://www.epc.eu/events/', note: "403 from GitHub's servers since 2026-11-23; connector built and paused" },
   { id: 'ceps', group: 'think-tank', organiser: 'Centre for European Policy Studies (CEPS)', status: 'blocked', reviewed: '2026-11-22', url: 'https://www.ceps.eu/ceps-events/', note: 'Cloudflare challenge on event pages; events are free and open to the public' },
   { id: 'carnegie-europe', group: 'think-tank', organiser: 'Carnegie Europe', status: 'no-calendar', reviewed: '2026-11-22', url: 'https://carnegieendowment.org/europe/events', note: 'event list rendered by JavaScript' },
 

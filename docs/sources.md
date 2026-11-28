@@ -314,6 +314,13 @@ Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4)
 
 ## Paused connectors
 
+### Bruegel (`bruegel`) and EPC (`epc`)
+
+- **Paused on 2026-11-28** (curation v1, framework "Decisions (v1)" 7): both answer **403 to GitHub's servers** in every nightly run since 2026-11-23 (they block cloud IP ranges; from a home connection they work). Under the v1 gates they would show almost nothing anyway: 0 of 8 events, nearly all weekday daytime talks.
+- **Not worked around:** no local fetch job. They sit on the watchlist as `blocked`, and the nightly watch reports "now reachable" when GitHub's servers get through again.
+- **Code kept:** `bruegelAdapter`, `parseEpcPage` and their tests stay in `scrapers/adapters/thinktanks.ts` / `tests/thinktanks.test.ts`.
+- **To enable:** uncomment their blocks and the import in `scrapers/sources.ts`, and remove their entries from `scrapers/watchlist.ts`.
+
 ### Committee of the Regions (`cor`)
 
 - **Status:** implemented and tested, **not active**. The configuration is commented out in `scrapers/sources.ts`; the organiser appears under "Considered but not tracked" (`scrapers/considered.ts`).
