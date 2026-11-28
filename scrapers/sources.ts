@@ -9,6 +9,7 @@ import { eclAdapter } from './adapters/ecl';
 // import { corAdapter } from './adapters/cor'; // paused, see below
 import { eescAdapter } from './adapters/eesc';
 import { lumaAdapter } from './adapters/luma';
+import { eudAdapter } from './adapters/eud';
 // import { jsonLdAdapter } from './adapters/jsonld';
 // import { icalAdapter } from './adapters/ical';
 // import { htmlListAdapter } from './adapters/html';
@@ -99,6 +100,15 @@ export const sources: Adapter[] = [
     homepage: 'https://event-bw.eu/index.php?Locale=de_DE',
     // The public list only appears in the German version of the portal.
     startUrl: 'https://event-bw.eu/index.php?Locale=de_DE',
+  }),
+  eudAdapter({
+    id: 'eud-bxl',
+    organiser: 'Europa-Union Deutschland, Verband Brüssel',
+    country: 'DE',
+    group: 'network',
+    homepage: 'https://bruessel.europa-union.de/aktuelles',
+    // News list; events ("Meet the MEP", receptions) are articles with the date in the text.
+    listUrl: 'https://bruessel.europa-union.de/aktuelles',
   }),
   // EU-wide sources (no country tag).
   wildApricotAdapter({

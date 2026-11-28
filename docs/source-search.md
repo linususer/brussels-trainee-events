@@ -66,7 +66,7 @@ For each cell (community × need):
 2. **Open the event page itself** (not a search snippet). A hit must show **upcoming, dated events** in Brussels. If it has only reports of past events, record it as "no calendar".
 3. **Check the hard rules** (framework §5.0 and the project rules):
    - public, with no newsletter subscription, login or membership needed to see the events
-   - not a church, not a general Brussels venue
+   - not a church, not a general Brussels venue, not a local group of a political party
    - in the Brussels-Capital Region
    - no block: if the page answers 403 or shows bot protection, record "blocked" and stop. Never work around it.
 4. **Check robots.txt** with our own implementation (`scrapers/robots.ts`, RFC 9309), not with Python's robotparser.

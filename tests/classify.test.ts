@@ -83,6 +83,8 @@ describe('classify registration', () => {
     ['Keine Anmeldung erforderlich', 'not-required'],
     ['Anmeldung erforderlich bis 1.12.', 'required'],
     ['Please register via the link', 'required'],
+    ['Bitte meldet Euch bis zum 7. Dezember über diesen Anmeldelink an', 'required'],
+    ['LINK zur Anmeldung', 'required'],
     ['Eintritt frei', 'unknown'],
   ])('%s → %s', (description, expected) => {
     expect(classify({ title: 'Event', description }).registration).toBe(expected);

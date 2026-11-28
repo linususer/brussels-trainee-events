@@ -47,6 +47,10 @@ export const watchlist: WatchEntry[] = [
   { id: 'euagenda', group: 'aggregator', organiser: 'EU Agenda (aggregator)', status: 'blocked', reviewed: '2026-11-21', url: 'https://euagenda.eu/', note: 'Cloudflare; check terms/API' },
 
   // EU-wide: young professional & trainee networks, culture
+  // Eventbrite organiser pages load their event list by JavaScript and the Eventbrite API needs a token,
+  // so there is no list we may read; single events go in as manual entries (docs/sources.md, round 2).
+  { id: 'jef-bxl', group: 'network', organiser: 'JEF Brussels (Young European Federalists)', status: 'no-calendar', reviewed: '2026-11-28', url: 'https://www.eventbrite.be/o/young-european-federalists-jef-brussels-105973430411', note: 'events on Eventbrite (panels with networking drinks); list not machine-readable' },
+  { id: 'empower-eu', group: 'network', organiser: 'EMPOWER-EU (network for EU-affairs professionals from ethnic minorities)', status: 'no-calendar', reviewed: '2026-11-28', url: 'https://www.eventbrite.de/o/empower-eu-95444496203', note: 'events on Eventbrite; list not machine-readable' },
   { id: 'eunic-bxl', group: 'culture', organiser: 'EUNIC Brussels (cultural institutes of EU member states)', status: 'not-located', reviewed: '2026-11-22', note: 'no public calendar found; announcements on Instagram/LinkedIn/X' },
 
   { id: 'ceps', group: 'think-tank', organiser: 'Centre for European Policy Studies (CEPS)', status: 'blocked', reviewed: '2026-11-22', url: 'https://www.ceps.eu/ceps-events/', note: 'Cloudflare challenge on event pages; events are free and open to the public' },
