@@ -1114,6 +1114,46 @@
     "source": "ecta"
   },
   {
+    "id": "ecta:evt-sMoqtNAOZ7GZ6wM@events.lu.ma",
+    "title": "🌱 Help Shape the Earth Society O26! – Opening Meeting & Drinks",
+    "start": "2026-12-02T18:30",
+    "end": "2026-12-02T20:30",
+    "location": "Av. d'Auderghem 19, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/9r4abli6",
+    "categories": [
+      "networking"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-B7kbsIWIlJA96Dh@events.lu.ma",
+    "title": "Herstory and History of the LGBTQI+ Movement – 1st D&I Guided Tour",
+    "start": "2026-12-05T12:00",
+    "end": "2026-12-05T13:30",
+    "location": "Galerie de la Reine 11, 1000 Brussel, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/4p2ydkjh",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-E4Bm4Ac8gvUdiHK@events.lu.ma",
+    "title": "⚡ The Economics of Consulting: Meet Frontier Economics",
+    "start": "2026-12-07T18:00",
+    "end": "2026-12-07T20:30",
+    "location": "Frontier Economics, Brussels office – TreeSquare, Square de Meeûs 5-6, 1000 Brussels",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/tf4lg53f",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
     "id": "hoeh:remembering-past-understanding-present",
     "title": "Remembering the Past, Understanding the Present",
     "start": "2026-12-02T09:00",

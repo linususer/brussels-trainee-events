@@ -23,10 +23,33 @@
     "show": true
   },
   {
+    "id": "ecta:evt-B7kbsIWIlJA96Dh@events.lu.ma",
+    "source": "ecta",
+    "start": "2026-12-05T12:00",
+    "title": "Herstory and History of the LGBTQI+ Movement – 1st D&I Guided Tour",
+    "show": true
+  },
+  {
+    "id": "ecta:evt-E4Bm4Ac8gvUdiHK@events.lu.ma",
+    "source": "ecta",
+    "start": "2026-12-07T18:00",
+    "title": "⚡ The Economics of Consulting: Meet Frontier Economics",
+    "show": false,
+    "reason": "G8: unclassified: no added value detected",
+    "unclassified": true
+  },
+  {
     "id": "ecta:evt-ln5UeJLJktZJtI2@events.lu.ma",
     "source": "ecta",
     "start": "2026-11-29T13:00",
     "title": "CROCHETING WORKSHOP – Coffee, Crafts & Good Company",
+    "show": true
+  },
+  {
+    "id": "ecta:evt-sMoqtNAOZ7GZ6wM@events.lu.ma",
+    "source": "ecta",
+    "start": "2026-12-02T18:30",
+    "title": "🌱 Help Shape the Earth Society O26! – Opening Meeting & Drinks",
     "show": true
   },
   {
