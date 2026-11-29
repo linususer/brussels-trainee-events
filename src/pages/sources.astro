@@ -15,6 +15,8 @@ const assessed = assessedSiteEvents().map((a) => ({ source: a.event.source, show
 const overview = buildOverview(sources, watchlist, considered, watchState, assessed);
 
 const order = Object.keys(COVERAGE) as Coverage[];
+// Trainees suggest events and organisers here (docs/source-search.md §6); suggestions are checked like any other source.
+const SUGGEST_FORM = 'https://forms.gle/gTjFpuH1btkC8G6w8';
 const pct = (n: number, of: number) => (of ? Math.round((n / of) * 100) : 0);
 const inactive = overview.total - overview.counts.active;
 const withSignup = overview.rows.filter((r) => r.coverage !== 'active' && r.signup).length;
@@ -95,6 +97,13 @@ const tip = (c: Coverage, rows: SourceRow[], total: number) =>
       ))}
     </div>
   </section>
+
+  <aside class="suggest" aria-labelledby="suggest-title">
+    <h2 id="suggest-title">Know an organiser or event we're missing?</h2>
+    <p>Send us the link. We check every suggestion against the same rules as all other sources.</p>
+    <a class="btn btn-primary" href={SUGGEST_FORM} rel="noopener" target="_blank">Suggest it</a>
+    <p class="muted-small">The form is run by Google Forms. It asks for no personal data and needs no sign-in.</p>
+  </aside>
 
   {order.map((c) => {
     const rows = overview.rows.filter((r) => r.coverage === c);
@@ -182,6 +191,10 @@ const tip = (c: Coverage, rows: SourceRow[], total: number) =>
     .bar { display: flex; gap: 2px; border-radius: 4px; overflow: hidden; }
     .bar-total { height: 32px; }
     .bar-small { height: 14px; min-width: 6px; }
+    .suggest { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 20px 0; }
+    .suggest h2 { margin: 0 0 4px; font-size: 1.05rem; }
+    .suggest p { margin: 0 0 10px; }
+    .suggest .muted-small { margin: 10px 0 0; }
     .seg {
       display: flex;
       align-items: center;

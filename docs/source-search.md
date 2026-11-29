@@ -107,7 +107,7 @@ Re-run the search for a community when its sources go quiet (no shown events for
 
 ## 6. Suggestions from trainees
 
-Trainees know events we miss. Suggesting one has to be very easy: no account, works on a phone. Decided 2026-11-28:
+Trainees know events we miss. Suggesting one has to be very easy: no account, works on a phone. Decided 2026-11-28; **live since 2026-11-29** at [forms.gle/gTjFpuH1btkC8G6w8](https://forms.gle/gTjFpuH1btkC8G6w8) (Google Form owned by the maintainer; the link is set in `src/pages/sources.astro`).
 
 - **A hosted form** on a no-login form service, set up by the maintainer (e.g. Google Forms or Microsoft Forms). It has two fields:
   1. *Link to the event or the organiser's event page* (required)
