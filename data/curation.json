@@ -30,15 +30,6 @@
     "show": true
   },
   {
-    "id": "ecta:evt-oYmlwhLMNWNVRJz@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-11-28T15:00",
-    "title": "KANAL AFTERNOON: Art, Play & Exploration",
-    "show": false,
-    "reason": "G8: unclassified: no added value detected",
-    "unclassified": true
-  },
-  {
     "id": "eesc:debate-revision-utps-directive",
     "source": "eesc",
     "start": "2026-12-01T10:00",
