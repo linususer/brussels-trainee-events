@@ -37,6 +37,8 @@ describe('calibration set (framework §7)', () => {
     ['Die GAP nach 2027'],
     ['Food Stories'],
     ['Lunchtime tour - Preparation'],
+    // "This policymakers' dinner …": a dinner counts as the social part (maintainer, 2026-11-29).
+    ['From satellites to policy'],
   ])('shows %s', (title) => {
     expect(curate(find(title)).show).toBe(true);
   });
@@ -51,7 +53,6 @@ describe('calibration set (framework §7)', () => {
     ['EU-India Climate Expert Workshop', 'G7', /before 17:00/],
     ['Investing in the future of Ukraine', 'G7', /before 17:00/],
     ['Keeping Europe on the global battery map', 'G7', /all-day.*no time found/],
-    ['From satellites to policy', 'G8', /without a social part/],
   ])('drops %s at %s', (title, gate, reason) => {
     const e = find(title);
     expect(curate(e).show).toBe(false);
@@ -120,6 +121,7 @@ describe('G8 added value', () => {
   it('keeps a policy talk only with a social part or a young-professional audience', () => {
     expect(curate(ev({ ...evening, categories: ['policy'], description: 'A debate on enlargement.' })).show).toBe(false);
     expect(curate(ev({ ...evening, categories: ['policy'], description: 'A debate, then drinks.' })).show).toBe(true);
+    expect(curate(ev({ ...evening, categories: ['policy'], description: "This policymakers' dinner brings together decision-makers." })).show).toBe(true);
     expect(curate(ev({ ...evening, categories: ['policy'], description: 'For trainees and young professionals.' })).show).toBe(true);
     // A manual reception time is a social part too.
     expect(curate(ev({ start: '2026-12-01T15:00', categories: ['policy'], receptionStart: '18:30' })).show).toBe(true);

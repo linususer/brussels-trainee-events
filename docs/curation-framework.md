@@ -102,7 +102,7 @@ For v1, G7 replaces score S1: time is a yes/no decision, not a weight. G8 is the
 
 ### 3.2 Scores (for events that pass every gate)
 
-> **Deferred (v1 decision).** With the current volume (5 of 26 upcoming events pass the gates), a ranking could only thin out a calendar that is already thin. Most dimensions would also come from teaser text that is truncated or empty, so they would mostly score "not stated". Kept here as the design for a later version.
+> **Deferred (v1 decision).** With the current volume (7 of 26 upcoming events passed the gates before the new sources were added), a ranking could only thin out a calendar that is already thin. Most dimensions would also come from teaser text that is truncated or empty, so they would mostly score "not stated". Kept here as the design for a later version.
 
 Each dimension scores 0, 1 or 2. **"Not stated" scores 1** unless a rule says otherwise, so missing information neither rewards nor kills an event.
 
@@ -246,7 +246,7 @@ Real events from `data/scraped.json` and its git history (as of 2026-11-28). The
 | Sachsen-Anhalt: Lesung Heike Geißler, Thu 19 Nov 17:30 | show | Weekday, from 17:00 |
 | NRW: film "Ash and Crayons", Mon 30 Nov 17:30 | show | Weekday, from 17:00 |
 | RLP: "Die GAP nach 2027", Mon 16 Nov 18:00 | show | Weekday evening (the portal stops listing it once registration closes) |
-| Friends of Europe: Copernicus debate, Tue 1 Dec 19:00, venue not stated | drop | G8: policy talk only, the teaser mentions no reception, Q&A or young-professional audience. Fixable with a manual entry if the full page mentions one |
+| Friends of Europe: Copernicus debate, Tue 1 Dec 19:00, venue not stated | show | G8: its event page calls it "a policymakers' dinner"; a dinner counts as the social part (maintainer, 2026-11-29). An unknown venue only matters for the lunchtime exception |
 | HoEH: Food Stories, Sat 12 Dec 11:00 | show | Weekend |
 | HoEH: Lunchtime tour, Tue 15 Dec 12:15–13:00, Rue Belliard | show | Lunchtime exception (within 12–14, 45 min, EU quarter) |
 | HoEH: Visite Découverte, Sun 13 Dec 14:30 | drop | G2: "fully booked" |
@@ -260,7 +260,7 @@ Real events from `data/scraped.json` and its git history (as of 2026-11-28). The
 | EESC: Keeping Europe on the global battery map, Mon 30 Nov (all day) | drop | G7: weekday all-day, not an open-access format ("no time found") |
 | Böll: EU-India Climate Expert Workshop (if it were held in the evening) | drop | G8: expert workshop, a work format |
 
-Of the 26 upcoming events on 2026-11-28, **5 are shown**: NRW film, HoEH Food Stories, Visite Découverte (January), and the two HoEH lunchtime tours. Both Friends of Europe evening debates fail G8.
+Of the 26 upcoming events on 2026-11-28 (before ECTA and Europa-Union Brüssel were added), **7 are shown**: NRW film, HoEH Food Stories, Visite Découverte (January), the two HoEH lunchtime tours, and the two Friends of Europe evening dinners. After the first curated nightly run (2026-11-29), with the new sources, 12 of 25 are shown.
 
 ---
 
@@ -270,7 +270,7 @@ Of the 26 upcoming events on 2026-11-28, **5 are shown**: NRW film, HoEH Food St
 2. ~~**Holidays?**~~ **Decided (2026-11-28):** no holiday list (see "Decisions (v1)", G7).
 3. **G8 work formats:** is the list in §3.1 (hearing, consultation, stakeholder dialogue, technical or expert workshop, info day, project kick-off) right? A European Council debriefing at a state representation is kept as insight.
 4. **Found during implementation (2026-11-28):**
-   - **Verdicts depend on how much text a source gives.** Friends of Europe's Copernicus evening is dropped in §7 because the stored teaser has no social part, but its full event page (which the adapter reads) calls it "a policymakers' dinner", so in production it is labelled networking and shown. The §7 verdict is kept as the reference for the teaser; confirm that a dinner should count as the social part.
+   - **Verdicts depend on how much text a source gives.** Friends of Europe's evening events read like plain talks in their stored teasers, but their full event pages (which the adapter reads) call them "a policymakers' dinner". **Decided 2026-11-29: a dinner counts as the social part**, so they are shown; §7 and the test set use the adapter's labels.
    - **The test set keeps stored labels.** Adapters classify from the full page, `scraped.json` keeps a teaser; re-classifying the teaser alone loses labels (RLP's "Die GAP nach 2027", Van Reybrouck). The test keeps the stored categories and adds what today's rules find.
    - **A manual `receptionStart` counts as the social part** of a policy talk (G8), like a reception named in the text.
    - **Invitation-only events are not dropped by G2**: publicly listed events with a guest list stay and are flagged "Get an invitation first" (project scope rule); G2 drops only full, closed and internal events.
