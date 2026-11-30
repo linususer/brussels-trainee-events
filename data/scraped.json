@@ -58,23 +58,6 @@
     "source": "rosalux-bxl"
   },
   {
-    "id": "lv-nrw:3E268",
-    "title": "Filmvorführung \"Ash and Crayons\"",
-    "start": "2026-11-30T17:30",
-    "end": "2026-11-30T21:00",
-    "location": "Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union, Rue Montoyer 47, 1000 Brüssel",
-    "organiser": "Vertretung des Landes Nordrhein-Westfalen bei der EU",
-    "country": "DE",
-    "url": "https://bruessel.veranstaltungen.land.nrw/event.php?vnrtoken=JEd+dM8G1ptymmIX5u7AFWN2YxL+p68EQfiu5bcjOmDA6YREggw5z9WRVp9Dw3nkzBG4UCH9HMdCzDrvRikva2JtTmPcdiT3XBder7zMzkq31PQ0ufnlvcMaYsFwk8EY0gq6dA3kDVseFvY95u/miQhI/qSN7wk/k2m2AwspLm8ZNPxbrENp2eyWEldwJ9lgQDV0szJmzMWu5/Fylcm6Ii1v1JCaw21McUlIRdtqJkQxtSy5/m58Au98el9IFG1PcjjNPG2Lfoo1TdhW2j67kxFSN2HGYBTC+yogeFZ7gj0pBqsCQYXqvDh/5tH+AkxoJ4HGBM8FggVvUGOh6qJTQJVNi5AG/hXKGNqGPl4XkgnShvgtWNlVb2AklBfe8WwFRMMqTx4oxOulh4sxddhrDI4=&intLinkSource=OVLEventName",
-    "description": "Die Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union, in Kooperation mit Lukas Sieper, MdEP, lädt Sie herzlich ein zur Filmvorführung: „Ash and Crayons“ - What War Tries to Erase, Children Can Redraw Ein Dokumentarfilm des Oscar-Nominierten Evgeny Afineevsky …",
-    "categories": [
-      "party",
-      "culture"
-    ],
-    "registration": "required",
-    "source": "lv-nrw"
-  },
-  {
     "id": "lv-nrw:3E269",
     "title": "Quantum Focus Day",
     "start": "2026-12-08T09:00",
