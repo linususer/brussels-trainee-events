@@ -19,6 +19,45 @@
     "source": "boell-eu"
   },
   {
+    "id": "boell-eu:167373",
+    "title": "Delivering a socially fair electrification",
+    "start": "2026-12-08T15:00",
+    "end": "2026-12-08T17:00",
+    "location": "European Parliament in Brussels",
+    "organiser": "Heinrich-Böll-Stiftung, EU office",
+    "country": "DE",
+    "url": "https://calendar.boell.de/en/event/delivering-socially-fair-electrification",
+    "description": "Co-organised by FEANTSA, the European Federation of National Organisations Working with the Homeless, and Heinrich-Böll-Stiftung European Union | Global Dialogue. Electrification is now at the heart of EU energy policy.",
+    "labels": [
+      "Discussion"
+    ],
+    "categories": [
+      "policy",
+      "party",
+      "networking"
+    ],
+    "registration": "unknown",
+    "source": "boell-eu"
+  },
+  {
+    "id": "rosalux-bxl:10115",
+    "title": "BrüsselLinks 2027",
+    "start": "2027-04-25T10:00",
+    "organiser": "Rosa-Luxemburg-Stiftung, Brussels office",
+    "country": "DE",
+    "url": "https://rosalux.eu/termine/brussellinks-2027/",
+    "description": "Bald ist es wieder soweit: Das Brüsseler Büro der Rosa-Luxemburg-Stiftung bietet in Zusammenarbeit mit dem Europaabgeordneten Martin Schirdewan, DIE LINKE, auch 2027 die politische Studienreise BrüsselLinks an. Sie findet von Sonntag, 25. bis Freitag, 30.",
+    "labels": [
+      "Meetup"
+    ],
+    "categories": [
+      "policy",
+      "networking"
+    ],
+    "registration": "unknown",
+    "source": "rosalux-bxl"
+  },
+  {
     "id": "lv-nrw:3E268",
     "title": "Filmvorführung \"Ash and Crayons\"",
     "start": "2026-11-30T17:30",
@@ -51,36 +90,6 @@
     ],
     "registration": "required",
     "source": "lv-nrw"
-  },
-  {
-    "id": "lv-st:1E52",
-    "title": "Lesung mit Klopstock Preisträgerin 2025 Heike Geißler und Förderpreisträger 2025 Tobias Wagner",
-    "start": "2026-11-19T17:30",
-    "end": "2026-11-19T21:00",
-    "location": "Vertretung des Landes Sachsen-Anhalt bei der EU Boulevard Saint Michel 80 1040 Brüssel",
-    "organiser": "Vertretung des Landes Sachsen-Anhalt bei der EU",
-    "country": "DE",
-    "url": "https://lv-bxl.sachsen-anhalt-events.de/event.php?vnrtoken=JPfLjmNgiqPMDQCTkz6RC9UtRPf9REJG0zRIxLhFBelJrioe0SK8sJzVQHuTmTEW9T6HHKw46SgfksjfemZZLH4Q4ODT5SeP+X/d5kdA5UsaeNCmPTb/0uqpSL9MLklq/0HHqiFa7Wjc+Mfd602lpIWicrZ3EJj/aydYrB4SHYaer2g32O9A647nY5LDUSH06EMZq/SvUWwvHf2sWSnsw4KPRPzsfifETtVTEywskyVkhEAqi6L+rC+H9ic7MrM2B9mvI3g18/AgEKP60ggbWg0gG6sTzJ/Fgyb1VNft1egq1oTAWJVjwtfxCZ/ehlGZsriQwLX07rerJk1JlClbr9Jg4Q84SevtSgfhHHvmJFJFaTsu1RfDCwHKm1spR85uT/6NzCes6UBRCwQUibfbXLw=&intLinkSource=OVLEventName",
-    "categories": [
-      "culture"
-    ],
-    "registration": "required",
-    "source": "lv-st"
-  },
-  {
-    "id": "lv-bw:5E437",
-    "title": "Debriefing zum Europäischen Rat nach der Sondertagung",
-    "start": "2026-11-30T16:30",
-    "location": "in der Vertretung des Landes Baden-Württemberg bei der Europäischen Union, Rue Belliard 60-62, 1040 Brüssel",
-    "organiser": "Vertretung des Landes Baden-Württemberg bei der EU",
-    "country": "DE",
-    "url": "https://event-bw.eu/event.php?vnrtoken=JNDY448tFwjueXnE6m1e7/caczgDjtHxeoxDK6Kh/o20f9LbnDmn9jB557DE5zZarnljTR60n6NlJLFgK6dVSZfeaaIpj9uJPCY8CvlyyTZZR0+0lIVKwQ7zchkbOXFYvbV2unVfS+hK8xP+EkGwoOeChqgsLOxMVUAkegs6cRQOLwQcGKXNFXhdz7ylK7xDQ7HvAUlHsTBm7HlXuVa8T4gBNhQZHoQercTaSCKY6+aIreNMxEaNUDzvywS/Qjkxw4RMhC0ZS3xD4ARsQVMI/fZV7NhoM+36JtIZeb3Z/BunQPBPrAYaXzDReVpRYWRl8PGshy0JtJUAFlHBb2hkUzbC7/XgxCkwGmjnrx9IKan8VRnFmZuPebORi1jeOPd5SQ==&intLinkSource=OVLEventName",
-    "description": "Nach der Eröffnung durch Bodo Lehmann, Leiter der Landesvertretung, folgt der Impulsvortrag durch Botschafter Thomas Ossowski. Die stellvertretende Vorsitzende der Europa-Union Brüssel, Julia Preiß, wird im Anschluss die Fragen aus dem Publikum moderieren.",
-    "categories": [
-      "policy"
-    ],
-    "registration": "required",
-    "source": "lv-bw"
   },
   {
     "id": "eud-bxl:meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
@@ -1322,7 +1331,7 @@
   },
   {
     "id": "ec-events:1-million-genomes-initiative-high-level-event",
-    "title": "1+ Million Genomes initiative – high-level event",
+    "title": "1+ Million Genomes initiative",
     "start": "2026-12-04T09:00",
     "end": "2026-12-04T17:00",
     "location": "Brussels, Belgium",
@@ -1359,7 +1368,7 @@
     "location": "Brussels",
     "organiser": "European Economic and Social Committee (EESC)",
     "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eesc-consumer-policy-dialogue",
-    "description": "Following the introduction of the temporary €3 customs duty on low-value parcels on 1 July 2026, the European Economic and Social Committee (EESC) will organise a Consumer Policy Dialogue on 30 November 2026 to bring together EU institutions, consumer organisations, businesses …",
+    "description": "Following the introduction of the temporary €3 customs duty on low-value parcels on 1 July 2026, the European Economic and Social Committee (EESC) organised a Consumer Policy Dialogue on 30 November 2026 to bring together EU institutions, consumer organisations, businesses and …",
     "categories": [
       "policy"
     ],
