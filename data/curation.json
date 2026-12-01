@@ -24,13 +24,6 @@
     "reason": "G7: weekday start 09:00, before 17:00 (Fri 09:00–17:00)"
   },
   {
-    "id": "ecta:evt-AXlURvfX5zDHOpx@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-11-30T19:00",
-    "title": "🍻 Pub Quiz",
-    "show": true
-  },
-  {
     "id": "ecta:evt-B7kbsIWIlJA96Dh@events.lu.ma",
     "source": "ecta",
     "start": "2026-12-05T12:00",
@@ -62,28 +55,12 @@
     "reason": "G7: weekday start 10:00, before 17:00 (Tue 10:00–13:00)"
   },
   {
-    "id": "eesc:eesc-consumer-policy-dialogue",
-    "source": "eesc",
-    "start": "2026-11-30",
-    "title": "EESC Consumer Policy Dialogue",
-    "show": false,
-    "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))"
-  },
-  {
     "id": "eesc:how-unlock-potential-plant-based-sector",
     "source": "eesc",
     "start": "2026-12-01T14:30",
     "title": "How to unlock the potential of the plant-based sector",
     "show": false,
     "reason": "G7: weekday start 14:30, before 17:00 (Tue 14:30–16:30)"
-  },
-  {
-    "id": "eesc:keeping-europe-global-battery-map",
-    "source": "eesc",
-    "start": "2026-11-30",
-    "title": "Keeping Europe on the global battery map",
-    "show": false,
-    "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))"
   },
   {
     "id": "eud-bxl:europa-im-gespraech-der-resilienztest-der-union-diskussion-mit-estlands-staendiger-vertreterin-bei-der-eu-kyllike-sillaste-elling-1",
@@ -104,13 +81,6 @@
     "source": "friends-of-europe",
     "start": "2026-12-02T19:00",
     "title": "AI Choice without compromise: privacy, security and consumer control",
-    "show": true
-  },
-  {
-    "id": "friends-of-europe:from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience",
-    "source": "friends-of-europe",
-    "start": "2026-12-01T19:00",
-    "title": "From satellites to policy: how Copernicus can support sustainable agriculture, forests and climate resilience",
     "show": true
   },
   {

@@ -1255,21 +1255,6 @@
     "source": "hoeh"
   },
   {
-    "id": "friends-of-europe:from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience",
-    "title": "From satellites to policy: how Copernicus can support sustainable agriculture, forests and climate resilience",
-    "start": "2026-12-01T19:00",
-    "end": "2026-12-01T21:30",
-    "organiser": "Friends of Europe",
-    "url": "https://www.friendsofeurope.org/events/from-satellites-to-policy-how-copernicus-can-support-sustainable-agriculture-forests-and-climate-resilience",
-    "description": "European leaders and stakeholders discuss the future of Earth observation and how Copernicus can support agriculture, forestry and climate action.",
-    "categories": [
-      "policy",
-      "networking"
-    ],
-    "registration": "unknown",
-    "source": "friends-of-europe"
-  },
-  {
     "id": "friends-of-europe:ai-choice-without-compromise-privacy-security-and-consumer-control",
     "title": "AI Choice without compromise: privacy, security and consumer control",
     "start": "2026-12-02T19:00",
@@ -1329,34 +1314,6 @@
     ],
     "registration": "unknown",
     "source": "ec-events"
-  },
-  {
-    "id": "eesc:keeping-europe-global-battery-map",
-    "title": "Keeping Europe on the global battery map",
-    "start": "2026-11-30",
-    "location": "EESC, Brussels",
-    "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/keeping-europe-global-battery-map",
-    "description": "Europe has made major progress in building its battery value chain, but global competition, especially from Asia, is intensifying. How can Europe keep its place on the global battery map? The European Economic and Social Committee's Consultative Commission on Industrial Change …",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "eesc"
-  },
-  {
-    "id": "eesc:eesc-consumer-policy-dialogue",
-    "title": "EESC Consumer Policy Dialogue",
-    "start": "2026-11-30",
-    "location": "Brussels",
-    "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eesc-consumer-policy-dialogue",
-    "description": "Following the introduction of the temporary €3 customs duty on low-value parcels on 1 July 2026, the European Economic and Social Committee (EESC) organised a Consumer Policy Dialogue on 30 November 2026 to bring together EU institutions, consumer organisations, businesses and …",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "eesc"
   },
   {
     "id": "eesc:how-unlock-potential-plant-based-sector",
