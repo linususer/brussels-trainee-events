@@ -1,24 +1,5 @@
 [
   {
-    "id": "boell-eu:167281",
-    "title": "European perspectives on German rearmament: Reassurance or concern?",
-    "start": "2026-12-01T14:00",
-    "end": "2026-12-01T16:00",
-    "location": "Brussels",
-    "organiser": "Heinrich-Böll-Stiftung, EU office",
-    "country": "DE",
-    "url": "https://calendar.boell.de/en/european-perspectives-german-rearmament",
-    "description": "Since Russia's full-scale invasion of Ukraine, Germany has been on a clear path to rearmament. Now, it aims to build Europe's strongest conventional army by 2039.",
-    "labels": [
-      "Discussion"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "boell-eu"
-  },
-  {
     "id": "boell-eu:167373",
     "title": "Delivering a socially fair electrification",
     "start": "2026-12-08T15:00",
@@ -65,10 +46,9 @@
     "location": "Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union",
     "organiser": "Vertretung des Landes Nordrhein-Westfalen bei der EU",
     "country": "DE",
-    "url": "https://bruessel.veranstaltungen.land.nrw/event.php?vnrtoken=JFnYDJssCyP+H5I1vAt+5qrVTJAzLHYi7hhhnfJdhLgmb1gzszCqLNYnkcA3CRHhWVDmiX73NsyXQJpP5FRs3Mf0Nrb/xYcdSgrOCL9RN77ZU/rDZJbG6r+gngfPxiassfLiT+LjsUOGQbxNhD9O5y9HKH5M9jKNZB86c3/g8tFdUfnbEvawW/kg7lKi6pJJY7mUSK+gRJOG8gxIubPMQwTfjBnfcRNnFr9+kxaPXfeqD9N7XMCArsJ0xBOy5KwIWpLX85/XDfD0FtgAJvU8zfYuwPf8JnPriY32Q9cqQU7FBMlC0ajBcovjEh+ljTJdJl26HsV8d7o23THnzqd9W6sSAk+QMjrQHHeVrwmuyxKDeCP9SdJlcbEip8Xe7W0HIg==&intLinkSource=OVLEventName",
+    "url": "https://bruessel.veranstaltungen.land.nrw/event.php?vnrtoken=JCRGqVHbmT9oK49r/UMx/RK+i52ffOryIx7KT1FvHazMd+7+imGsT0kMQ2K1b/QyyzyhLgeKLAvrGxxU1xWsGYSsYlyTNbPFHunmcNrnECaemLzpBlxvYBa9gNV0Vg+y3xsY5m2JVt13mx/6h06AiamRz0ZxysjTRgrD31XstlS9MuUffeAVlrbQe0Zt1WFj27uEyoF38wSSbJg9s8xEwPP/IWPsmKd5hBttkahUHJPiBl15UXSeZVSKvqKehg/jThA0lsHJ12mP7eJB9ULa8KLHEsQNGUtZVWQa/6Kq1o5gyA3+kTkdcF1A/1yd1K2Lyc7VJZ4SH5pLdVKPs/CyfHM60feC/TnV7jRDedJp4x5p&intLinkSource=OVLEventName",
     "description": "The Representation of the State of North Rhine-Westphalia to the EU, in cooperation with ELNET, cordially invites you to the event: Quantum Focus Day Tuesday 8 December 2026, 9:30 am (admission from 9:00 am) Representation of the State of North Rhine-Westphalia to the EU Rue …",
     "categories": [
-      "policy",
       "networking"
     ],
     "registration": "required",
@@ -1146,22 +1126,46 @@
     "source": "ecta"
   },
   {
-    "id": "hoeh:remembering-past-understanding-present",
-    "title": "Remembering the Past, Understanding the Present",
-    "start": "2026-12-02T09:00",
-    "end": "2026-12-02T11:30",
-    "location": "House of European History, rue Belliard/straat 135, 1000 Brussels, Belgium",
-    "organiser": "House of European History",
-    "url": "https://historia.europa.eu/en/exhibitions-events/events/remembering-past-understanding-present",
-    "description": "On International Day for the Abolition of Slavery, 2 December, the House of European History brings together museum professionals, educators, researchers, civil society and institutional actors to examine how the legacies of slavery and colonialism shape structural racism today.",
-    "labels": [
-      "Conferences"
-    ],
+    "id": "ecta:evt-Pp968BqetmYWtVE@events.lu.ma",
+    "title": "Drafting the Next Chapter: Blue Book Social Admin Night | Career Bingo #4",
+    "start": "2026-12-07T18:30",
+    "end": "2026-12-07T21:00",
+    "location": "Rue de la Loi 107/floor 000 room 032 035 040, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ph3uo652",
     "categories": [
-      "policy"
+      "career"
     ],
-    "registration": "unknown",
-    "source": "hoeh"
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-80cMOVv7yD8ZlrF@events.lu.ma",
+    "title": "Careers in the Climate Sector | Career Bingo #5",
+    "start": "2026-12-10T18:30",
+    "end": "2026-12-10T20:00",
+    "location": "Breydel 2 (DG ENV/DG CLIMA), Avenue d’Auderghem 19, 1040 Brussels, Room 402",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/a3jmttbd",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-vsEMgPg6bXfJbE2@events.lu.ma",
+    "title": "🎨 Paint & Sip: an afternoon of art & good vibes",
+    "start": "2026-12-13T15:00",
+    "end": "2026-12-13T17:00",
+    "location": "Rue Franklin 3, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/8a5iodoa",
+    "categories": [
+      "culture"
+    ],
+    "registration": "required",
+    "source": "ecta"
   },
   {
     "id": "hoeh:food-stories-tasting-colonial-histories",
@@ -1255,21 +1259,6 @@
     "source": "hoeh"
   },
   {
-    "id": "friends-of-europe:ai-choice-without-compromise-privacy-security-and-consumer-control",
-    "title": "AI Choice without compromise: privacy, security and consumer control",
-    "start": "2026-12-02T19:00",
-    "end": "2026-12-02T21:30",
-    "organiser": "Friends of Europe",
-    "url": "https://www.friendsofeurope.org/events/ai-choice-without-compromise-privacy-security-and-consumer-control",
-    "description": "Europe’s AI assistants raise new questions about privacy, consent and digital competition as policymakers seek a trusted, competitive market.",
-    "categories": [
-      "policy",
-      "networking"
-    ],
-    "registration": "unknown",
-    "source": "friends-of-europe"
-  },
-  {
     "id": "friends-of-europe:necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement",
     "title": "Enlargement Summit 2026",
     "start": "2026-12-10T08:45",
@@ -1294,54 +1283,18 @@
     "categories": [
       "policy"
     ],
-    "registration": "unknown",
+    "registration": "required",
     "source": "friends-of-europe"
   },
   {
-    "id": "ec-events:1-million-genomes-initiative-high-level-event",
-    "title": "1+ Million Genomes initiative",
-    "start": "2026-12-04T09:00",
-    "end": "2026-12-04T17:00",
-    "location": "Brussels, Belgium",
-    "organiser": "European Commission",
-    "url": "https://digital-strategy.ec.europa.eu/en/events/1-million-genomes-initiative-high-level-event",
-    "description": "Live streaming available.",
-    "labels": [
-      "Conferences and summits"
-    ],
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "ec-events"
-  },
-  {
-    "id": "eesc:how-unlock-potential-plant-based-sector",
-    "title": "How to unlock the potential of the plant-based sector",
-    "start": "2026-12-01T14:30",
-    "end": "2026-12-01T16:30",
+    "id": "eesc:eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
+    "title": "The EU Right to Stay Strategy: Ensuring Equal Access to Essential Services and SGIs across European Territories",
+    "start": "2026-12-21",
     "location": "Brussels",
     "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/how-unlock-potential-plant-based-sector",
-    "description": "On Tuesday 1 December, from 14:30-16:30 CEST, the EESC's Permanent Group on Sustainable Food Systems is hosting a debate on how to unlock the potential of the plant-based sector.",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "eesc"
-  },
-  {
-    "id": "eesc:debate-revision-utps-directive",
-    "title": "Debate on the Revision of the UTPs Directive",
-    "start": "2026-12-01T10:00",
-    "end": "2026-12-01T13:00",
-    "location": "Brussels",
-    "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/debate-revision-utps-directive",
-    "description": "On Tuesday 1 December, from 10:00-13:00 CEST, the EESC's Permanent Group on Sustainable Food Systems is hosting a debate on the upcoming revision of the Unfair Trading Practices (UTPs) Directive.",
-    "categories": [
-      "policy"
-    ],
+    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
+    "description": "The ‘right to stay’ aims to ensure fair access for citizens and businesses to essential services and decent living and working conditions. It focuses on reducing territorial disparities, especially in rural, remote and declining areas.",
+    "categories": [],
     "registration": "unknown",
     "source": "eesc"
   }

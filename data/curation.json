@@ -1,13 +1,5 @@
 [
   {
-    "id": "boell-eu:167281",
-    "source": "boell-eu",
-    "start": "2026-12-01T14:00",
-    "title": "European perspectives on German rearmament: Reassurance or concern?",
-    "show": false,
-    "reason": "G7: weekday start 14:00, before 17:00 (Tue 14:00–16:00)"
-  },
-  {
     "id": "boell-eu:167373",
     "source": "boell-eu",
     "start": "2026-12-08T15:00",
@@ -16,18 +8,10 @@
     "reason": "G7: weekday start 15:00, before 17:00 (Tue 15:00–17:00)"
   },
   {
-    "id": "ec-events:1-million-genomes-initiative-high-level-event",
-    "source": "ec-events",
-    "start": "2026-12-04T09:00",
-    "title": "1+ Million Genomes initiative",
-    "show": false,
-    "reason": "G7: weekday start 09:00, before 17:00 (Fri 09:00–17:00)"
-  },
-  {
-    "id": "ecta:evt-B7kbsIWIlJA96Dh@events.lu.ma",
+    "id": "ecta:evt-80cMOVv7yD8ZlrF@events.lu.ma",
     "source": "ecta",
-    "start": "2026-12-05T12:00",
-    "title": "Herstory and History of the LGBTQI+ Movement – 1st D&I Guided Tour",
+    "start": "2026-12-10T18:30",
+    "title": "Careers in the Climate Sector | Career Bingo #5",
     "show": true
   },
   {
@@ -40,47 +24,33 @@
     "unclassified": true
   },
   {
-    "id": "ecta:evt-sMoqtNAOZ7GZ6wM@events.lu.ma",
+    "id": "ecta:evt-Pp968BqetmYWtVE@events.lu.ma",
     "source": "ecta",
-    "start": "2026-12-02T18:30",
-    "title": "🌱 Help Shape the Earth Society O26! – Opening Meeting & Drinks",
+    "start": "2026-12-07T18:30",
+    "title": "Drafting the Next Chapter: Blue Book Social Admin Night | Career Bingo #4",
     "show": true
   },
   {
-    "id": "eesc:debate-revision-utps-directive",
-    "source": "eesc",
-    "start": "2026-12-01T10:00",
-    "title": "Debate on the Revision of the UTPs Directive",
-    "show": false,
-    "reason": "G7: weekday start 10:00, before 17:00 (Tue 10:00–13:00)"
-  },
-  {
-    "id": "eesc:how-unlock-potential-plant-based-sector",
-    "source": "eesc",
-    "start": "2026-12-01T14:30",
-    "title": "How to unlock the potential of the plant-based sector",
-    "show": false,
-    "reason": "G7: weekday start 14:30, before 17:00 (Tue 14:30–16:30)"
-  },
-  {
-    "id": "eud-bxl:europa-im-gespraech-der-resilienztest-der-union-diskussion-mit-estlands-staendiger-vertreterin-bei-der-eu-kyllike-sillaste-elling-1",
-    "source": "eud-bxl",
-    "start": "2026-12-01T18:30",
-    "title": "Europa im Gespräch: Der Resilienztest der Union – Diskussion mit Estlands Ständiger Vertreterin bei der EU, Kyllike Sillaste-Elling",
+    "id": "ecta:evt-vsEMgPg6bXfJbE2@events.lu.ma",
+    "source": "ecta",
+    "start": "2026-12-13T15:00",
+    "title": "🎨 Paint & Sip: an afternoon of art & good vibes",
     "show": true
+  },
+  {
+    "id": "eesc:eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
+    "source": "eesc",
+    "start": "2026-12-21",
+    "title": "The EU Right to Stay Strategy: Ensuring Equal Access to Essential Services and SGIs across European Territories",
+    "show": false,
+    "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))",
+    "unclassified": true
   },
   {
     "id": "eud-bxl:meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
     "source": "eud-bxl",
     "start": "2026-12-09T17:30",
     "title": "MEET THE MEP mit Damian Boeselager MdEP",
-    "show": true
-  },
-  {
-    "id": "friends-of-europe:ai-choice-without-compromise-privacy-security-and-consumer-control",
-    "source": "friends-of-europe",
-    "start": "2026-12-02T19:00",
-    "title": "AI Choice without compromise: privacy, security and consumer control",
     "show": true
   },
   {
@@ -121,14 +91,6 @@
     "show": true
   },
   {
-    "id": "hoeh:remembering-past-understanding-present",
-    "source": "hoeh",
-    "start": "2026-12-02T09:00",
-    "title": "Remembering the Past, Understanding the Present",
-    "show": false,
-    "reason": "G7: weekday start 09:00, before 17:00 (Wed 09:00–11:30)"
-  },
-  {
     "id": "hoeh:visite-decouverte-december",
     "source": "hoeh",
     "start": "2026-12-13T14:30",
@@ -150,13 +112,6 @@
     "title": "Quantum Focus Day",
     "show": false,
     "reason": "G7: weekday start 09:00, before 17:00 (Tue 09:00–14:00)"
-  },
-  {
-    "id": "manual:2026-12-01:brussels-on-the-rocks",
-    "source": "manual",
-    "start": "2026-12-01T17:30",
-    "title": "Brussels on the Rocks: Brussels Mountain Film Festival (7th edition)",
-    "show": true
   },
   {
     "id": "rosalux-bxl:10115",

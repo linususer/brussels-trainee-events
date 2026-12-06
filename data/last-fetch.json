@@ -1,43 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T22:44:17.972Z",
+  "fetchedAt": "2026-12-06T13:33:35.157Z",
   "sources": 15,
   "failed": 0,
-  "failures": [
-    {
-      "source": "boell-eu",
-      "error": "robots.txt disallows https://calendar.boell.de/en/calendar/advancedsearch?f%5B0%5D=webseiten_zuordnung_des_termins%3A3619",
-      "since": "2026-12-01",
-      "runs": 1
-    },
-    {
-      "source": "lv-nrw",
-      "error": "fetch failed",
-      "since": "2026-12-01",
-      "runs": 1
-    },
-    {
-      "source": "lv-rp",
-      "error": "fetch failed",
-      "since": "2026-12-01",
-      "runs": 1
-    },
-    {
-      "source": "lv-mv",
-      "error": "fetch failed",
-      "since": "2026-12-01",
-      "runs": 1
-    },
-    {
-      "source": "lv-st",
-      "error": "fetch failed",
-      "since": "2026-12-01",
-      "runs": 1
-    },
-    {
-      "source": "lv-bw",
-      "error": "fetch failed",
-      "since": "2026-12-01",
-      "runs": 1
-    }
-  ]
+  "failures": []
 }
