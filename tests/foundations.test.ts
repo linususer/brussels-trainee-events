@@ -3,6 +3,10 @@ import { describe, expect, it } from 'vitest';
 import { boellAdapter, parseBoellDetail, parseBoellList } from '../scrapers/adapters/boell';
 import { parseRosaluxApi, parseRosaluxDates, rosaluxAdapter } from '../scrapers/adapters/rosalux';
 import { summarize } from '../scrapers/text';
+import { FIXTURE_DAY, freezeClock } from './clock';
+
+// Fixtures are saved pages; adapters skip past events, so the clock is fixed to their day.
+freezeClock(FIXTURE_DAY);
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 const LIST = 'https://calendar.boell.de/en/calendar/advancedsearch?f=x';

@@ -3,6 +3,10 @@ import { describe, expect, it } from 'vitest';
 import { parseEventFeed, parseWildApricotEvent, to24h, wildApricotAdapter } from '../scrapers/adapters/ypfp';
 import { oeStatus, openEuropaAdapter, parseOeDetail, parseOeList } from '../scrapers/adapters/openeuropa';
 import { parseDateTimeRange as parseOeDates } from '../scrapers/dates';
+import { FIXTURE_DAY, freezeClock } from './clock';
+
+// Fixtures are saved pages; adapters skip past events, so the clock is fixed to their day.
+freezeClock(FIXTURE_DAY);
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 

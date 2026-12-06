@@ -1,6 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { bruegelAdapter, ecfrAdapter, parseBruegelDetail, parseBruegelList, parseEcfrList, parseEcfrTimes } from '../scrapers/adapters/thinktanks';
+import { FIXTURE_DAY, freezeClock } from './clock';
+
+// Fixtures are saved pages; adapters skip past events, so the clock is fixed to their day.
+freezeClock(FIXTURE_DAY);
 
 const fixture = (name: string) => readFileSync(new URL(`./fixtures/${name}`, import.meta.url), 'utf8');
 
