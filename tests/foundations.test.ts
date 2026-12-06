@@ -33,7 +33,31 @@ describe('Böll', () => {
     expect(parseBoellDetail(fixture('boell-detail.html'))).toEqual({
       body: 'Experts discuss the EU climate agenda. The panel is followed by a reception. Registration required.',
       address: undefined,
+      organizer: 'Heinrich Böll Stiftung Brussels - European Union',
     });
+  });
+
+  it("keeps the office's name for its own events and shows other offices by name", async () => {
+    const detail = fixture('boell-detail.html');
+    const run = (html: string) =>
+      boellAdapter({ id: 'boell-eu', organiser: 'Böll EU', listUrl: LIST, officePattern: /Brussels - European Union/i }).fetch({
+        get: async (url) => (url === LIST ? fixture('boell-list.html') : html),
+      });
+    expect((await run(detail))[0].organiser).toBe('Böll EU');
+    const other = detail.replace('Heinrich Böll Stiftung Brussels - European Union', 'Heinrich-Böll-Stiftung Paris');
+    expect((await run(other))[0].organiser).toBe('Heinrich-Böll-Stiftung Paris');
+  });
+
+  it('keeps events without a city only when this office organises them', async () => {
+    const noCity = fixture('boell-list.html').replace('field__item">Brussels</div>', 'field__item"></div>');
+    const run = (html: string) =>
+      boellAdapter({ id: 'boell-eu', organiser: 'Böll EU', listUrl: LIST, officePattern: /Brussels - European Union/i }).fetch({
+        get: async (url) => (url === LIST ? noCity : html),
+      });
+    const detail = fixture('boell-detail.html');
+    expect((await run(detail)).map((e) => e.id)).toEqual(['boell-eu:900001']);
+    expect(await run(detail.replace('Heinrich Böll Stiftung Brussels - European Union', 'Heinrich-Böll-Stiftung Berlin'))).toEqual([]);
+    expect(await run(detail.replace(/<div class="field--organizer">[^<]*<\/div>/, ''))).toEqual([]);
   });
 
   it('builds events for Brussels (and unknown) cities only, labelled from their own content', async () => {

@@ -49,8 +49,10 @@ export const sources: Adapter[] = [
     country: 'DE',
     group: 'foundation',
     homepage: 'https://eu.boell.org/en/events',
-    // Calendar filtered to events of the Brussels EU office.
-    listUrl: 'https://calendar.boell.de/en/calendar/advancedsearch?f%5B0%5D=webseiten_zuordnung_des_termins%3A3619',
+    // Unfiltered calendar (all offices): robots.txt forbids the filtered URL since 2026-12.
+    // The adapter keeps events in Brussels; other offices' events show their own name.
+    listUrl: 'https://calendar.boell.de/en/calendar/advancedsearch',
+    officePattern: /Brussels - European Union/i,
   }),
   rosaluxAdapter({
     id: 'rosalux-bxl',

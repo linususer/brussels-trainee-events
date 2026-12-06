@@ -6,7 +6,12 @@ import { htmlToText, summarize } from '../text';
 import { sourceInfo, type Adapter, type SourceDefaults } from '../types';
 
 /**
- * Heinrich-Böll-Stiftung calendar (calendar.boell.de), filtered to one office.
+ * Heinrich-Böll-Stiftung calendar (calendar.boell.de).
+ *
+ * Since 2026-12 the calendar's robots.txt forbids filtered list URLs (`Disallow: /*?f%5B`),
+ * so the adapter reads the unfiltered list (all offices, the near term) and keeps events in
+ * Brussels. The office's own page (eu.boell.org/en/events) only embeds the forbidden filtered
+ * URL, so it is not used.
  *
  * The list page has date, city, type and title per event; detail pages add the
  * description and address. We don't use the per-event .ics export: its UID
@@ -56,6 +61,8 @@ export interface BoellDetail {
   /** Full description text, used for classification. */
   body: string;
   address?: string;
+  /** Organising office, e.g. "Heinrich Böll Stiftung Brussels - European Union". */
+  organizer?: string;
 }
 
 export function parseBoellDetail(html: string): BoellDetail {
@@ -63,12 +70,15 @@ export function parseBoellDetail(html: string): BoellDetail {
   const body = htmlToText($('.field--name-body').first().html() ?? '');
   const address = clean($('.field--location').first().text().replace(/^\s*(Address|Adresse)\s*➽?/i, ''));
   // "See event description" is the calendar's placeholder for "no address given".
-  return { body, address: address && !/event description|beschreibung/i.test(address) ? address : undefined };
+  const organizer = clean($('.field--organizer').first().text().replace(/^\s*(Organi[sz]er|Veranstalter\*?in)\s*/i, '')) || undefined;
+  return { body, address: address && !/event description|beschreibung/i.test(address) ? address : undefined, organizer };
 }
 
 export interface BoellConfig extends SourceDefaults {
-  /** calendar.boell.de list URL filtered to one office. */
+  /** calendar.boell.de list URL (unfiltered: robots.txt forbids filtered ones). */
   listUrl: string;
+  /** Events organised by this office keep the configured organiser name; others show their own office. */
+  officePattern?: RegExp;
 }
 
 export function boellAdapter(cfg: BoellConfig): Adapter {
@@ -90,7 +100,12 @@ export function boellAdapter(cfg: BoellConfig): Adapter {
           console.warn(`  ${cfg.id}: detail page failed for ${item.url}: ${(err as Error).message}`);
         }
         const location = detail.address ?? item.city;
-        if (inBrussels(where(item, location)) === 'no') continue;
+        const place = inBrussels(where(item, location));
+        if (place === 'no') continue;
+        // The unfiltered list has all offices: an event without a known city is kept only
+        // when its page names this office as organiser (a filtered list was this office's anyway).
+        const ours = cfg.officePattern ? !!detail.organizer && cfg.officePattern.test(detail.organizer) : true;
+        if (place === 'unknown' && !ours) continue;
 
         const title = item.subtitle ? `${item.title}: ${item.subtitle}` : item.title;
         const labels = item.type ? [item.type] : [];
@@ -100,7 +115,8 @@ export function boellAdapter(cfg: BoellConfig): Adapter {
           start: item.start,
           end: item.end,
           location,
-          organiser: cfg.organiser,
+          // Another office's event in Brussels shows that office; without a named organiser, the foundation.
+          organiser: ours ? cfg.organiser : (detail.organizer ?? 'Heinrich-Böll-Stiftung'),
           country: cfg.country,
           url: item.url,
           description: detail.body ? summarize(detail.body) : undefined,
