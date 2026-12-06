@@ -11,6 +11,9 @@ const SLOW_HOSTS: [RegExp, number][] = [[/(^|\.)europa\.eu$/, 10_000]];
 const MAX_RETRIES = 2;
 const MAX_RETRY_WAIT_MS = 60_000;
 const DEFAULT_RETRY_WAIT_MS = 20_000;
+/** Redirects followed per request; each hop is checked against robots.txt like the first URL. */
+const MAX_REDIRECTS = 5;
+const REDIRECT = new Set([301, 302, 303, 307, 308]);
 
 export class RobotsDisallowedError extends Error {
   constructor(url: string) {
@@ -19,8 +22,13 @@ export class RobotsDisallowedError extends Error {
   }
 }
 
-export async function get(url: string): Promise<Response> {
-  return fetch(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(30_000) });
+/** One request. Redirects are followed only when asked (robots.txt); politeGet follows them itself. */
+export async function get(url: string, followRedirects = true): Promise<Response> {
+  return fetch(url, {
+    headers: { 'User-Agent': USER_AGENT },
+    signal: AbortSignal.timeout(30_000),
+    redirect: followRedirects ? 'follow' : 'manual',
+  });
 }
 
 const robotsCache = new Map<string, Promise<RobotsRules>>();
@@ -63,12 +71,8 @@ export function retryAfterMs(header: string | null, now = Date.now()): number | 
   return Number.isNaN(date) ? undefined : Math.max(0, date - now);
 }
 
-/**
- * Fetches politely: obeys robots.txt (throws RobotsDisallowedError instead of
- * requesting), keeps a per-site minimum interval (Crawl-delay respected) and
- * backs off on HTTP 429 (Retry-After honoured, site slowed down for the run).
- */
-export async function politeGet(url: string): Promise<Response> {
+/** One polite request to a URL that robots.txt allows (no redirects followed). */
+async function politeOnce(url: string): Promise<Response> {
   const u = new URL(url);
   const robots = await robotsFor(u.origin);
   if (!isAllowed(robots, u.pathname + u.search)) throw new RobotsDisallowedError(url);
@@ -77,10 +81,28 @@ export async function politeGet(url: string): Promise<Response> {
     const wait = (lastRequest.get(u.host) ?? 0) + intervalFor(u.hostname, robots) - Date.now();
     if (wait > 0) await sleep(wait);
     lastRequest.set(u.host, Date.now());
-    const res = await get(url);
+    const res = await get(url, false);
     if (res.status !== 429 || attempt >= MAX_RETRIES) return res;
 
     backoff.set(u.hostname, (backoff.get(u.hostname) ?? 1) * 2);
     await sleep(Math.min(retryAfterMs(res.headers.get('retry-after')) ?? DEFAULT_RETRY_WAIT_MS, MAX_RETRY_WAIT_MS));
+  }
+}
+
+/**
+ * Fetches politely: obeys robots.txt (throws RobotsDisallowedError instead of
+ * requesting), keeps a per-site minimum interval (Crawl-delay respected) and
+ * backs off on HTTP 429 (Retry-After honoured, site slowed down for the run).
+ * Redirects are followed hop by hop, and every hop is checked against robots.txt,
+ * so an allowed page can't lead us to a disallowed one.
+ */
+export async function politeGet(url: string): Promise<Response> {
+  let current = url;
+  for (let hop = 0; ; hop++) {
+    const res = await politeOnce(current);
+    const location = res.headers.get('location');
+    if (!REDIRECT.has(res.status) || !location) return res;
+    if (hop >= MAX_REDIRECTS) throw new Error(`too many redirects from ${url}`);
+    current = new URL(location, current).href;
   }
 }

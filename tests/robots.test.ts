@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { isAllowed, parseRobots } from '../scrapers/robots';
 import { retryAfterMs } from '../scrapers/http';
 
@@ -45,5 +45,43 @@ describe('Retry-After', () => {
     expect(retryAfterMs('Sun, 22 Nov 2026 12:00:45 GMT', now)).toBe(45_000);
     expect(retryAfterMs(null, now)).toBeUndefined();
     expect(retryAfterMs('soon', now)).toBeUndefined();
+  });
+});
+
+describe('politeGet and redirects', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  // Each test uses its own hosts: politeGet caches robots.txt and paces requests per host.
+  const stubWeb = (pages: Record<string, Response | (() => Response)>) => {
+    const requested: string[] = [];
+    vi.stubGlobal('fetch', async (url: string) => {
+      requested.push(url);
+      const page = pages[url];
+      if (!page) return new Response('', { status: 404 });
+      return typeof page === 'function' ? page() : page.clone();
+    });
+    return requested;
+  };
+
+  it('checks robots.txt for every redirect hop', async () => {
+    const { politeGet, RobotsDisallowedError } = await import('../scrapers/http');
+    const requested = stubWeb({
+      'https://a1.example/robots.txt': new Response('User-agent: *\nAllow: /'),
+      'https://a1.example/events': new Response('', { status: 302, headers: { location: 'https://b1.example/calendar?f%5B0%5D=office' } }),
+      'https://b1.example/robots.txt': new Response('User-agent: *\nDisallow: /*?f%5B'),
+    });
+    await expect(politeGet('https://a1.example/events')).rejects.toBeInstanceOf(RobotsDisallowedError);
+    expect(requested).not.toContain('https://b1.example/calendar?f%5B0%5D=office');
+  });
+
+  it('follows allowed redirects to the final page', async () => {
+    const { politeGet } = await import('../scrapers/http');
+    stubWeb({
+      'https://a2.example/robots.txt': new Response(''),
+      'https://a2.example/old': new Response('', { status: 301, headers: { location: '/new' } }),
+      'https://a2.example/new': () => new Response('final page'),
+    });
+    const res = await politeGet('https://a2.example/old');
+    expect(await res.text()).toBe('final page');
   });
 });
