@@ -8,6 +8,15 @@
     "reason": "G7: weekday start 15:00, before 17:00 (Tue 15:00–17:00)"
   },
   {
+    "id": "ec-events:launch-coalition-against-poverty-2026-12-08",
+    "source": "ec-events",
+    "start": "2026-12-08T09:30",
+    "title": "Launch of the Coalition Against Poverty",
+    "show": false,
+    "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–15:30)",
+    "unclassified": true
+  },
+  {
     "id": "ecta:evt-80cMOVv7yD8ZlrF@events.lu.ma",
     "source": "ecta",
     "start": "2026-12-10T18:30",
