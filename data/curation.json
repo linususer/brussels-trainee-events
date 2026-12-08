@@ -8,35 +8,10 @@
     "reason": "G7: weekday start 15:00, before 17:00 (Tue 15:00–17:00)"
   },
   {
-    "id": "ec-events:launch-coalition-against-poverty-2026-12-08",
-    "source": "ec-events",
-    "start": "2026-12-08T09:30",
-    "title": "Launch of the Coalition Against Poverty",
-    "show": false,
-    "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–15:30)",
-    "unclassified": true
-  },
-  {
     "id": "ecta:evt-80cMOVv7yD8ZlrF@events.lu.ma",
     "source": "ecta",
     "start": "2026-12-10T18:30",
     "title": "Careers in the Climate Sector | Career Bingo #5",
-    "show": true
-  },
-  {
-    "id": "ecta:evt-E4Bm4Ac8gvUdiHK@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-12-07T18:00",
-    "title": "⚡ The Economics of Consulting: Meet Frontier Economics",
-    "show": false,
-    "reason": "G8: unclassified: no added value detected",
-    "unclassified": true
-  },
-  {
-    "id": "ecta:evt-Pp968BqetmYWtVE@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-12-07T18:30",
-    "title": "Drafting the Next Chapter: Blue Book Social Admin Night | Career Bingo #4",
     "show": true
   },
   {
@@ -113,14 +88,6 @@
     "start": "2027-01-10T14:30",
     "title": "Visite Découverte - January",
     "show": true
-  },
-  {
-    "id": "lv-nrw:3E269",
-    "source": "lv-nrw",
-    "start": "2026-12-08T09:00",
-    "title": "Quantum Focus Day",
-    "show": false,
-    "reason": "G7: weekday start 09:00, before 17:00 (Tue 09:00–14:00)"
   },
   {
     "id": "rosalux-bxl:10115",

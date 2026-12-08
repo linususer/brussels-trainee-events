@@ -39,22 +39,6 @@
     "source": "rosalux-bxl"
   },
   {
-    "id": "lv-nrw:3E269",
-    "title": "Quantum Focus Day",
-    "start": "2026-12-08T09:00",
-    "end": "2026-12-08T14:00",
-    "location": "Vertretung des Landes Nordrhein-Westfalen bei der Europäischen Union",
-    "organiser": "Vertretung des Landes Nordrhein-Westfalen bei der EU",
-    "country": "DE",
-    "url": "https://bruessel.veranstaltungen.land.nrw/event.php?vnrtoken=JNBLHMofIRG705GnAVlcrz//qI4Dglyb3E0A4thKLAu1tJZSDue9nWwhgT3dzZkErbKVpPSrrShYjMak7Zk8YOYvsSmN53Tab1AFj15LBVxzaHZk2/3A6xjOfFFm1hRzLd/31WWaaiPz4p9OahxFPjg4TG4faMxnpuLfrme56rIIoCepRbfGJHwNKiivM00vO8tZpvuVHooQ25jMOmmM1sg+UeG6Kmksx9F0QvobOHxM7/KtpH2RwVRmDVVqgCHqYuKpGDtbKyECuoIcVN6MB2GNeiZZbhHj2o6/idpKXqi/G5rdW1vRosDNWoIOiFNZ2CpDtFDgUvVyYrnuSAuoVHrx40j1uxdoFzHF1V3aqN2mnBBzZcU+QirFnxB8+zjjWA==&intLinkSource=OVLEventName",
-    "description": "The Representation of the State of North Rhine-Westphalia to the EU, in cooperation with ELNET, cordially invites you to the event: Quantum Focus Day Tuesday 8 December 2026, 9:30 am (admission from 9:00 am) Representation of the State of North Rhine-Westphalia to the EU Rue …",
-    "categories": [
-      "networking"
-    ],
-    "registration": "required",
-    "source": "lv-nrw"
-  },
-  {
     "id": "eud-bxl:meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
     "title": "MEET THE MEP mit Damian Boeselager MdEP",
     "start": "2026-12-09T17:30",
@@ -1285,21 +1269,6 @@
     ],
     "registration": "required",
     "source": "friends-of-europe"
-  },
-  {
-    "id": "ec-events:launch-coalition-against-poverty-2026-12-08",
-    "title": "Launch of the Coalition Against Poverty",
-    "start": "2026-12-08T09:30",
-    "end": "2026-12-08T15:30",
-    "location": "Brussel, Belgium",
-    "organiser": "European Commission",
-    "url": "https://employment-social-affairs.ec.europa.eu/events-1/launch-coalition-against-poverty-2026-12-08_en",
-    "labels": [
-      "Campaign launches"
-    ],
-    "categories": [],
-    "registration": "unknown",
-    "source": "ec-events"
   },
   {
     "id": "eesc:eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
