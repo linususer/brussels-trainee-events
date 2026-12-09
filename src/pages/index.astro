@@ -24,7 +24,9 @@ for (const e of events) {
   byMonth.set(key, [...(byMonth.get(key) ?? []), e]);
 }
 
-const used = Object.keys(CATEGORIES).filter((c) => events.some((e) => e.categories.includes(c as Category))) as Category[];
+// Christmas markets are not a filter of their own (maintainer decision); such events stay under All and the social feed.
+const NO_FILTER: Category[] = ['christmas-market'];
+const used = Object.keys(CATEGORIES).filter((c) => !NO_FILTER.includes(c as Category) && events.some((e) => e.categories.includes(c as Category))) as Category[];
 const hasUnclassified = events.some((e) => e.categories.length === 0);
 const cats = (e: Event) => (e.categories.length ? e.categories.join(' ') : 'unclassified');
 const when = (e: Event) => {
@@ -109,7 +111,9 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
                   {e.registration === 'invitation' && <p class="invite">{REGISTRATION.invitation}</p>}
                   <h3>{e.url ? <a href={e.url} rel="noopener">{e.title}</a> : e.title}</h3>
                   <p class="meta">
-                    {e.categories.map((c) => <button type="button" class="tag" data-tag={c} aria-pressed="false" title={`Show ${CATEGORIES[c]} events`}>{CATEGORIES[c]}</button>)}
+                    {e.categories.map((c) =>
+                      NO_FILTER.includes(c) ? <span class="tag tag-plain">{CATEGORIES[c]}</span> : <button type="button" class="tag" data-tag={c} aria-pressed="false" title={`Show ${CATEGORIES[c]} events`}>{CATEGORIES[c]}</button>,
+                    )}
                     {e.organiser}
                     {e.location && <> · {e.location}</>}
                     {e.price !== undefined && <> · {priceText(e.price)}</>}
@@ -377,6 +381,7 @@ const filterFeeds = Object.fromEntries([['all', 'all'], ['unclassified', 'all'],
     .event .status, .cal-panel .status { font-size: 0.85rem; padding: 6px 10px; margin-top: 6px; }
     .tag { background: var(--tag-bg); border: 1px solid transparent; border-radius: 4px; padding: 1px 6px; margin-right: 6px; color: var(--fg); font: inherit; cursor: pointer; }
     .tag:hover { border-color: var(--accent); }
+    .tag-plain, .tag-plain:hover { cursor: default; border-color: transparent; }
     .tag[aria-pressed='true'] { background: var(--accent); color: var(--bg); }
     .invite {
       display: inline-block;

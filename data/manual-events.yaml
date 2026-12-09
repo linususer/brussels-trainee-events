@@ -37,3 +37,15 @@
   url: https://www.europaregion.info/bruessel/veranstaltungen/veranstaltung/brussels-on-the-rocks-brussels-mountain-film-festival-7-ausgabe/
   registration: required
   description: Annual film evening on mountain regions. This edition screens "Heart Dressed in Kyrgyzstan" (FAO initiative Fashion for Fragile Ecosystems), followed by a discussion with the audience. Register via the link on the event page.
+
+- id: manual:2026-11-27:plaisirs-d-hiver
+  title: "Plaisirs d'Hiver / Winterpret: Brussels Christmas market"
+  start: 2026-11-27
+  end: 2027-01-03
+  organiser: Brussels Major Events
+  categories: [christmas-market]
+  location: Grand-Place, Bourse, Sainte-Catherine, De Brouckère, Mont des Arts and more, 1000 Bruxelles
+  url: https://www.plaisirsdhiver.be/
+  registration: not-required
+  price: 0
+  description: Brussels' winter market with 257 chalets across nine places in the centre. Daily 12:00–22:00 (until 18:00 on 24 and 31 December and 3 January), free entry. Sound and light show on the Grand-Place every 20 minutes from 18:00.
