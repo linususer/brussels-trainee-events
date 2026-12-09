@@ -1,4 +1,4 @@
-import { isAllDay, type Event, type EventInput } from './event';
+import { isAllDay, type Category, type Event, type EventInput } from './event';
 import { curate, dropReason } from './curate';
 import { baseFeeds, eventsForFeed } from './feeds';
 
@@ -39,6 +39,16 @@ export function verdictEntries(upcomingEvents: Event[]): VerdictEntry[] {
     })
     .sort((a, b) => a.id.localeCompare(b.id));
 }
+
+/** Trainees' needs (framework §1) and the categories that serve them. */
+export const NEEDS = {
+  people: ['networking', 'party'],
+  career: ['career'],
+  city: ['culture', 'christmas-market', 'sport'],
+  insight: ['policy'],
+} as const satisfies Record<string, readonly Category[]>;
+/** Needs that should never be empty for two weeks: what trainees come for first (framework §1). */
+export const WATCHED_NEEDS: (keyof typeof NEEDS)[] = ['people', 'city'];
 
 const share = (n: number, of: number) => (of ? n / of : 0);
 const pct = (x: number) => `${Math.round(x * 100)} %`;
@@ -116,8 +126,16 @@ export function curationReport({ entries, previousEntries, scraped, previousScra
   }
 
   // Volume: fewer than 3 events shown in the next 14 days.
-  const soon = shown.filter((e) => e.start.slice(0, 10) >= today && e.start.slice(0, 10) <= addDays(today, 14)).length;
+  const upcoming14 = shown.filter((e) => e.start.slice(0, 10) >= today && e.start.slice(0, 10) <= addDays(today, 14));
+  const soon = upcoming14.length;
   if (soon < 3) warnings.push(`only ${soon} ${soon === 1 ? 'event' : 'events'} shown in the next 14 days`);
+  // Mix: a core need with no event at all in the next 14 days (framework §1, §5.4), even if the total looks fine.
+  for (const need of WATCHED_NEEDS) {
+    const served: readonly Category[] = NEEDS[need];
+    if (!upcoming14.some((e) => e.categories.some((c) => served.includes(c)))) {
+      warnings.push(`no ${need} event (${NEEDS[need].join(', ')}) shown in the next 14 days: look for manual entries or new sources`);
+    }
+  }
 
   const budget = budgetCounts(shown).filter((b) => b.days || b.weeks);
   const unclassified = entries.filter((e) => e.unclassified);

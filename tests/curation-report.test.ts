@@ -41,9 +41,17 @@ describe('curationReport', () => {
     );
   });
 
+  it('warns when a core need has no event in the next two weeks', () => {
+    const cultureOnly = [ev({ categories: ['culture'] }), ev({ start: '2026-12-02T19:00', categories: ['culture'] }), ev({ start: '2026-12-03T19:00', categories: ['policy'] })];
+    const { warnings } = curationReport({ ...base, entries: [], shown: cultureOnly });
+    expect(warnings).toEqual([expect.stringMatching(/^no people event \(networking, party\) shown in the next 14 days/)]);
+    const mixed = [...cultureOnly, ev({ start: '2026-12-04T19:00', categories: ['party'] })];
+    expect(curationReport({ ...base, entries: [], shown: mixed }).warnings).toEqual([]);
+  });
+
   it('warns when few events are shown in the next two weeks', () => {
     expect(curationReport({ ...base, entries: [], shown: [ev({})] }).warnings).toContain('only 1 event shown in the next 14 days');
-    const three = [ev({}), ev({ start: '2026-12-02T19:00' }), ev({ start: '2026-12-03T19:00' })];
+    const three = [ev({}), ev({ start: '2026-12-02T19:00', categories: ['culture'] }), ev({ start: '2026-12-03T19:00' })];
     expect(curationReport({ ...base, entries: [], shown: three }).warnings).toEqual([]);
   });
 });
