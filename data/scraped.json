@@ -1,26 +1,5 @@
 [
   {
-    "id": "boell-eu:167373",
-    "title": "Delivering a socially fair electrification",
-    "start": "2026-12-08T15:00",
-    "end": "2026-12-08T17:00",
-    "location": "European Parliament in Brussels",
-    "organiser": "Heinrich-Böll-Stiftung, EU office",
-    "country": "DE",
-    "url": "https://calendar.boell.de/en/event/delivering-socially-fair-electrification",
-    "description": "Co-organised by FEANTSA, the European Federation of National Organisations Working with the Homeless, and Heinrich-Böll-Stiftung European Union | Global Dialogue. Electrification is now at the heart of EU energy policy.",
-    "labels": [
-      "Discussion"
-    ],
-    "categories": [
-      "policy",
-      "party",
-      "networking"
-    ],
-    "registration": "unknown",
-    "source": "boell-eu"
-  },
-  {
     "id": "rosalux-bxl:10115",
     "title": "BrüsselLinks 2027",
     "start": "2027-04-25T10:00",
@@ -1257,6 +1236,20 @@
     "source": "friends-of-europe"
   },
   {
+    "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
+    "title": "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness",
+    "start": "2027-02-02T19:00",
+    "end": "2027-02-02T21:30",
+    "organiser": "Friends of Europe",
+    "url": "https://www.friendsofeurope.org/events/achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
+    "categories": [
+      "policy",
+      "networking"
+    ],
+    "registration": "unknown",
+    "source": "friends-of-europe"
+  },
+  {
     "id": "friends-of-europe:peace-security-defence-forum-2027",
     "title": "Peace, Security & Defence Forum 2027",
     "start": "2027-03-02T09:30",
@@ -1271,12 +1264,12 @@
     "source": "friends-of-europe"
   },
   {
-    "id": "eesc:eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
-    "title": "The EU Right to Stay Strategy: Ensuring Equal Access to Essential Services and SGIs across European Territories",
+    "id": "eesc:eu-right-stay-strategy",
+    "title": "The EU Right to Stay Strategy",
     "start": "2026-12-21",
     "location": "Brussels",
     "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
+    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eu-right-stay-strategy",
     "description": "The ‘right to stay’ aims to ensure fair access for citizens and businesses to essential services and decent living and working conditions. It focuses on reducing territorial disparities, especially in rural, remote and declining areas.",
     "categories": [],
     "registration": "unknown",

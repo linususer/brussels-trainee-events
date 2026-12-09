@@ -1,13 +1,5 @@
 [
   {
-    "id": "boell-eu:167373",
-    "source": "boell-eu",
-    "start": "2026-12-08T15:00",
-    "title": "Delivering a socially fair electrification",
-    "show": false,
-    "reason": "G7: weekday start 15:00, before 17:00 (Tue 15:00–17:00)"
-  },
-  {
     "id": "ecta:evt-80cMOVv7yD8ZlrF@events.lu.ma",
     "source": "ecta",
     "start": "2026-12-10T18:30",
@@ -22,10 +14,10 @@
     "show": true
   },
   {
-    "id": "eesc:eu-right-stay-strategy-ensuring-equal-access-essential-services-and-sgis-across-european-territories",
+    "id": "eesc:eu-right-stay-strategy",
     "source": "eesc",
     "start": "2026-12-21",
-    "title": "The EU Right to Stay Strategy: Ensuring Equal Access to Essential Services and SGIs across European Territories",
+    "title": "The EU Right to Stay Strategy",
     "show": false,
     "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))",
     "unclassified": true
@@ -35,6 +27,13 @@
     "source": "eud-bxl",
     "start": "2026-12-09T17:30",
     "title": "MEET THE MEP mit Damian Boeselager MdEP",
+    "show": true
+  },
+  {
+    "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
+    "source": "friends-of-europe",
+    "start": "2027-02-02T19:00",
+    "title": "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness",
     "show": true
   },
   {
