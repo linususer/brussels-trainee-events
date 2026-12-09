@@ -312,6 +312,22 @@ Goethe-Institut Brussels (blocked, 403) and the Austrian Cultural Forum (step 4)
 | StamEuropa (Rue d'Arlon 104) | venue | people | none found | n/a | City-backed meeting space in the EU quarter; JEF Brussels held a debate there | n/a | **not located** (no event calendar); a general venue anyway | 2026-11-28 |
 | ELNET, MEP offices, Volt ULB | n/a | n/a | n/a | n/a | Named as co-organisers | n/a | **not pursued**: an advocacy organisation with invitation-style events; individual MEP offices; a party-affiliated student group (party groups are out of scope) | 2026-11-28 |
 
+## Search round 7: people sources (2026-12-09)
+
+Triggered by the coverage check of 2026-12-09: no people events (networking, socials) in the next 14 days. Target: public, readable event lists of trainee, young-professional and EU-affairs networks, especially Luma calendars (one line each with `lumaAdapter`).
+
+**Result:** no new source that can be automated. In the EU bubble, people events are announced on Instagram, in messenger groups and on Eventbrite, not in readable calendars; ECTA's Luma calendar is the exception. The gap is structural, so people events depend on ECTA, manual entries and the trainee suggestion form.
+
+| Organiser | Community | Need | Event page | Finding | Status | Checked |
+|---|---|---|---|---|---|---|
+| Luma's Brussels discovery page | international | people | [luma.com/brussels](https://luma.com/brussels) | General city life (knitting club, board games, start-up talks); nothing aimed at trainees | **out of scope**: general, like a venue | 2026-12-09 |
+| YPFP Brussels (already a source) | international | people | [members.ypfp.org/Brussels-Events](https://members.ypfp.org/Brussels-Events) | The RSS holds only 6 items for all branches; the Brussels page lists only the Advisors Program, so no socials are missed | **active**, nothing announced | 2026-12-09 |
+| Young Professionals in Digital Policy (YPDP) | international | people | ypdp.org | Website unreachable (Cloudflare 523, twice); no public event list found elsewhere | **not located** | 2026-12-09 |
+| Brussels New Generation (British Chamber of Commerce EU & Belgium) | international | people, career | britishchamber.be | Site renders by JavaScript; no public event list found; free networking cocktails open to non-members reported | **not located** | 2026-12-09 |
+| WiPA Brussels (public affairs network) | international | people | Eventbrite ("New Year Drinks") | Eventbrite list not readable automatically | **manual entries** when announced | 2026-12-09 |
+| Young European Leadership (YEL) | international | career | younglead.eu | Selective programmes (Young European Council) rather than open events | **out of scope**: application needed | 2026-12-09 |
+| Parliament and Council trainee committees | international | people | none found again | No public channel; Instagram needs a login | **not located**: rely on the suggestion form | 2026-12-09 |
+
 ## Paused connectors
 
 ### Bruegel (`bruegel`) and EPC (`epc`)
