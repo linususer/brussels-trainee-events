@@ -7,6 +7,15 @@
     "show": true
   },
   {
+    "id": "ecta:evt-JPE0m0BZhDeU1G0@events.lu.ma",
+    "source": "ecta",
+    "start": "2026-12-15T18:00",
+    "title": "ZINE WORKSHOP – Reimagining Festivities and Celebrations ✂️",
+    "show": false,
+    "reason": "G8: unclassified: no added value detected",
+    "unclassified": true
+  },
+  {
     "id": "ecta:evt-vsEMgPg6bXfJbE2@events.lu.ma",
     "source": "ecta",
     "start": "2026-12-13T15:00",
@@ -30,20 +39,20 @@
     "show": true
   },
   {
-    "id": "friends-of-europe:necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement",
-    "source": "friends-of-europe",
-    "start": "2026-12-10T08:45",
-    "title": "Enlargement Summit 2026",
-    "show": false,
-    "reason": "G7: weekday start 08:45, before 17:00 (Thu 08:45–15:30)"
-  },
-  {
     "id": "friends-of-europe:peace-security-defence-forum-2027",
     "source": "friends-of-europe",
     "start": "2027-03-02T09:30",
     "title": "Peace, Security & Defence Forum 2027",
     "show": false,
     "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–15:00)"
+  },
+  {
+    "id": "friends-of-europe:the-festival-of-politics-and-ideas-state-of-europe-2027",
+    "source": "friends-of-europe",
+    "start": "2027-09-30T08:00",
+    "title": "The Festival of Politics and Ideas – State of Europe 2027",
+    "show": false,
+    "reason": "G7: weekday start 08:00, before 17:00 (Thu 08:00–17:30)"
   },
   {
     "id": "hoeh:food-stories-tasting-colonial-histories",

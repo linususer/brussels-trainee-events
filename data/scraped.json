@@ -1131,6 +1131,18 @@
     "source": "ecta"
   },
   {
+    "id": "ecta:evt-JPE0m0BZhDeU1G0@events.lu.ma",
+    "title": "ZINE WORKSHOP – Reimagining Festivities and Celebrations ✂️",
+    "start": "2026-12-15T18:00",
+    "end": "2026-12-15T20:00",
+    "location": "Rue de la Loi 107, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/eq0375s4",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
     "id": "hoeh:food-stories-tasting-colonial-histories",
     "title": "Food Stories: Tasting Colonial Histories",
     "start": "2026-12-12T11:00",
@@ -1222,20 +1234,6 @@
     "source": "hoeh"
   },
   {
-    "id": "friends-of-europe:necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement",
-    "title": "Enlargement Summit 2026",
-    "start": "2026-12-10T08:45",
-    "end": "2026-12-10T15:30",
-    "organiser": "Friends of Europe",
-    "url": "https://www.friendsofeurope.org/events/necessity-and-adversity-driving-a-renewed-approach-to-european-enlargement",
-    "description": "European enlargement is regaining strategic momentum as EU accession advances amid heightened security and geopolitical pressures. This Enlargement Summit examines institutional reform, candidate countries, energy resilience and civil society to shape a credible, merits-based EU …",
-    "categories": [
-      "policy"
-    ],
-    "registration": "unknown",
-    "source": "friends-of-europe"
-  },
-  {
     "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
     "title": "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness",
     "start": "2027-02-02T19:00",
@@ -1261,6 +1259,20 @@
       "policy"
     ],
     "registration": "required",
+    "source": "friends-of-europe"
+  },
+  {
+    "id": "friends-of-europe:the-festival-of-politics-and-ideas-state-of-europe-2027",
+    "title": "The Festival of Politics and Ideas – State of Europe 2027",
+    "start": "2027-09-30T08:00",
+    "end": "2027-09-30T17:30",
+    "organiser": "Friends of Europe",
+    "url": "https://www.friendsofeurope.org/events/the-festival-of-politics-and-ideas-state-of-europe-2027",
+    "categories": [
+      "policy",
+      "networking"
+    ],
+    "registration": "unknown",
     "source": "friends-of-europe"
   },
   {

@@ -1,11 +1,35 @@
 {
-  "fetchedAt": "2026-12-10T01:00:07.106Z",
+  "fetchedAt": "2026-12-10T19:47:25.083Z",
   "sources": 15,
   "failed": 0,
   "failures": [
     {
-      "source": "ec-events",
-      "error": "429 Too Many Requests for https://commission.europa.eu/get-involved/events_en",
+      "source": "lv-nrw",
+      "error": "fetch failed",
+      "since": "2026-12-10",
+      "runs": 1
+    },
+    {
+      "source": "lv-rp",
+      "error": "fetch failed",
+      "since": "2026-12-10",
+      "runs": 1
+    },
+    {
+      "source": "lv-mv",
+      "error": "fetch failed",
+      "since": "2026-12-10",
+      "runs": 1
+    },
+    {
+      "source": "lv-st",
+      "error": "fetch failed",
+      "since": "2026-12-10",
+      "runs": 1
+    },
+    {
+      "source": "lv-bw",
+      "error": "fetch failed",
       "since": "2026-12-10",
       "runs": 1
     }
