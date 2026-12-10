@@ -23,13 +23,6 @@
     "unclassified": true
   },
   {
-    "id": "eud-bxl:meet-the-mep-mit-damian-boeselager-mdep-09122026-1730-lv-hessen",
-    "source": "eud-bxl",
-    "start": "2026-12-09T17:30",
-    "title": "MEET THE MEP mit Damian Boeselager MdEP",
-    "show": true
-  },
-  {
     "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
     "source": "friends-of-europe",
     "start": "2027-02-02T19:00",
@@ -86,6 +79,13 @@
     "source": "hoeh",
     "start": "2027-01-10T14:30",
     "title": "Visite Découverte - January",
+    "show": true
+  },
+  {
+    "id": "manual:2026-11-27:plaisirs-d-hiver",
+    "source": "manual",
+    "start": "2026-11-27",
+    "title": "Plaisirs d'Hiver / Winterpret: Brussels Christmas market",
     "show": true
   },
   {

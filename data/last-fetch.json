@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-09T17:58:46.155Z",
+  "fetchedAt": "2026-12-10T01:00:07.106Z",
   "sources": 15,
   "failed": 0,
   "failures": [
     {
-      "source": "rosalux-bxl",
-      "error": "fetch failed",
-      "since": "2026-12-09",
+      "source": "ec-events",
+      "error": "429 Too Many Requests for https://commission.europa.eu/get-involved/events_en",
+      "since": "2026-12-10",
       "runs": 1
     }
   ]
