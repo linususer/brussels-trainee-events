@@ -48,13 +48,6 @@
     "reason": "G7: weekday start 08:00, before 17:00 (Thu 08:00–17:30)"
   },
   {
-    "id": "hoeh:food-stories-tasting-colonial-histories",
-    "source": "hoeh",
-    "start": "2026-12-12T11:00",
-    "title": "Food Stories: Tasting Colonial Histories",
-    "show": true
-  },
-  {
     "id": "hoeh:lunchtime-tour-memories-shoah-0",
     "source": "hoeh",
     "start": "2027-01-19T12:15",

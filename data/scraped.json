@@ -1143,24 +1143,6 @@
     "source": "ecta"
   },
   {
-    "id": "hoeh:food-stories-tasting-colonial-histories",
-    "title": "Food Stories: Tasting Colonial Histories",
-    "start": "2026-12-12T11:00",
-    "end": "2026-12-12T13:30",
-    "location": "House of European History, rue Belliard/straat 135, 1000 Brussels, Belgium",
-    "organiser": "House of European History",
-    "url": "https://historia.europa.eu/en/exhibitions-events/events/food-stories-tasting-colonial-histories",
-    "description": "Discover how empires shaped our plates in this interactive tasting event presented alongside the Postcolonial? exhibition. Participants will sample iconic small bites that carry rich histories of trade, migration, and resistance.",
-    "labels": [
-      "Talks"
-    ],
-    "categories": [
-      "culture"
-    ],
-    "registration": "unknown",
-    "source": "hoeh"
-  },
-  {
     "id": "hoeh:visite-decouverte-december",
     "title": "Visite Découverte - December",
     "start": "2026-12-13T14:30",
