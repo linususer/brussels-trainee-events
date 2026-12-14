@@ -62,6 +62,15 @@
     "show": true
   },
   {
+    "id": "lv-nrw:3E270",
+    "source": "lv-nrw",
+    "start": "2027-01-28T18:18",
+    "title": "Karneval goes Europe 2027",
+    "show": false,
+    "reason": "G8: unclassified: no added value detected",
+    "unclassified": true
+  },
+  {
     "id": "manual:2026-11-27:plaisirs-d-hiver",
     "source": "manual",
     "start": "2026-11-27",
