@@ -9,13 +9,6 @@
     "unclassified": true
   },
   {
-    "id": "ecta:evt-vsEMgPg6bXfJbE2@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-12-13T15:00",
-    "title": "🎨 Paint & Sip: an afternoon of art & good vibes",
-    "show": true
-  },
-  {
     "id": "eesc:eu-right-stay-strategy",
     "source": "eesc",
     "start": "2026-12-21",
@@ -60,14 +53,6 @@
     "start": "2026-12-15T12:15",
     "title": "Lunchtime tour - Preparation for a festive season",
     "show": true
-  },
-  {
-    "id": "hoeh:visite-decouverte-december",
-    "source": "hoeh",
-    "start": "2026-12-13T14:30",
-    "title": "Visite Découverte - December",
-    "show": false,
-    "reason": "G2: fully booked (stated by the source)"
   },
   {
     "id": "hoeh:visite-decouverte-january",
