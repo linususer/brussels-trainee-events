@@ -24,6 +24,14 @@
     "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–15:00)"
   },
   {
+    "id": "friends-of-europe:reimagining-europes-health-systems-summit-2027",
+    "source": "friends-of-europe",
+    "start": "2027-06-08T09:30",
+    "title": "Reimagining Europe's Health Systems Summit 2027",
+    "show": false,
+    "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–13:30)"
+  },
+  {
     "id": "friends-of-europe:the-festival-of-politics-and-ideas-state-of-europe-2027",
     "source": "friends-of-europe",
     "start": "2027-09-30T08:00",

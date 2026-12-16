@@ -15,7 +15,7 @@
   },
   "lv-be": {
     "status": 403,
-    "failures": 4,
+    "failures": 5,
     "feeds": [
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
@@ -25,11 +25,7 @@
   "lv-hanse": {
     "status": 200,
     "failures": 0,
-    "feeds": [
-      "https://hanse-office.de/category/veranstaltungen-termine/feed/",
-      "https://hanse-office.de/comments/feed/",
-      "https://hanse-office.de/feed/"
-    ],
+    "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
@@ -41,15 +37,15 @@
     "checkedAt": "2026-12-16"
   },
   "lv-ni": {
-    "status": 200,
-    "failures": 0,
+    "status": 0,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "lv-sn": {
     "status": 0,
-    "failures": 12,
+    "failures": 13,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -80,21 +76,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 49,
+    "failures": 50,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 38,
+    "failures": 39,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "euagenda": {
     "status": 403,
-    "failures": 49,
+    "failures": 50,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -136,7 +132,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 45,
+    "failures": 46,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -152,7 +148,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 41,
+    "failures": 42,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -179,17 +175,15 @@
     "checkedAt": "2026-12-16"
   },
   "bruegel": {
-    "status": 403,
-    "failures": 8,
+    "status": 200,
+    "failures": 0,
     "feeds": [],
-    "futureDates": [
-      "2026-12-16"
-    ],
+    "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "epc": {
     "status": 403,
-    "failures": 26,
+    "failures": 27,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
