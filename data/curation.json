@@ -1,14 +1,5 @@
 [
   {
-    "id": "ecta:evt-JPE0m0BZhDeU1G0@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-12-15T18:00",
-    "title": "ZINE WORKSHOP – Reimagining Festivities and Celebrations ✂️",
-    "show": false,
-    "reason": "G8: unclassified: no added value detected",
-    "unclassified": true
-  },
-  {
     "id": "eesc:eu-right-stay-strategy",
     "source": "eesc",
     "start": "2026-12-21",
@@ -45,13 +36,6 @@
     "source": "hoeh",
     "start": "2027-01-19T12:15",
     "title": "Lunchtime tour - Memories of the Shoah",
-    "show": true
-  },
-  {
-    "id": "hoeh:lunchtime-tour-preparation-festive-season",
-    "source": "hoeh",
-    "start": "2026-12-15T12:15",
-    "title": "Lunchtime tour - Preparation for a festive season",
     "show": true
   },
   {

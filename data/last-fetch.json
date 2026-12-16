@@ -1,43 +1,37 @@
 {
-  "fetchedAt": "2026-12-15T07:48:04.032Z",
+  "fetchedAt": "2026-12-16T00:32:01.789Z",
   "sources": 15,
-  "failed": 0,
+  "failed": 5,
   "failures": [
     {
       "source": "lv-nrw",
       "error": "fetch failed",
       "since": "2026-12-15",
-      "runs": 1
+      "runs": 2
     },
     {
       "source": "lv-rp",
       "error": "fetch failed",
       "since": "2026-12-15",
-      "runs": 1
+      "runs": 2
     },
     {
       "source": "lv-mv",
       "error": "fetch failed",
       "since": "2026-12-15",
-      "runs": 1
+      "runs": 2
     },
     {
       "source": "lv-st",
       "error": "fetch failed",
       "since": "2026-12-15",
-      "runs": 1
+      "runs": 2
     },
     {
       "source": "lv-bw",
       "error": "fetch failed",
       "since": "2026-12-15",
-      "runs": 1
-    },
-    {
-      "source": "eesc",
-      "error": "429 Too Many Requests for https://www.eesc.europa.eu/en/agenda/our-events/upcoming-events",
-      "since": "2026-12-15",
-      "runs": 1
+      "runs": 2
     }
   ]
 }

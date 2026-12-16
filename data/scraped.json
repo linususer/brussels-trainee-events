@@ -1157,24 +1157,6 @@
     "source": "ecta"
   },
   {
-    "id": "hoeh:lunchtime-tour-preparation-festive-season",
-    "title": "Lunchtime tour - Preparation for a festive season",
-    "start": "2026-12-15T12:15",
-    "end": "2026-12-15T13:00",
-    "location": "House of European History, 135 Rue Belliard/straat, 1000 Brussels, Belgium",
-    "organiser": "House of European History",
-    "url": "https://historia.europa.eu/en/exhibitions-events/events/lunchtime-tour-preparation-festive-season",
-    "description": "The House of European History team offers an engaging and thought-provoking journey through European history. Dive into it over lunchtime!",
-    "labels": [
-      "Tours"
-    ],
-    "categories": [
-      "culture"
-    ],
-    "registration": "unknown",
-    "source": "hoeh"
-  },
-  {
     "id": "hoeh:visite-decouverte-january",
     "title": "Visite Découverte - January",
     "start": "2027-01-10T14:30",
