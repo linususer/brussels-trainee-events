@@ -15,7 +15,7 @@
   },
   "lv-be": {
     "status": 403,
-    "failures": 3,
+    "failures": 4,
     "feeds": [
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
@@ -41,15 +41,15 @@
     "checkedAt": "2026-12-16"
   },
   "lv-ni": {
-    "status": 0,
-    "failures": 2,
+    "status": 200,
+    "failures": 0,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "lv-sn": {
     "status": 0,
-    "failures": 11,
+    "failures": 12,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -80,21 +80,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 48,
+    "failures": 49,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 37,
+    "failures": 38,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
   },
   "euagenda": {
     "status": 403,
-    "failures": 48,
+    "failures": 49,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -136,7 +136,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 44,
+    "failures": 45,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -152,7 +152,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 40,
+    "failures": 41,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
@@ -180,7 +180,7 @@
   },
   "bruegel": {
     "status": 403,
-    "failures": 7,
+    "failures": 8,
     "feeds": [],
     "futureDates": [
       "2026-12-16"
@@ -189,7 +189,7 @@
   },
   "epc": {
     "status": 403,
-    "failures": 25,
+    "failures": 26,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-16"
