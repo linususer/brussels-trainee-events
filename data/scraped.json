@@ -1157,6 +1157,18 @@
     "source": "ecta"
   },
   {
+    "id": "ecta:evt-m1eT3KdkZ7DC97Y@events.lu.ma",
+    "title": "💃Free Merengue Dance Class",
+    "start": "2026-12-18T20:00",
+    "end": "2026-12-18T21:00",
+    "location": "Kamea Bar, Cocktails & Lounge, Rue Franklin 3/5, 1000 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/ebl5tcro",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
     "id": "hoeh:visite-decouverte-january",
     "title": "Visite Découverte - January",
     "start": "2027-01-10T14:30",
@@ -1246,6 +1258,18 @@
     ],
     "registration": "unknown",
     "source": "friends-of-europe"
+  },
+  {
+    "id": "eesc:organised-civil-society-cooperation-across-atlantic",
+    "title": "Organised civil society cooperation across the Atlantic",
+    "start": "2026-12-18",
+    "location": "JDE 61 Hybrid event, Brussels",
+    "organiser": "European Economic and Social Committee (EESC)",
+    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/organised-civil-society-cooperation-across-atlantic",
+    "description": "The European Economic and Social Committee (EESC) is preparing an own-initiative opinion on relations between organised civil society in the European Union, the United States and Canada, and on prospects for more structured transatlantic cooperation.",
+    "categories": [],
+    "registration": "unknown",
+    "source": "eesc"
   },
   {
     "id": "eesc:eu-right-stay-strategy",
