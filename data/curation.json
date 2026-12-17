@@ -34,6 +34,14 @@
     "show": true
   },
   {
+    "id": "friends-of-europe:energy-and-climate-summit-2027",
+    "source": "friends-of-europe",
+    "start": "2027-10-12T09:30",
+    "title": "Energy and Climate Summit 2027",
+    "show": false,
+    "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–15:30)"
+  },
+  {
     "id": "friends-of-europe:peace-security-defence-forum-2027",
     "source": "friends-of-europe",
     "start": "2027-03-02T09:30",
