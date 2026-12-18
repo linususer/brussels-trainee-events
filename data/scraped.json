@@ -1205,6 +1205,42 @@
     "source": "hoeh"
   },
   {
+    "id": "hoeh:visites-decouverte-february",
+    "title": "Visites Découverte - February",
+    "start": "2027-02-14T14:30",
+    "end": "2027-02-14T16:00",
+    "location": "House of European History, 135 Rue Belliard/straat, 1000 Brussels, Belgium",
+    "organiser": "House of European History",
+    "url": "https://historia.europa.eu/en/exhibitions-events/events/visites-decouverte-february",
+    "description": "A free 90-minute introduction to the museum using interactive learning methods to discover the essentials of the collection, with groups in French and English.",
+    "labels": [
+      "Tours"
+    ],
+    "categories": [
+      "culture"
+    ],
+    "registration": "unknown",
+    "source": "hoeh"
+  },
+  {
+    "id": "hoeh:lunchtime-tour-meet-postcolonial-exhibition-team",
+    "title": "Lunchtime tour - Meet the Postcolonial? exhibition team",
+    "start": "2027-02-16T12:15",
+    "end": "2027-02-16T13:00",
+    "location": "House of European History, 135 Rue Belliard/straat, 1000 Brussels, Belgium",
+    "organiser": "House of European History",
+    "url": "https://historia.europa.eu/en/exhibitions-events/events/lunchtime-tour-meet-postcolonial-exhibition-team",
+    "description": "The House of European History team offers an engaging and thought-provoking journey through European history. Dive into it over lunchtime!",
+    "labels": [
+      "Tours"
+    ],
+    "categories": [
+      "culture"
+    ],
+    "registration": "unknown",
+    "source": "hoeh"
+  },
+  {
     "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",
     "title": "Achieving the potential of advanced therapies in Europe: from biotech ambition to health system readiness",
     "start": "2027-02-02T19:00",
@@ -1243,6 +1279,17 @@
     "categories": [
       "policy"
     ],
+    "registration": "unknown",
+    "source": "friends-of-europe"
+  },
+  {
+    "id": "friends-of-europe:single-market-summit-2027",
+    "title": "Single Market Summit 2027",
+    "start": "2027-06-30T09:00",
+    "end": "2027-06-30T14:00",
+    "organiser": "Friends of Europe",
+    "url": "https://www.friendsofeurope.org/events/single-market-summit-2027",
+    "categories": [],
     "registration": "unknown",
     "source": "friends-of-europe"
   },

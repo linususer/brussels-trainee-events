@@ -58,12 +58,28 @@
     "reason": "G7: weekday start 09:30, before 17:00 (Tue 09:30–13:30)"
   },
   {
+    "id": "friends-of-europe:single-market-summit-2027",
+    "source": "friends-of-europe",
+    "start": "2027-06-30T09:00",
+    "title": "Single Market Summit 2027",
+    "show": false,
+    "reason": "G7: weekday start 09:00, before 17:00 (Wed 09:00–14:00)",
+    "unclassified": true
+  },
+  {
     "id": "friends-of-europe:the-festival-of-politics-and-ideas-state-of-europe-2027",
     "source": "friends-of-europe",
     "start": "2027-09-30T08:00",
     "title": "The Festival of Politics and Ideas – State of Europe 2027",
     "show": false,
     "reason": "G7: weekday start 08:00, before 17:00 (Thu 08:00–17:30)"
+  },
+  {
+    "id": "hoeh:lunchtime-tour-meet-postcolonial-exhibition-team",
+    "source": "hoeh",
+    "start": "2027-02-16T12:15",
+    "title": "Lunchtime tour - Meet the Postcolonial? exhibition team",
+    "show": true
   },
   {
     "id": "hoeh:lunchtime-tour-memories-shoah-0",
@@ -77,6 +93,13 @@
     "source": "hoeh",
     "start": "2027-01-10T14:30",
     "title": "Visite Découverte - January",
+    "show": true
+  },
+  {
+    "id": "hoeh:visites-decouverte-february",
+    "source": "hoeh",
+    "start": "2027-02-14T14:30",
+    "title": "Visites Découverte - February",
     "show": true
   },
   {
