@@ -11,7 +11,7 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-be": {
     "status": 200,
@@ -20,7 +20,7 @@
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-hanse": {
     "status": 200,
@@ -31,28 +31,28 @@
       "https://hanse-office.de/feed/"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-he": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-ni": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-sn": {
     "status": 0,
-    "failures": 18,
+    "failures": 19,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-st": {
     "status": 200,
@@ -62,63 +62,63 @@
     "checkedAt": "2026-11-22"
   },
   "staev": {
-    "status": 200,
-    "failures": 0,
+    "status": 400,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "botschaft-be": {
-    "status": 200,
-    "failures": 0,
+    "status": 400,
+    "failures": 1,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
       "2027-01-01"
     ],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 55,
+    "failures": 56,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 44,
+    "failures": 45,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "euagenda": {
     "status": 403,
-    "failures": 55,
+    "failures": 56,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "fes-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "kas-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "fnf-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-bw-portal": {
     "status": 0,
@@ -132,14 +132,14 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "lv-hb": {
     "status": 403,
-    "failures": 51,
+    "failures": 52,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "ecta": {
     "status": 200,
@@ -152,44 +152,44 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 47,
+    "failures": 48,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "carnegie-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "jef-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "empower-eu": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "bruegel": {
     "status": 403,
-    "failures": 4,
+    "failures": 5,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   },
   "epc": {
     "status": 403,
-    "failures": 32,
+    "failures": 33,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-18"
+    "checkedAt": "2026-12-19"
   }
 }

@@ -1,29 +1,11 @@
 [
   {
-    "id": "ecta:evt-m1eT3KdkZ7DC97Y@events.lu.ma",
-    "source": "ecta",
-    "start": "2026-12-18T20:00",
-    "title": "💃Free Merengue Dance Class",
-    "show": false,
-    "reason": "G8: unclassified: no added value detected",
-    "unclassified": true
-  },
-  {
     "id": "eesc:eu-right-stay-strategy",
     "source": "eesc",
     "start": "2026-12-21",
     "title": "The EU Right to Stay Strategy",
     "show": false,
     "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))",
-    "unclassified": true
-  },
-  {
-    "id": "eesc:organised-civil-society-cooperation-across-atlantic",
-    "source": "eesc",
-    "start": "2026-12-18",
-    "title": "Organised civil society cooperation across the Atlantic",
-    "show": false,
-    "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Fri (all day))",
     "unclassified": true
   },
   {
