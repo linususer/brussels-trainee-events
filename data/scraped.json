@@ -1169,6 +1169,20 @@
     "source": "ecta"
   },
   {
+    "id": "ecta:evt-TbfjBagINWwUJI5@events.lu.ma",
+    "title": "ECTA Career Day",
+    "start": "2027-01-22T08:45",
+    "end": "2027-01-22T18:00",
+    "location": "Charlemagne Building, Gasperi Room and foyer (Rue de la Loi 170, 1040 Brussels) – European Commission",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/eftdy1d3",
+    "categories": [
+      "career"
+    ],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
     "id": "hoeh:visite-decouverte-january",
     "title": "Visite Découverte - January",
     "start": "2027-01-10T14:30",

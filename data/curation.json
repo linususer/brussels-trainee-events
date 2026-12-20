@@ -1,5 +1,13 @@
 [
   {
+    "id": "ecta:evt-TbfjBagINWwUJI5@events.lu.ma",
+    "source": "ecta",
+    "start": "2027-01-22T08:45",
+    "title": "ECTA Career Day",
+    "show": false,
+    "reason": "G7: weekday start 08:45, before 17:00 (Fri 08:45–18:00)"
+  },
+  {
     "id": "eesc:eu-right-stay-strategy",
     "source": "eesc",
     "start": "2026-12-21",
