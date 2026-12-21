@@ -1,6 +1,13 @@
 {
-  "fetchedAt": "2026-12-21T11:58:12.308Z",
+  "fetchedAt": "2026-12-21T19:54:54.417Z",
   "sources": 15,
   "failed": 0,
-  "failures": []
+  "failures": [
+    {
+      "source": "rosalux-bxl",
+      "error": "500 Internal Server Error for https://rosalux.eu/termine/brussellinks-2027/",
+      "since": "2026-12-21",
+      "runs": 1
+    }
+  ]
 }

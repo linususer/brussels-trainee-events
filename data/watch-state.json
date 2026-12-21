@@ -25,7 +25,11 @@
   "lv-hanse": {
     "status": 200,
     "failures": 0,
-    "feeds": [],
+    "feeds": [
+      "https://hanse-office.de/category/veranstaltungen-termine/feed/",
+      "https://hanse-office.de/comments/feed/",
+      "https://hanse-office.de/feed/"
+    ],
     "futureDates": [],
     "checkedAt": "2026-12-21"
   },
@@ -45,7 +49,7 @@
   },
   "lv-sn": {
     "status": 0,
-    "failures": 23,
+    "failures": 24,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
@@ -59,14 +63,14 @@
   },
   "staev": {
     "status": 400,
-    "failures": 5,
+    "failures": 6,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
   },
   "botschaft-be": {
     "status": 400,
-    "failures": 5,
+    "failures": 6,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
@@ -76,21 +80,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 60,
+    "failures": 61,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 49,
+    "failures": 50,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
   },
   "euagenda": {
     "status": 403,
-    "failures": 60,
+    "failures": 61,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
@@ -132,7 +136,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 56,
+    "failures": 57,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
@@ -148,7 +152,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 52,
+    "failures": 53,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
@@ -175,15 +179,15 @@
     "checkedAt": "2026-12-21"
   },
   "bruegel": {
-    "status": 200,
-    "failures": 0,
+    "status": 403,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
   },
   "epc": {
     "status": 403,
-    "failures": 37,
+    "failures": 38,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-21"
