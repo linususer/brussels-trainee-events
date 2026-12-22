@@ -63,14 +63,14 @@
   },
   "staev": {
     "status": 400,
-    "failures": 7,
+    "failures": 8,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
   },
   "botschaft-be": {
     "status": 400,
-    "failures": 7,
+    "failures": 8,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
@@ -80,21 +80,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 62,
+    "failures": 63,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 51,
+    "failures": 52,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
   },
   "euagenda": {
     "status": 403,
-    "failures": 62,
+    "failures": 63,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
@@ -136,7 +136,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 58,
+    "failures": 59,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
@@ -152,7 +152,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 54,
+    "failures": 55,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
@@ -180,14 +180,14 @@
   },
   "bruegel": {
     "status": 403,
-    "failures": 2,
+    "failures": 3,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
   },
   "epc": {
     "status": 403,
-    "failures": 39,
+    "failures": 40,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-22"
