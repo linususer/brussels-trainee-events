@@ -16,13 +16,12 @@
     "reason": "G7: weekday start 08:45, before 17:00 (Fri 08:45–18:00)"
   },
   {
-    "id": "eesc:eu-right-stay-strategy",
+    "id": "eesc:public-expert-hearing-framework-opinion-ccmi272-securing-raw-material-supply-and-closing-loop-permanent-materials",
     "source": "eesc",
-    "start": "2026-12-21",
-    "title": "The EU Right to Stay Strategy",
+    "start": "2027-01-19",
+    "title": "Public Expert hearing in the framework of the opinion CCMI/272 Securing Raw Material Supply and Closing the Loop for Permanent Materials",
     "show": false,
-    "reason": "G7: weekday all-day event that is not an open-access format (no time found) (Mon (all day))",
-    "unclassified": true
+    "reason": "G8: work format (hearing)"
   },
   {
     "id": "friends-of-europe:achieving-the-potential-of-advanced-therapies-in-europe-from-biotech-ambition-to-health-system-readiness",

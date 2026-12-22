@@ -1368,14 +1368,16 @@
     "source": "ec-events"
   },
   {
-    "id": "eesc:eu-right-stay-strategy",
-    "title": "The EU Right to Stay Strategy",
-    "start": "2026-12-21",
+    "id": "eesc:public-expert-hearing-framework-opinion-ccmi272-securing-raw-material-supply-and-closing-loop-permanent-materials",
+    "title": "Public Expert hearing in the framework of the opinion CCMI/272 Securing Raw Material Supply and Closing the Loop for Permanent Materials",
+    "start": "2027-01-19",
     "location": "Brussels",
     "organiser": "European Economic and Social Committee (EESC)",
-    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/eu-right-stay-strategy",
-    "description": "The ‘right to stay’ aims to ensure fair access for citizens and businesses to essential services and decent living and working conditions. It focuses on reducing territorial disparities, especially in rural, remote and declining areas.",
-    "categories": [],
+    "url": "https://www.eesc.europa.eu/en/agenda/our-events/events/public-expert-hearing-framework-opinion-ccmi272-securing-raw-material-supply-and-closing-loop-permanent-materials",
+    "description": "The CCMI supplementary opinion to NAT/1002 on the Circular Economy Act will examine how the Act can strengthen Europe’s supply of raw materials, including critical raw materials, and improve the single market for waste and secondary raw materials.",
+    "categories": [
+      "policy"
+    ],
     "registration": "unknown",
     "source": "eesc"
   }
