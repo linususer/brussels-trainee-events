@@ -1,13 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T11:32:10.411Z",
+  "fetchedAt": "2026-12-23T17:27:08.315Z",
   "sources": 15,
   "failed": 0,
-  "failures": [
-    {
-      "source": "eesc",
-      "error": "429 Too Many Requests for https://www.eesc.europa.eu/en/agenda/our-events/upcoming-events",
-      "since": "2026-12-23",
-      "runs": 1
-    }
-  ]
+  "failures": []
 }
