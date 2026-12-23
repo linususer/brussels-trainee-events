@@ -11,7 +11,7 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-be": {
     "status": 200,
@@ -20,7 +20,7 @@
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-hanse": {
     "status": 200,
@@ -31,28 +31,28 @@
       "https://hanse-office.de/feed/"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-he": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-ni": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-sn": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-st": {
     "status": 200,
@@ -63,62 +63,62 @@
   },
   "staev": {
     "status": 400,
-    "failures": 8,
+    "failures": 9,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "botschaft-be": {
     "status": 400,
-    "failures": 8,
+    "failures": 9,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
       "2027-01-01"
     ],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 63,
+    "failures": 64,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 52,
+    "failures": 53,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "euagenda": {
     "status": 403,
-    "failures": 63,
+    "failures": 64,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "fes-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "kas-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "fnf-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-bw-portal": {
     "status": 0,
@@ -132,14 +132,14 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "lv-hb": {
     "status": 403,
-    "failures": 59,
+    "failures": 60,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "ecta": {
     "status": 200,
@@ -152,44 +152,44 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 55,
+    "failures": 56,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "carnegie-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "jef-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "empower-eu": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "bruegel": {
     "status": 403,
-    "failures": 3,
+    "failures": 4,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   },
   "epc": {
     "status": 403,
-    "failures": 40,
+    "failures": 41,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-22"
+    "checkedAt": "2026-12-23"
   }
 }
