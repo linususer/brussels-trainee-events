@@ -11,7 +11,7 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-be": {
     "status": 200,
@@ -20,7 +20,7 @@
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-hanse": {
     "status": 200,
@@ -31,28 +31,28 @@
       "https://hanse-office.de/feed/"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-he": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-ni": {
-    "status": 200,
-    "failures": 0,
+    "status": 0,
+    "failures": 1,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-sn": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-st": {
     "status": 200,
@@ -63,62 +63,62 @@
   },
   "staev": {
     "status": 400,
-    "failures": 12,
+    "failures": 13,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "botschaft-be": {
     "status": 400,
-    "failures": 12,
+    "failures": 13,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
       "2027-01-01"
     ],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 67,
+    "failures": 68,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 56,
+    "failures": 57,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "euagenda": {
     "status": 403,
-    "failures": 67,
+    "failures": 68,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "fes-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "kas-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "fnf-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-bw-portal": {
     "status": 0,
@@ -132,14 +132,14 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "lv-hb": {
     "status": 403,
-    "failures": 63,
+    "failures": 64,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "ecta": {
     "status": 200,
@@ -152,44 +152,44 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 59,
+    "failures": 60,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "carnegie-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "jef-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "empower-eu": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "bruegel": {
     "status": 403,
-    "failures": 7,
+    "failures": 8,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   },
   "epc": {
     "status": 403,
-    "failures": 44,
+    "failures": 45,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-25"
   }
 }

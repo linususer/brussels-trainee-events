@@ -1,6 +1,37 @@
 {
-  "fetchedAt": "2026-12-24T17:25:40.858Z",
+  "fetchedAt": "2026-12-25T11:36:11.655Z",
   "sources": 15,
   "failed": 0,
-  "failures": []
+  "failures": [
+    {
+      "source": "lv-nrw",
+      "error": "fetch failed",
+      "since": "2026-12-25",
+      "runs": 1
+    },
+    {
+      "source": "lv-rp",
+      "error": "fetch failed",
+      "since": "2026-12-25",
+      "runs": 1
+    },
+    {
+      "source": "lv-mv",
+      "error": "fetch failed",
+      "since": "2026-12-25",
+      "runs": 1
+    },
+    {
+      "source": "lv-st",
+      "error": "fetch failed",
+      "since": "2026-12-25",
+      "runs": 1
+    },
+    {
+      "source": "lv-bw",
+      "error": "fetch failed",
+      "since": "2026-12-25",
+      "runs": 1
+    }
+  ]
 }
