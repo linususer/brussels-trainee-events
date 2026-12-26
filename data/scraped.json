@@ -424,18 +424,6 @@
     "source": "ecta"
   },
   {
-    "id": "ecta:evt-IeAhhfv0wi1roZn@events.lu.ma",
-    "title": "Introduction to UN Climate Negotiations and Youth Engagement: Towards COP31",
-    "start": "2026-06-10T18:30",
-    "end": "2026-06-10T19:45",
-    "location": "Av. d'Auderghem 19, 1040 Bruxelles, Belgium",
-    "organiser": "European Commission Trainees Association (ECTA)",
-    "url": "https://luma.com/n2dhdhge",
-    "categories": [],
-    "registration": "required",
-    "source": "ecta"
-  },
-  {
     "id": "ecta:evt-eA0BeNGAxZUuCNL@events.lu.ma",
     "title": "BBT beyond the EU - What comes after?",
     "start": "2026-06-10T18:30",
@@ -443,6 +431,18 @@
     "location": "Kamilou, Rue Joseph II 36, 1000 Bruxelles, Belgium",
     "organiser": "European Commission Trainees Association (ECTA)",
     "url": "https://luma.com/qs8488g1",
+    "categories": [],
+    "registration": "required",
+    "source": "ecta"
+  },
+  {
+    "id": "ecta:evt-IeAhhfv0wi1roZn@events.lu.ma",
+    "title": "Introduction to UN Climate Negotiations and Youth Engagement: Towards COP31",
+    "start": "2026-06-10T18:30",
+    "end": "2026-06-10T19:45",
+    "location": "Av. d'Auderghem 19, 1040 Bruxelles, Belgium",
+    "organiser": "European Commission Trainees Association (ECTA)",
+    "url": "https://luma.com/n2dhdhge",
     "categories": [],
     "registration": "required",
     "source": "ecta"
