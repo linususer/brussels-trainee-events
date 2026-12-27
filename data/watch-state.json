@@ -23,8 +23,8 @@
     "checkedAt": "2026-12-27"
   },
   "lv-hanse": {
-    "status": 0,
-    "failures": 1,
+    "status": 200,
+    "failures": 0,
     "feeds": [
       "https://hanse-office.de/category/veranstaltungen-termine/feed/",
       "https://hanse-office.de/comments/feed/",
@@ -63,14 +63,14 @@
   },
   "staev": {
     "status": 400,
-    "failures": 17,
+    "failures": 18,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
   },
   "botschaft-be": {
     "status": 400,
-    "failures": 17,
+    "failures": 18,
     "feeds": [],
     "futureDates": [
       "2026-12-31",
@@ -80,21 +80,21 @@
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 72,
+    "failures": 73,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 1,
+    "failures": 2,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
   },
   "euagenda": {
     "status": 403,
-    "failures": 72,
+    "failures": 73,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
@@ -136,7 +136,7 @@
   },
   "lv-hb": {
     "status": 403,
-    "failures": 68,
+    "failures": 69,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
@@ -152,7 +152,7 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 64,
+    "failures": 65,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
@@ -180,14 +180,14 @@
   },
   "bruegel": {
     "status": 403,
-    "failures": 12,
+    "failures": 13,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
   },
   "epc": {
     "status": 403,
-    "failures": 49,
+    "failures": 50,
     "feeds": [],
     "futureDates": [],
     "checkedAt": "2026-12-27"
