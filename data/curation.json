@@ -94,17 +94,17 @@
     "show": true
   },
   {
+    "id": "hoeh:visite-decouverte-february-0",
+    "source": "hoeh",
+    "start": "2027-02-14T14:30",
+    "title": "Visite Découverte - February",
+    "show": true
+  },
+  {
     "id": "hoeh:visite-decouverte-january",
     "source": "hoeh",
     "start": "2027-01-10T14:30",
     "title": "Visite Découverte - January",
-    "show": true
-  },
-  {
-    "id": "hoeh:visites-decouverte-february",
-    "source": "hoeh",
-    "start": "2027-02-14T14:30",
-    "title": "Visites Découverte - February",
     "show": true
   },
   {
