@@ -11,7 +11,7 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-be": {
     "status": 200,
@@ -20,7 +20,7 @@
       "https://www.berlin.de/sen/europa/buero-bruessel/index.php/rss"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-hanse": {
     "status": 200,
@@ -31,28 +31,28 @@
       "https://hanse-office.de/feed/"
     ],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-he": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-ni": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-sn": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-st": {
     "status": 200,
@@ -66,58 +66,56 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "botschaft-be": {
     "status": 200,
     "failures": 0,
     "feeds": [],
-    "futureDates": [
-      "2027-01-01"
-    ],
-    "checkedAt": "2026-12-31"
+    "futureDates": [],
+    "checkedAt": "2027-01-01"
   },
   "goethe-bxl": {
     "status": 403,
-    "failures": 81,
+    "failures": 82,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-sl": {
     "status": 403,
-    "failures": 10,
+    "failures": 11,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "euagenda": {
     "status": 403,
-    "failures": 81,
+    "failures": 82,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "fes-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "kas-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "fnf-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-bw-portal": {
     "status": 0,
@@ -131,14 +129,14 @@
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "lv-hb": {
     "status": 403,
-    "failures": 77,
+    "failures": 78,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "ecta": {
     "status": 200,
@@ -151,44 +149,44 @@
   },
   "ceps": {
     "status": 403,
-    "failures": 73,
+    "failures": 74,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "carnegie-europe": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "jef-bxl": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "empower-eu": {
     "status": 200,
     "failures": 0,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "bruegel": {
     "status": 403,
-    "failures": 21,
+    "failures": 22,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   "epc": {
     "status": 403,
-    "failures": 58,
+    "failures": 59,
     "feeds": [],
     "futureDates": [],
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   }
 }
