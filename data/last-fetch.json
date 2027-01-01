@@ -1,13 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T12:53:45.756Z",
+  "fetchedAt": "2027-01-01T18:17:34.153Z",
   "sources": 15,
   "failed": 0,
-  "failures": [
-    {
-      "source": "friends-of-europe",
-      "error": "fetch failed",
-      "since": "2027-01-01",
-      "runs": 1
-    }
-  ]
+  "failures": []
 }
